@@ -1,6 +1,6 @@
 # Status (2026-12-27)
 
-**Done:** reader, search, translation downloads, class memory work, favorites and bookmarks, thoughts with links, phone and desktop layouts,
+**Done:** reader, search, translation downloads, class memory work, daily verse and reading tracker, favorites and bookmarks, thoughts with links, phone and desktop layouts,
 sync client and server, CI, local signing.
 
 **Waiting on Logan:** try it on a phone; OK to put the sync server on the VPS (nginx change).

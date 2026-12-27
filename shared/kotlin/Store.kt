@@ -40,6 +40,10 @@ data class Prefs(
     val textSize: Int = 19,
     val palette: String = "Paper",
     val learned: Set<String> = emptySet(),
+    /** Chapters in a day's reading: 4 finishes the Bible in under a year. */
+    val perDay: Int = 4,
+    /** Minute of the day for the verse notification; -1 is off. */
+    val remindAt: Int = -1,
     val syncUrl: String = "",
     val syncCode: String = "",
 )

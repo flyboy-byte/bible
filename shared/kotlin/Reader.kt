@@ -45,14 +45,18 @@ fun Model.resize(step: Int) = update(prefs.copy(textSize = (prefs.textSize + 2 *
 @Composable
 fun BibleSide(model: Model) {
     Column(Modifier.fillMaxSize()) {
-        Box(Modifier.padding(top = 8.dp)) { Tabs(listOf("Read", "Class"), model.bibleTab) { model.bibleTab = it } }
+        Box(Modifier.padding(top = 8.dp)) { Tabs(listOf("Read", "Daily", "Class"), model.bibleTab) { model.bibleTab = it } }
         // Loading a whole translation takes a moment on a phone, so it happens off the screen's thread.
         val bible by produceState<Bible?>(null, model.prefs.translation) {
             value = withContext(Dispatchers.Default) { model.library.load(model.prefs.translation) }
         }
         val b = bible
         if (b == null) Text("Opening…", Modifier.padding(16.dp), color = Soft)
-        else if (model.bibleTab == "Read") Reader(model, b) else ClassWork(model, b)
+        else when (model.bibleTab) {
+            "Read" -> Reader(model, b)
+            "Daily" -> Daily(model, b)
+            else -> ClassWork(model, b)
+        }
     }
 }
 
@@ -117,6 +121,12 @@ private fun Reader(model: Model, bible: Bible) {
                                 }.padding(vertical = 4.dp),
                             fontSize = prefs.textSize.sp, lineHeight = (prefs.textSize * 1.5f).sp,
                         )
+                    }
+                    item {
+                        val done = (bookIndex to chapter) in model.chaptersRead()
+                        BookButton(if (done) "✓ Chapter read" else "Mark chapter read", Modifier.padding(vertical = 12.dp), primary = done) {
+                            model.toggleRead(bookIndex, chapter)
+                        }
                     }
                 }
             }

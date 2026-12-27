@@ -13,8 +13,15 @@ import java.io.File
 
 fun dataDir() = File(System.getenv("XDG_DATA_HOME") ?: "${System.getProperty("user.home")}/.local/share", "bible")
 
-fun main() {
+fun main(args: Array<String>) {
     val model = Model(dataDir())
+    // `--notify` shows today's verse and leaves; run it from a timer.
+    if ("--notify" in args) {
+        val bible = model.library.load(model.prefs.translation)
+        val v = dailyVerse()
+        ProcessBuilder("notify-send", "-a", "Bible", bible.reference(v), bible.words(v)).inheritIO().start().waitFor()
+        return
+    }
     application {
         Window(
             ::exitApplication, rememberWindowState(size = DpSize(1100.dp, 800.dp)), title = "Bible",
