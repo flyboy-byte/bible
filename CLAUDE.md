@@ -13,3 +13,5 @@ Reader, memory work and "thoughts" (confession of faith, constitution) linked to
 - License GPL-3.0; code and data from GPL projects may be used, with credit.
 - Open translations only (`Bible.kt`). Never copy NIV or other copyrighted text in (CrossLight's `sources/niv` stays there).
 - Reason about changes and look at the screens; don't build up a test pile.
+- `java -jar bible-desktop-<version>.jar --notify` shows today's verse on Linux (put it on a timer).
+- README pictures: `docs/images/`, made from `:desktop:shots`. The README describes the app only, no build or run steps.
