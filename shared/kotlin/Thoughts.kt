@@ -26,6 +26,8 @@ import kotlinx.coroutines.withContext
 
 val KINDS = listOf("Faith", "Constitution", "Other")
 
+private fun number(title: String) = title.trimStart().takeWhile { it.isDigit() }.toIntOrNull() ?: Int.MAX_VALUE
+
 @Composable
 fun Thoughts(model: Model) {
     var syncing by remember { mutableStateOf(false) }
@@ -37,7 +39,9 @@ fun Thoughts(model: Model) {
         else -> Column(Modifier.fillMaxSize()) {
             Title("Thoughts")
             Box(Modifier.padding(top = 10.dp)) { Tabs(listOf("All") + KINDS.take(2), model.shelf) { model.shelf = it } }
-            val live = model.thoughts.filter { !it.deleted && it.kind in KINDS && (model.shelf == "All" || it.kind == model.shelf) }
+            val shelved = model.thoughts.filter { !it.deleted && it.kind in KINDS && (model.shelf == "All" || it.kind == model.shelf) }
+            // A confession or constitution reads in its own order ("2. …" before "10. …"); everything else, newest first.
+            val live = if (model.shelf == "All") shelved else shelved.sortedWith(compareBy({ number(it.title) }, { it.title.lowercase() }))
             LazyColumn(Modifier.weight(1f).padding(top = 10.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 if (live.isEmpty()) item { Text("Nothing written yet.", color = Soft, fontSize = 18.sp) }
                 items(live, key = { it.id }) { t ->
