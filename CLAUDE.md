@@ -1,5 +1,7 @@
 # Bible
 
+Principles and limits: `AGENTS.md`. What it is for: `docs/INTENT.md`. Each release gets an entry in `CHANGELOG.md`.
+
 Reader, memory work and "thoughts" (confession of faith, constitution) linked to scripture. Android and Linux desktop, one UI.
 
 - Build: `JAVA_HOME=/usr/lib/jvm/java-21-openjdk ./gradlew :app:assembleRelease :desktop:packageUberJarForCurrentOS`

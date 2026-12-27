@@ -70,6 +70,13 @@ Your thoughts beside the book.
 
 ---
 
+<p align="center">
+  <a href="https://github.com/flyboy-byte/bible">Source code</a> ·
+  <a href="CHANGELOG.md">Changelog</a> ·
+  <a href="docs/INTENT.md">Intent</a> ·
+  <a href="CONTRIBUTING.md">Contributing</a>
+</p>
+
 <sub>GPL-3.0. Translations from <a href="https://getbible.net">getBible</a> (CrossWire SWORD modules). Verse topics and cross references from
 <a href="https://www.openbible.info">openbible.info</a> (CC BY). The daily verse notification follows <a href="https://github.com/BibleNotify/BibleNotify">Bible Notify</a>.
 Memory lessons use the <a href="https://github.com/flyboy-byte/crosslight">CrossLight</a> format.</sub>

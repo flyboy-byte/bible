@@ -1,0 +1,23 @@
+# Changelog
+
+## 0.4.1 (2026-12-27)
+- Source code link in the options
+- Class subtitle names the church only
+
+## 0.4.0 (2026-12-27)
+- Daily verse on a drifting theme, never repeated, and a longer daily reading
+- Up to six notifications a day, theme choices, past verses
+- Updates itself from GitHub releases
+
+## 0.3.0 (2026-12-27)
+- Daily tab, verse notification and a whole-Bible reading tracker
+- License changed to GPL-3.0
+
+## 0.2.0 (2026-12-27)
+- Swipe, pinch and double-tap; copy a verse; search thoughts; arrow keys on desktop
+
+## 0.1.1 (2026-12-27)
+- Faith and Constitution list in numbered order
+
+## 0.1.0 (2026-12-27)
+- Reader, class memory work, linked thoughts, favorites and bookmarks

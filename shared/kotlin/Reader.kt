@@ -16,6 +16,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalClipboardManager
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
@@ -238,6 +239,9 @@ private fun Options(model: Model, close: () -> Unit) {
             Heading("Paper")
             Tabs(PALETTES.keys.toList(), prefs.palette) { model.update(model.prefs.copy(palette = it)) }
             LocalAbout.current()
+            Heading("About")
+            val web = LocalUriHandler.current
+            LedgerRow("Source code", "Free software, GPL-3.0") { runCatching { web.openUri("https://github.com/flyboy-byte/bible") } }
             Spacer(Modifier.height(16.dp))
             BookButton("Back", Modifier.fillMaxWidth(), onClick = close)
         }
