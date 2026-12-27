@@ -1,0 +1,12 @@
+# Bible
+
+Reader, memory work and "thoughts" (confession of faith, constitution) linked to scripture. Android and Linux desktop, one UI.
+
+- Build: `JAVA_HOME=/usr/lib/jvm/java-21-openjdk ./gradlew :app:assembleRelease :desktop:packageUberJarForCurrentOS`
+- Run desktop: `./gradlew :desktop:run`. Look at the screens: `./gradlew :desktop:shots -Pout=<dir>`.
+- Release: bump `versionName`/`versionCode` in `app/build.gradle.kts`, commit, push, `./release.sh notes.md` (`DRY=1` to check).
+  CI builds unsigned; the script signs here with the Drag Tree key (`.release-props`, not in git). The key never goes to CI.
+- `shared/` is all UI and data code, compiled into both `app/` and `desktop/`. No Android or desktop imports there.
+- Look: the Cattle Records record book (`shared/kotlin/Theme.kt`): paper, ink, rules, square corners, serif.
+- Open translations only (`Bible.kt`). Never copy NIV or other copyrighted text in (CrossLight's `sources/niv` stays there).
+- Reason about changes and look at the screens; don't build up a test pile.

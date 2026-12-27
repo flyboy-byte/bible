@@ -1,0 +1,177 @@
+package com.flyboybyte.bible
+
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.grid.GridCells
+import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
+import androidx.compose.foundation.lazy.grid.items
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
+import androidx.compose.foundation.text.selection.SelectionContainer
+import androidx.compose.material3.Text
+import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.buildAnnotatedString
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.withStyle
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+
+enum class Page { READ, BOOKS, CHAPTERS, SEARCH, OPTIONS }
+
+@Composable
+fun BibleSide(model: Model) {
+    Column(Modifier.fillMaxSize()) {
+        Box(Modifier.padding(top = 8.dp)) { Tabs(listOf("Read", "Class"), model.bibleTab) { model.bibleTab = it } }
+        // Loading a whole translation takes a moment on a phone, so it happens off the screen's thread.
+        val bible by produceState<Bible?>(null, model.prefs.translation) {
+            value = withContext(Dispatchers.Default) { model.library.load(model.prefs.translation) }
+        }
+        val b = bible
+        if (b == null) Text("Opening…", Modifier.padding(16.dp), color = Soft)
+        else if (model.bibleTab == "Read") Reader(model, b) else ClassWork(model, b)
+    }
+}
+
+@Composable
+private fun Reader(model: Model, bible: Bible) {
+    var pickedBook by remember { mutableStateOf(0) }
+    val prefs = model.prefs
+    val bookIndex = prefs.book.coerceIn(bible.books.indices)
+    val book = bible.books[bookIndex]
+    val chapter = prefs.chapter.coerceIn(book.chapters.indices)
+
+    fun go(b: Int, c: Int, verse: Int = 0) {
+        model.read(b, c, verse)
+    }
+    if (model.page != Page.READ) LocalBack.current { model.page = Page.READ }
+
+    when (model.page) {
+        Page.READ -> Column(Modifier.fillMaxSize()) {
+            Row(Modifier.fillMaxWidth().padding(vertical = 8.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                BookButton("${book.name} ${chapter + 1}", Modifier.weight(1f)) { model.page = Page.BOOKS }
+                BookButton("Find") { model.page = Page.SEARCH }
+                BookButton(prefs.translation.take(5).uppercase()) { model.page = Page.OPTIONS }
+            }
+            DoubleRule()
+            val verses = book.chapters[chapter]
+            val list = rememberLazyListState()
+            LaunchedEffect(bookIndex, chapter, model.targetVerse) {
+                list.scrollToItem(verses.indexOfFirst { it.n == model.targetVerse }.coerceAtLeast(0))
+            }
+            SelectionContainer(Modifier.weight(1f)) {
+                LazyColumn(Modifier.fillMaxSize(), state = list, horizontalAlignment = Alignment.CenterHorizontally) {
+                    items(verses) { v ->
+                        val accent = Accent
+                        Text(
+                            buildAnnotatedString {
+                                withStyle(SpanStyle(color = accent, fontSize = (prefs.textSize - 5).sp, fontWeight = FontWeight.Bold)) { append("${v.n}  ") }
+                                append(v.t)
+                            },
+                            // A narrow measure, like a printed column.
+                            Modifier.widthIn(max = 640.dp).fillMaxWidth().padding(vertical = 4.dp),
+                            fontSize = prefs.textSize.sp, lineHeight = (prefs.textSize * 1.5f).sp,
+                        )
+                    }
+                }
+            }
+            Row(Modifier.fillMaxWidth().padding(top = 6.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                BookButton("‹ Before", Modifier.weight(1f)) {
+                    if (chapter > 0) go(bookIndex, chapter - 1)
+                    else if (bookIndex > 0) go(bookIndex - 1, bible.books[bookIndex - 1].chapters.lastIndex)
+                }
+                BookButton("Next ›", Modifier.weight(1f)) {
+                    if (chapter < book.chapters.lastIndex) go(bookIndex, chapter + 1)
+                    else if (bookIndex < bible.books.lastIndex) go(bookIndex + 1, 0)
+                }
+            }
+        }
+
+        Page.BOOKS -> LazyColumn(Modifier.fillMaxSize()) {
+            items(bible.books.size) { i ->
+                LedgerRow(bible.books[i].name) { pickedBook = i; model.page = Page.CHAPTERS }
+            }
+        }
+
+        Page.CHAPTERS -> Column(Modifier.fillMaxSize()) {
+            val picked = bible.books[pickedBook.coerceIn(bible.books.indices)]
+            Title(picked.name)
+            LazyVerticalGrid(
+                GridCells.Adaptive(64.dp), Modifier.padding(top = 10.dp),
+                horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp),
+            ) {
+                items((1..picked.chapters.size).toList()) { n -> BookButton("$n") { go(pickedBook, n - 1) } }
+            }
+        }
+
+        Page.SEARCH -> Search(bible) { hit -> go(hit.book, hit.chapter, hit.verse.n) }
+
+        Page.OPTIONS -> Options(model) { model.page = Page.READ }
+    }
+}
+
+@Composable
+private fun Search(bible: Bible, open: (Hit) -> Unit) {
+    var query by remember { mutableStateOf("") }
+    val hits by produceState(emptyList<Hit>(), query, bible) {
+        value = withContext(Dispatchers.Default) { bible.search(query) }
+    }
+    Column(Modifier.fillMaxSize()) {
+        Field("Words to find", query) { query = it }
+        if (hits.size == 200) Text("First 200 shown.", color = Soft)
+        LazyColumn {
+            items(hits) { h -> LedgerRow("${bible.books[h.book].name} ${h.chapter + 1}:${h.verse.n}", h.verse.t) { open(h) } }
+        }
+    }
+}
+
+@Composable
+private fun Options(model: Model, close: () -> Unit) {
+    var said by remember { mutableStateOf("") }
+    var busy by remember { mutableStateOf<String?>(null) }
+    val scope = rememberCoroutineScope()
+    val prefs = model.prefs
+    LazyColumn(Modifier.fillMaxSize()) {
+        item { Heading("Translation") }
+        items(TRANSLATIONS) { t ->
+            val have = model.library.installed(t)
+            val state = when {
+                busy == t.id -> "Downloading…"
+                have -> t.license
+                else -> "Tap to download · ${t.license}"
+            }
+            LedgerRow(t.name, state, mark = if (prefs.translation == t.id) "✓" else if (have) "›" else "↓") {
+                if (have) {
+                    model.update(model.prefs.copy(translation = t.id))
+                    close()
+                } else if (busy == null) {
+                    busy = t.id
+                    said = ""
+                    scope.launch {
+                        val result = withContext(Dispatchers.IO) { runCatching { model.library.download(t) } }
+                        result.onSuccess { model.update(model.prefs.copy(translation = t.id)) }
+                            .onFailure { said = "Download failed: ${it.message}" }
+                        busy = null
+                    }
+                }
+            }
+        }
+        item {
+            if (said.isNotBlank()) Text(said, color = Accent)
+            Heading("Letter size")
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                BookButton("Smaller") { model.update(prefs.copy(textSize = (prefs.textSize - 2).coerceAtLeast(15))) }
+                BookButton("Bigger") { model.update(prefs.copy(textSize = (prefs.textSize + 2).coerceAtMost(31))) }
+            }
+            Heading("Paper")
+            Tabs(PALETTES.keys.toList(), prefs.palette) { model.update(model.prefs.copy(palette = it)) }
+            Spacer(Modifier.height(16.dp))
+            BookButton("Back", Modifier.fillMaxWidth(), onClick = close)
+        }
+    }
+}
