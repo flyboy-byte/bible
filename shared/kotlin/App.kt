@@ -10,10 +10,14 @@ import java.io.File
 /** How the platform's own Back button reaches a screen. */
 val LocalBack = staticCompositionLocalOf<@Composable (() -> Unit) -> Unit> { { } }
 
+/** The platform's "a new version is ready" banner and its settings, where it has one. */
+val LocalBanner = staticCompositionLocalOf<@Composable () -> Unit> { { } }
+val LocalAbout = staticCompositionLocalOf<@Composable () -> Unit> { { } }
+
 /** Everything both screens share. Kept above the layout so a window resize loses nothing. */
 class Model(dir: File) {
     val library = Library(dir)
-    private val store = Store(dir)
+    val store = Store(dir)
     var thoughts by mutableStateOf(store.thoughts())
         private set
     var prefs by mutableStateOf(store.prefs())
@@ -46,8 +50,12 @@ class Model(dir: File) {
     fun put(vararg changed: Thought) = absorb(changed.toList())
 
     fun absorb(incoming: List<Thought>) {
-        thoughts = merge(thoughts, incoming)
-        store.save(thoughts)
+        thoughts = store.add(*incoming.toTypedArray())
+    }
+
+    /** Picks up what was written while the app was in the background. */
+    fun refresh() {
+        thoughts = store.thoughts()
     }
 }
 
@@ -64,6 +72,7 @@ fun App(model: Model) {
                 }
             } else {
                 Column(Modifier.fillMaxSize().padding(horizontal = 16.dp, vertical = 8.dp)) {
+                    LocalBanner.current()
                     Tabs(listOf("Thoughts", "Bible"), model.side) { model.side = it }
                     Box(Modifier.weight(1f)) { if (model.side == "Thoughts") Thoughts(model) else BibleSide(model) }
                 }

@@ -42,8 +42,12 @@ data class Prefs(
     val learned: Set<String> = emptySet(),
     /** Chapters in a day's reading: 4 finishes the Bible in under a year. */
     val perDay: Int = 4,
-    /** Minute of the day for the verse notification; -1 is off. */
-    val remindAt: Int = -1,
+    /** Minutes of the day for verse notifications; none is off. */
+    val times: List<Int> = emptyList(),
+    val themesOff: Set<String> = emptySet(),
+    val pinned: String = "",
+    val stay: Int = 4,
+    val testament: String = "Both",
     val syncUrl: String = "",
     val syncCode: String = "",
 )
@@ -59,7 +63,15 @@ class Store(private val dir: File) {
     // A damaged file must stop the app loudly, never read as "no notes" and get saved over.
     fun thoughts(): List<Thought> = if (thoughtsFile.exists()) json.decodeFromString(thoughtsFile.readText()) else emptyList()
 
-    fun save(thoughts: List<Thought>) = writeSafely(thoughtsFile) { it.write(json.encodeToString(thoughts).toByteArray()) }
+    fun add(vararg changed: Thought): List<Thought> = synchronized(LOCK) {
+        merge(thoughts(), changed.toList()).also(::save)
+    }
+
+    private companion object {
+        val LOCK = Any()
+    }
+
+    private fun save(thoughts: List<Thought>) = writeSafely(thoughtsFile) { it.write(json.encodeToString(thoughts).toByteArray()) }
 
     fun prefs(): Prefs = runCatching { json.decodeFromString<Prefs>(prefsFile.readText()) }.getOrDefault(Prefs())
 

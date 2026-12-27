@@ -6,6 +6,7 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.text.selection.SelectionContainer
 import androidx.compose.material3.Text
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
@@ -13,24 +14,11 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 import java.time.LocalDate
 import java.time.ZoneId
 import java.time.format.DateTimeFormatter
-
-// The daily verse idea and its list of references come from Bible Notify (GPL-3.0),
-// https://github.com/BibleNotify/BibleNotify. The words come from whatever translation is chosen.
-val DAILY_VERSES: List<Link.Passage> by lazy {
-    Library::class.java.getResourceAsStream("/daily/verses.txt")!!.bufferedReader().readLines()
-        .mapNotNull { findLinks(it).firstOrNull()?.link as? Link.Passage }
-}
-
-/** The same verse on every device for a given date. */
-fun dailyVerse(date: LocalDate = LocalDate.now()): Link.Passage =
-    DAILY_VERSES[((date.toEpochDay() * 67) % DAILY_VERSES.size).toInt()]
-
-fun Bible.reference(p: Link.Passage) = "${books[p.book].name} ${p.chapter + 1}:${p.verse}"
-
-fun Bible.words(p: Link.Passage) = books.getOrNull(p.book)?.chapters?.getOrNull(p.chapter)?.firstOrNull { it.n == p.verse }?.t.orEmpty()
 
 // Chapters read are records beside the thoughts, so progress saves and syncs with them.
 const val READ = "Read"
@@ -59,26 +47,60 @@ fun todaysReading(bible: Bible, read: Map<Pair<Int, Int>, Long>, perDay: Int): L
 
 private val DAY = DateTimeFormatter.ofPattern("MMMM d, yyyy")
 
-/** Set by platforms that can notify: takes the minute of the day, or -1 to stop. Null where they cannot. */
-val LocalReminder = staticCompositionLocalOf<((Int) -> Unit)?> { null }
+/** Set by platforms that can notify: takes the minutes of the day, none to stop. Null where they cannot. */
+val LocalReminder = staticCompositionLocalOf<((List<Int>) -> Unit)?> { null }
+
+private enum class View { TODAY, READING, OPTIONS, PAST }
 
 @Composable
 fun Daily(model: Model, bible: Bible) {
+    var view by remember { mutableStateOf(View.TODAY) }
+    val date = LocalDate.now()
+    // Chosen once a day and kept; asked again when the records change (a new theme, a sync).
+    val records = model.thoughts
+    var picks by remember { mutableStateOf<Pair<Shown, Shown>?>(null) }
+    LaunchedEffect(records, date, bible) {
+        picks = withContext(Dispatchers.Default) { model.store.verse(date, 0) to model.store.reading(date, bible) }
+        model.refresh()
+    }
+    if (view != View.TODAY) LocalBack.current { view = View.TODAY }
+    val p = picks
+    when {
+        p == null -> Text("Choosing today's verse…", Modifier.padding(16.dp), color = Soft)
+        view == View.READING -> LongReading(model, bible, p.second) { view = View.TODAY }
+        view == View.OPTIONS -> DailyOptions(model) { view = View.TODAY }
+        view == View.PAST -> Past(model, bible) { view = View.TODAY }
+        else -> Today(model, bible, p.first, p.second) { view = it }
+    }
+}
+
+@Composable
+private fun Today(model: Model, bible: Bible, verse: Shown, reading: Shown, go: (View) -> Unit) {
     val read = model.chaptersRead()
     val perDay = model.prefs.perDay
     val total = bible.books.sumOf { it.chapters.size }
     val today = todaysReading(bible, read, perDay)
-    val remind = LocalReminder.current
     var books by remember { mutableStateOf(false) }
+    val size = model.prefs.textSize
+    // Verses from later notifications today, under the first.
+    val more = verseHistory(model.thoughts).filterKeys { it.first == LocalDate.now() && it.second in 1..9 }.entries.sortedBy { it.key.second }
     LazyColumn(Modifier.fillMaxSize()) {
         item {
-            val v = dailyVerse()
-            Heading("Verse for ${LocalDate.now().format(DAY)}")
-            Column(Modifier.fillMaxWidth().border(1.dp, Line, Square).clickable { model.read(v.book, v.chapter, v.verse) }.padding(14.dp)) {
-                Text(bible.words(v), fontSize = (model.prefs.textSize + 1).sp, lineHeight = ((model.prefs.textSize + 1) * 1.5f).sp)
-                Text(bible.reference(v), Modifier.padding(top = 8.dp), color = Accent, fontWeight = FontWeight.Bold, fontSize = 16.sp)
+            Heading("${verse.theme} · ${LocalDate.now().format(DAY)}")
+            (listOf(verse) + more.map { it.value }).forEach { v ->
+                Column(Modifier.fillMaxWidth().padding(bottom = 8.dp).border(1.dp, Line, Square).clickable { model.read(v.book, v.chapter, v.from) }.padding(14.dp)) {
+                    Text(bible.words(v), fontSize = (size + 1).sp, lineHeight = ((size + 1) * 1.5f).sp)
+                    Text(bible.reference(v), Modifier.padding(top = 8.dp), color = Accent, fontWeight = FontWeight.Bold, fontSize = 16.sp)
+                }
             }
-            Heading("Today's reading")
+            Heading("Daily reading")
+            val words = bible.verses(reading).sumOf { it.t.count { c -> c == ' ' } + 1 }
+            LedgerRow(bible.reading(reading), "About ${(words / 200).coerceAtLeast(1)} minutes · ${reading.theme}") { go(View.READING) }
+            Row(Modifier.padding(top = 10.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                BookButton("Themes and times", Modifier.weight(1f)) { go(View.OPTIONS) }
+                BookButton("Past verses", Modifier.weight(1f)) { go(View.PAST) }
+            }
+            Heading("Through the Bible")
             if (today.isEmpty()) Text("You have read the whole Bible.", fontSize = 19.sp)
         }
         items(today) { (b, c) ->
@@ -93,7 +115,7 @@ fun Daily(model: Model, bible: Bible) {
         }
         item {
             val left = total - read.size
-            Heading("The whole Bible")
+            Spacer(Modifier.height(12.dp))
             Progress(read.size, total)
             Text("${read.size} of $total chapters · ${read.size * 100 / total}%", Modifier.padding(top = 6.dp), fontSize = 18.sp)
             listOf("Old Testament" to (0..38), "New Testament" to (39..65)).forEach { (name, range) ->
@@ -111,7 +133,6 @@ fun Daily(model: Model, bible: Bible) {
                 val finish = LocalDate.now().plusDays(((left + perDay - 1) / perDay - 1).toLong())
                 Text("At this pace you finish on ${finish.format(DAY)}.", Modifier.padding(top = 6.dp), color = Soft, fontSize = 16.sp)
             }
-            if (remind != null) Reminder(model, remind)
             Spacer(Modifier.height(10.dp))
             BookButton(if (books) "Hide the books" else "Book by book", Modifier.fillMaxWidth()) { books = !books }
         }
@@ -127,31 +148,120 @@ fun Daily(model: Model, bible: Bible) {
     }
 }
 
+/** "Psalms 46", or with the verses when only part of a long chapter is read. */
+private fun Bible.reading(s: Shown): String {
+    val all = books[s.book].chapters[s.chapter]
+    return "${books[s.book].name} ${s.chapter + 1}" + if (s.from == all.first().n && s.to == all.last().n) "" else ":${s.from}-${s.to}"
+}
+
+@Composable
+private fun LongReading(model: Model, bible: Bible, reading: Shown, close: () -> Unit) {
+    val size = model.prefs.textSize
+    val done = (reading.book to reading.chapter) in model.chaptersRead()
+    Column(Modifier.fillMaxSize()) {
+        Title(bible.reading(reading))
+        SelectionContainer(Modifier.weight(1f).pinchSteps { model.resize(it) }) {
+            LazyColumn(Modifier.fillMaxSize(), horizontalAlignment = Alignment.CenterHorizontally) {
+                item { Heading(reading.theme) }
+                items(bible.verses(reading)) { v ->
+                    Text(
+                        "${v.n}  ${v.t}", Modifier.widthIn(max = 640.dp).fillMaxWidth().padding(vertical = 4.dp),
+                        fontSize = size.sp, lineHeight = (size * 1.5f).sp,
+                    )
+                }
+            }
+        }
+        val whole = ':' !in bible.reading(reading)
+        Row(Modifier.fillMaxWidth().padding(top = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            // Only a whole chapter counts toward reading through the Bible.
+            if (whole) BookButton(if (done) "✓ Read" else "Mark read", Modifier.weight(1f), primary = true) { model.toggleRead(reading.book, reading.chapter) }
+            else BookButton("Whole chapter", Modifier.weight(1f), primary = true) { model.read(reading.book, reading.chapter, reading.from) }
+            BookButton("Back", onClick = close)
+        }
+    }
+}
+
+@Composable
+private fun Past(model: Model, bible: Bible, close: () -> Unit) {
+    val past = verseHistory(model.thoughts).entries.sortedWith(compareByDescending<Map.Entry<Pair<LocalDate, Int>, Shown>> { it.key.first }.thenBy { it.key.second })
+    Column(Modifier.fillMaxSize()) {
+        Title("Past verses")
+        LazyColumn(Modifier.weight(1f)) {
+            items(past) { (at, v) ->
+                LedgerRow("${bible.reference(v)} · ${v.theme}", "${at.first.format(DAY)} — ${bible.words(v)}") { model.read(v.book, v.chapter, v.from) }
+            }
+        }
+        BookButton("Back", Modifier.fillMaxWidth(), onClick = close)
+    }
+}
+
+private fun clock(minutes: Int) = "${(minutes / 60 + 11) % 12 + 1}:${"%02d".format(minutes % 60)} ${if (minutes < 12 * 60) "AM" else "PM"}"
+
+@Composable
+private fun DailyOptions(model: Model, close: () -> Unit) {
+    val remind = LocalReminder.current
+    val prefs = model.prefs
+    fun times(list: List<Int>) {
+        model.update(model.prefs.copy(times = list))
+        remind?.invoke(list)
+    }
+    /** A change to the rules applies from today. */
+    fun rules(p: Prefs) {
+        model.update(p)
+        model.chooseAgain()
+    }
+    LazyColumn(Modifier.fillMaxSize(), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        if (remind != null) {
+            item {
+                Heading("Verse notifications")
+                if (prefs.times.isEmpty()) Text("Off.", color = Soft, fontSize = 17.sp)
+            }
+            items(prefs.times.indices.toList()) { i ->
+                val at = prefs.times[i]
+                fun move(by: Int) = times(prefs.times.toMutableList().also { it[i] = (at + by + 24 * 60) % (24 * 60) })
+                Column {
+                    Text(clock(at), fontSize = 24.sp, fontWeight = FontWeight.Bold)
+                    Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                        BookButton("−1h") { move(-60) }
+                        BookButton("+1h") { move(60) }
+                        BookButton("−5m") { move(-5) }
+                        BookButton("+5m") { move(5) }
+                        BookButton("✕") { times(prefs.times.filterIndexed { n, _ -> n != i }) }
+                    }
+                }
+            }
+            if (prefs.times.size < 6) item {
+                BookButton("Add a time", Modifier.fillMaxWidth()) { times(prefs.times + if (prefs.times.isEmpty()) 7 * 60 else (prefs.times.last() + 5 * 60) % (24 * 60)) }
+            }
+        }
+        item {
+            Heading("Days on one theme")
+            Tabs(listOf("1", "2", "4", "7", "14"), "${prefs.stay}") { rules(model.prefs.copy(stay = it.toInt())) }
+            Heading("From")
+            Tabs(listOf("Both", "Old", "New"), prefs.testament) { rules(model.prefs.copy(testament = it)) }
+            Heading("Themes")
+            Text("Ticked themes take turns. “Stay” holds one until you let it wander again.", color = Soft, fontSize = 16.sp)
+        }
+        items(THEMES) { theme ->
+            val on = theme !in prefs.themesOff
+            val pinned = prefs.pinned == theme
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                BookButton((if (on) "✓  " else "     ") + theme, Modifier.weight(1f)) {
+                    rules(model.prefs.copy(themesOff = if (on) prefs.themesOff + theme else prefs.themesOff - theme, pinned = if (pinned) "" else prefs.pinned))
+                }
+                BookButton("Stay", primary = pinned) {
+                    rules(model.prefs.copy(pinned = if (pinned) "" else theme, themesOff = prefs.themesOff - theme))
+                }
+            }
+        }
+        item { BookButton("Back", Modifier.fillMaxWidth(), onClick = close) }
+    }
+}
+
 /** A ruled box filled with ink as far as you have got. */
 @Composable
 private fun Progress(done: Int, total: Int) {
     Box(Modifier.fillMaxWidth().height(14.dp).border(1.dp, Ink, Square)) {
         Box(Modifier.fillMaxWidth((done.toFloat() / total.coerceAtLeast(1)).coerceIn(0f, 1f)).fillMaxHeight().background(Ink, Square))
-    }
-}
-
-@Composable
-private fun Reminder(model: Model, remind: (Int) -> Unit) {
-    val at = model.prefs.remindAt
-    fun set(minutes: Int) {
-        model.update(model.prefs.copy(remindAt = minutes))
-        remind(minutes)
-    }
-    Heading("Verse notification")
-    if (at < 0) {
-        BookButton("Notify me each day", Modifier.fillMaxWidth()) { set(7 * 60) }
-    } else {
-        val hour = at / 60
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.CenterVertically) {
-            BookButton("−") { set((at + 24 * 60 - 30) % (24 * 60)) }
-            Text("${(hour + 11) % 12 + 1}:${"%02d".format(at % 60)} ${if (hour < 12) "AM" else "PM"}", fontSize = 22.sp, fontWeight = FontWeight.Bold)
-            BookButton("+") { set((at + 30) % (24 * 60)) }
-            BookButton("Off") { set(-1) }
-        }
     }
 }

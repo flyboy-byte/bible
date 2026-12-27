@@ -18,8 +18,8 @@ fun main(args: Array<String>) {
     // `--notify` shows today's verse and leaves; run it from a timer.
     if ("--notify" in args) {
         val bible = model.library.load(model.prefs.translation)
-        val v = dailyVerse()
-        ProcessBuilder("notify-send", "-a", "Bible", bible.reference(v), bible.words(v)).inheritIO().start().waitFor()
+        val v = model.store.verse(java.time.LocalDate.now(), 0)
+        ProcessBuilder("notify-send", "-a", "Bible", "${bible.reference(v)} · ${v.theme}", bible.words(v)).inheritIO().start().waitFor()
         return
     }
     application {

@@ -16,6 +16,12 @@ import androidx.core.view.WindowCompat
 class MainActivity : ComponentActivity() {
     private var current: Model? = null
 
+    override fun onResume() {
+        super.onResume()
+        current?.refresh()
+        Updater.check(this)
+    }
+
     /** A tapped notification while the app is already running. */
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
@@ -34,11 +40,13 @@ class MainActivity : ComponentActivity() {
         if (savedInstanceState == null) openVerse(model, intent)
         current = model
         val permission = registerForActivityResult(ActivityResultContracts.RequestPermission()) {}
-        val remind: (Int) -> Unit = { minutes ->
-            if (minutes >= 0 && Build.VERSION.SDK_INT >= 33) permission.launch(Manifest.permission.POST_NOTIFICATIONS)
-            Reminders.schedule(this, minutes)
+        val remind: (List<Int>) -> Unit = { times ->
+            if (times.isNotEmpty() && Build.VERSION.SDK_INT >= 33) permission.launch(Manifest.permission.POST_NOTIFICATIONS)
+            Reminders.schedule(this, times)
         }
-        Reminders.schedule(this, model.prefs.remindAt)
+        Reminders.schedule(this, model.prefs.times)
+        Updater.load(this)
+        Updater.schedule(this)
         setContent {
             // Dark status bar icons on paper, light ones on the lamp page.
             LaunchedEffect(model.prefs.palette) {
@@ -51,6 +59,8 @@ class MainActivity : ComponentActivity() {
             CompositionLocalProvider(
                 LocalBack provides { back -> BackHandler(onBack = back) },
                 LocalReminder provides remind,
+                LocalBanner provides { UpdateBanner() },
+                LocalAbout provides { UpdateSettings() },
             ) { App(model) }
         }
     }

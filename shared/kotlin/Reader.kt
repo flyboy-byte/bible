@@ -237,6 +237,7 @@ private fun Options(model: Model, close: () -> Unit) {
             }
             Heading("Paper")
             Tabs(PALETTES.keys.toList(), prefs.palette) { model.update(model.prefs.copy(palette = it)) }
+            LocalAbout.current()
             Spacer(Modifier.height(16.dp))
             BookButton("Back", Modifier.fillMaxWidth(), onClick = close)
         }

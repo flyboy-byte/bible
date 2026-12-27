@@ -1,0 +1,4229 @@
+Faith	18	8	10	10	2
+Faith	18	12	5	5	2
+Faith	18	36	5	5	3
+Faith	18	39	4	4	2
+Faith	18	55	3	4	4
+Faith	19	2	1	35	2
+Faith	19	2	5	5	6
+Faith	19	2	5	6	2
+Faith	22	25	3	4	2
+Faith	23	28	11	11	3
+Faith	39	20	22	22	4
+Faith	40	10	22	24	3
+Faith	40	10	24	24	2
+Faith	41	0	37	37	2
+Faith	44	9	17	17	4
+Faith	45	1	5	5	2
+Faith	46	4	7	7	3
+Faith	48	1	8	8	2
+Faith	48	1	8	9	3
+Faith	57	10	1	1	4
+Faith	57	10	6	6	5
+Faith	58	1	19	19	2
+Faith	61	3	18	18	2
+Hope	22	39	31	31	2
+Hope	23	28	11	11	3
+Hope	44	4	5	5	2
+Hope	44	11	12	12	2
+Hope	44	14	4	4	2
+Hope	44	14	13	13	3
+Hope	50	0	27	27	2
+Hope	57	10	1	1	2
+Hope	59	0	3	3	2
+Love	2	19	13	13	3
+Love	42	2	16	16	4
+Love	42	12	34	35	2
+Love	42	14	13	13	2
+Love	45	12	4	8	8
+Love	45	12	13	13	2
+Love	45	15	14	14	5
+Love	47	4	13	14	3
+Love	50	2	14	14	2
+Love	59	3	8	8	2
+Love	61	3	8	8	3
+Love	61	3	19	19	2
+Prayer	12	15	11	11	2
+Prayer	13	6	14	14	2
+Prayer	18	65	18	18	3
+Prayer	23	32	3	3	9
+Prayer	39	5	6	6	3
+Prayer	39	5	7	7	2
+Prayer	39	5	7	9	2
+Prayer	39	5	9	13	3
+Prayer	39	6	7	7	2
+Prayer	39	14	21	28	5
+Prayer	39	20	22	22	2
+Prayer	39	25	41	41	2
+Prayer	40	10	24	24	4
+Prayer	41	17	1	1	2
+Prayer	42	14	7	7	3
+Prayer	44	7	26	26	3
+Prayer	44	7	26	27	2
+Prayer	44	11	12	12	14
+Prayer	48	5	18	18	6
+Prayer	49	3	6	6	9
+Prayer	50	3	2	2	2
+Prayer	51	4	16	18	6
+Prayer	51	4	17	17	10
+Prayer	53	1	8	8	3
+Prayer	58	0	5	5	2
+Prayer	58	3	3	3	3
+Prayer	58	4	13	13	3
+Prayer	58	4	16	16	6
+Prayer	58	4	18	18	2
+Prayer	61	2	22	22	2
+Prayer	61	4	14	14	2
+Forgiveness	18	102	10	14	2
+Forgiveness	19	9	12	12	2
+Forgiveness	39	5	14	15	3
+Forgiveness	39	5	15	15	4
+Forgiveness	39	17	21	22	4
+Forgiveness	40	10	25	25	5
+Forgiveness	41	5	27	27	2
+Forgiveness	41	5	37	37	3
+Forgiveness	48	0	7	7	2
+Forgiveness	48	3	32	32	6
+Forgiveness	50	2	13	13	3
+Forgiveness	58	4	16	16	2
+Forgiveness	61	0	9	9	5
+Peace	18	3	8	8	3
+Peace	18	28	11	11	2
+Peace	18	118	165	165	2
+Peace	22	25	3	3	4
+Peace	39	4	9	9	3
+Peace	42	13	27	27	3
+Peace	42	15	33	33	4
+Peace	44	4	1	1	2
+Peace	44	7	6	6	2
+Peace	44	11	18	18	2
+Peace	44	14	13	13	2
+Peace	45	13	33	33	2
+Peace	49	3	6	6	3
+Peace	49	3	6	7	2
+Peace	50	2	15	15	2
+Peace	52	2	16	16	4
+Peace	57	11	14	14	2
+Peace	58	2	18	18	2
+Peace	59	4	7	7	2
+Fear not	4	30	6	6	2
+Fear not	5	0	9	9	3
+Fear not	18	22	1	6	3
+Fear not	18	22	4	4	2
+Fear not	18	26	1	1	2
+Fear not	18	33	4	4	4
+Fear not	18	54	22	22	2
+Fear not	18	55	3	3	2
+Fear not	18	55	3	4	3
+Fear not	18	93	19	19	2
+Fear not	19	2	5	6	2
+Fear not	19	11	25	25	2
+Fear not	19	28	25	25	3
+Fear not	22	34	4	4	2
+Fear not	22	40	10	10	7
+Fear not	23	28	11	11	2
+Fear not	39	5	25	34	2
+Fear not	39	5	34	34	2
+Fear not	39	10	28	30	2
+Fear not	42	13	27	27	3
+Fear not	44	7	15	15	2
+Fear not	49	3	6	6	2
+Fear not	49	3	6	7	4
+Fear not	49	3	13	13	2
+Fear not	54	0	7	7	6
+Fear not	57	12	6	6	2
+Fear not	59	4	6	7	2
+Fear not	59	4	7	7	3
+Fear not	61	3	18	18	4
+Strength	1	14	2	2	2
+Strength	4	30	6	6	4
+Strength	4	30	8	8	2
+Strength	5	0	9	9	4
+Strength	12	15	11	11	2
+Strength	12	27	20	20	2
+Strength	18	22	4	4	2
+Strength	18	26	14	14	3
+Strength	18	30	24	24	3
+Strength	18	55	3	4	2
+Strength	18	72	26	26	2
+Strength	18	111	7	7	2
+Strength	19	2	5	6	2
+Strength	19	27	1	1	2
+Strength	22	39	29	29	2
+Strength	22	39	31	31	3
+Strength	22	40	10	10	3
+Strength	34	2	19	19	2
+Strength	40	4	36	36	2
+Strength	42	13	27	27	2
+Strength	42	15	33	33	2
+Strength	45	15	13	13	3
+Strength	48	5	10	10	2
+Strength	49	3	13	13	3
+Strength	54	0	7	7	4
+Humility	13	6	14	14	2
+Humility	19	7	13	13	3
+Humility	19	10	2	2	3
+Humility	19	14	33	33	2
+Humility	19	15	5	5	2
+Humility	19	15	18	18	3
+Humility	19	17	12	12	2
+Humility	19	21	4	4	2
+Humility	19	28	23	23	3
+Humility	32	5	8	8	2
+Humility	44	11	16	16	2
+Humility	48	3	2	2	2
+Humility	49	1	3	3	2
+Humility	50	2	12	12	2
+Humility	58	3	6	6	2
+Humility	58	3	10	10	2
+Humility	59	4	5	5	2
+Humility	59	4	6	6	2
+Humility	61	1	16	16	2
+Patience	12	15	11	11	2
+Patience	18	36	7	7	2
+Patience	18	36	7	9	2
+Patience	19	14	18	18	2
+Patience	20	6	8	8	2
+Patience	22	39	31	31	2
+Patience	23	28	11	11	2
+Patience	44	4	3	5	3
+Patience	44	7	25	25	3
+Patience	44	11	12	12	4
+Patience	45	12	4	4	2
+Patience	47	5	9	9	4
+Patience	48	3	2	2	3
+Patience	48	5	18	18	2
+Patience	49	3	6	6	2
+Patience	50	2	12	12	2
+Patience	52	2	13	13	2
+Patience	57	9	36	36	2
+Patience	57	11	1	1	2
+Patience	58	0	2	4	2
+Patience	58	0	12	12	5
+Joy	18	15	11	11	2
+Joy	18	29	5	5	2
+Joy	18	117	24	24	2
+Joy	19	16	22	22	2
+Joy	42	14	11	11	2
+Joy	42	15	22	22	2
+Joy	42	15	24	24	2
+Joy	44	11	12	12	3
+Joy	44	13	17	17	2
+Joy	44	14	13	13	4
+Joy	47	4	22	22	2
+Joy	49	3	4	4	3
+Joy	58	0	2	2	2
+Wisdom	18	24	4	5	2
+Wisdom	18	31	8	8	3
+Wisdom	18	36	23	23	2
+Wisdom	18	36	23	24	2
+Wisdom	18	118	105	105	3
+Wisdom	19	0	7	7	2
+Wisdom	19	1	6	6	2
+Wisdom	19	2	5	6	4
+Wisdom	19	2	13	18	3
+Wisdom	19	9	23	23	2
+Wisdom	19	10	14	14	2
+Wisdom	19	11	15	15	2
+Wisdom	19	15	9	9	2
+Wisdom	19	18	20	20	2
+Wisdom	22	29	21	21	2
+Wisdom	22	57	11	11	2
+Wisdom	39	6	7	11	2
+Wisdom	42	13	26	26	2
+Wisdom	42	15	13	13	3
+Wisdom	48	4	15	17	2
+Wisdom	58	0	5	5	5
+Wisdom	58	0	5	6	2
+Wisdom	58	2	17	17	4
+Grace	18	22	6	6	2
+Grace	18	102	1	22	2
+Grace	24	2	22	23	2
+Grace	32	5	8	8	2
+Grace	39	4	7	7	5
+Grace	39	8	13	13	4
+Grace	41	5	36	36	6
+Grace	41	5	36	37	2
+Grace	42	0	16	16	3
+Grace	44	2	24	24	2
+Grace	44	4	8	8	2
+Grace	44	5	14	14	5
+Grace	44	10	6	6	4
+Grace	45	14	10	10	3
+Grace	46	11	9	9	6
+Grace	48	1	8	8	3
+Grace	48	1	8	9	7
+Grace	55	1	11	14	2
+Grace	57	3	16	16	4
+Grace	58	1	13	13	5
+Grace	58	3	6	6	4
+Grace	59	0	3	3	3
+Grace	61	0	9	9	2
+Salvation	39	6	21	21	2
+Salvation	39	8	6	8	2
+Salvation	39	24	46	46	3
+Salvation	40	15	15	16	3
+Salvation	42	2	1	5	4
+Salvation	42	2	3	3	10
+Salvation	42	2	16	16	6
+Salvation	42	2	22	26	3
+Salvation	42	2	36	36	2
+Salvation	42	4	24	24	3
+Salvation	42	5	44	44	2
+Salvation	42	5	50	71	2
+Salvation	42	13	6	6	3
+Salvation	42	16	3	3	4
+Salvation	43	1	38	38	2
+Salvation	43	1	38	39	3
+Salvation	43	3	12	12	3
+Salvation	44	5	23	23	5
+Salvation	44	9	9	9	3
+Salvation	44	9	13	13	2
+Salvation	46	4	17	17	9
+Salvation	48	1	8	8	2
+Salvation	48	1	8	9	5
+Salvation	55	2	5	5	4
+Salvation	59	0	3	5	5
+Salvation	59	0	23	23	4
+Salvation	59	2	18	22	2
+Salvation	61	0	7	7	3
+Salvation	61	0	9	9	2
+Repentance	13	6	14	14	2
+Repentance	19	27	13	13	2
+Repentance	39	2	2	2	2
+Repentance	39	2	8	8	2
+Repentance	39	3	17	17	3
+Repentance	40	0	15	15	2
+Repentance	41	4	32	32	2
+Repentance	41	12	3	3	2
+Repentance	41	14	7	7	2
+Repentance	43	1	38	38	2
+Repentance	43	2	19	19	3
+Repentance	43	10	18	18	2
+Repentance	43	16	30	30	2
+Repentance	44	1	4	4	2
+Repentance	60	2	9	9	3
+Repentance	61	0	9	9	2
+Repentance	65	2	19	19	2
+Obedience	1	22	22	22	2
+Obedience	18	118	30	30	2
+Obedience	22	0	19	19	2
+Obedience	41	5	46	46	2
+Obedience	41	10	28	28	2
+Obedience	42	13	15	15	5
+Obedience	43	4	29	29	3
+Obedience	59	0	14	14	3
+Obedience	61	4	3	3	2
+Holiness	2	19	26	26	2
+Holiness	8	1	2	2	2
+Holiness	18	50	10	10	3
+Holiness	18	118	9	9	4
+Holiness	39	4	8	8	5
+Holiness	39	4	48	48	2
+Holiness	44	5	22	22	2
+Holiness	44	11	1	1	2
+Holiness	44	12	14	14	2
+Holiness	45	5	18	18	3
+Holiness	46	6	1	1	2
+Holiness	47	4	19	21	2
+Holiness	49	3	8	8	2
+Holiness	50	2	5	5	2
+Holiness	51	3	3	5	2
+Holiness	53	3	12	12	3
+Holiness	57	11	14	14	2
+Holiness	57	12	4	4	3
+Holiness	59	0	15	16	2
+Holiness	59	1	9	9	2
+Holiness	61	0	9	9	2
+Service	19	10	25	25	2
+Service	19	18	17	17	2
+Service	22	57	10	10	2
+Service	39	4	16	16	2
+Service	39	19	28	28	3
+Service	39	22	11	11	2
+Service	39	24	35	40	2
+Service	40	8	35	35	2
+Service	40	9	44	45	2
+Service	40	9	45	45	4
+Service	41	5	38	38	2
+Service	42	11	26	26	2
+Service	42	12	12	14	2
+Service	43	19	35	35	5
+Service	44	11	11	11	2
+Service	47	4	13	13	4
+Service	47	4	13	14	3
+Service	49	1	1	11	2
+Service	50	2	23	24	2
+Service	59	3	9	11	4
+Service	59	3	10	10	7
+Service	59	3	10	11	4
+Giving	19	2	27	27	2
+Giving	19	10	24	25	2
+Giving	19	12	11	11	2
+Giving	19	18	17	17	2
+Giving	19	21	7	7	2
+Giving	20	4	10	10	2
+Giving	38	2	10	10	2
+Giving	39	5	1	4	2
+Giving	39	5	24	24	2
+Giving	40	11	41	44	2
+Giving	41	5	30	30	2
+Giving	41	5	38	38	5
+Giving	41	11	15	15	2
+Giving	43	19	35	35	4
+Giving	46	8	6	6	3
+Giving	46	8	7	7	5
+Giving	53	5	10	10	2
+Giving	53	5	17	19	2
+Giving	57	12	5	5	2
+Giving	57	12	16	16	2
+Work	0	1	15	15	2
+Work	18	89	17	17	2
+Work	19	11	24	24	2
+Work	19	13	23	23	2
+Work	19	15	3	3	4
+Work	19	17	9	9	2
+Work	20	2	12	13	3
+Work	20	4	18	20	2
+Work	45	9	31	31	2
+Work	48	3	28	28	2
+Work	50	2	17	17	2
+Work	50	2	23	23	4
+Work	50	2	23	24	2
+Work	52	2	10	10	2
+Marriage	0	1	18	18	2
+Marriage	0	1	24	24	4
+Marriage	19	17	22	22	4
+Marriage	19	18	14	14	2
+Marriage	19	20	9	9	2
+Marriage	39	18	2	9	2
+Marriage	45	6	1	40	4
+Marriage	45	12	4	7	3
+Marriage	46	5	14	14	3
+Marriage	48	4	22	33	3
+Marriage	48	4	25	33	2
+Marriage	57	12	4	4	4
+Marriage	59	2	7	7	2
+Family	0	0	28	28	2
+Family	0	1	24	24	2
+Family	1	19	12	12	4
+Family	4	5	6	9	2
+Family	5	23	15	15	2
+Family	18	126	3	3	2
+Family	18	126	3	5	2
+Family	18	127	3	3	2
+Family	19	0	8	9	2
+Family	19	5	20	20	2
+Family	19	12	24	24	3
+Family	19	16	6	6	2
+Family	19	21	6	6	4
+Family	19	22	13	13	2
+Family	19	28	15	15	3
+Family	19	28	17	17	3
+Family	22	53	13	13	2
+Family	39	17	10	10	2
+Family	39	18	14	14	2
+Family	42	14	12	17	2
+Family	48	2	14	15	2
+Family	48	5	1	4	2
+Family	48	5	4	4	4
+Family	50	2	20	20	3
+Family	50	2	21	21	3
+Family	53	2	5	5	3
+Family	53	4	8	8	3
+Family	57	11	7	11	2
+Suffering	18	33	19	19	2
+Suffering	42	15	33	33	3
+Suffering	44	4	3	4	2
+Suffering	44	4	3	5	4
+Suffering	44	7	18	18	3
+Suffering	44	7	28	28	2
+Suffering	44	11	12	12	2
+Suffering	45	9	13	13	2
+Suffering	46	3	17	17	2
+Suffering	49	0	29	29	2
+Suffering	49	2	10	10	2
+Suffering	54	2	12	12	2
+Suffering	58	0	2	4	5
+Suffering	58	0	12	12	4
+Suffering	59	3	12	13	3
+Suffering	59	4	10	10	3
+Suffering	65	20	4	4	2
+Comfort	5	0	9	9	2
+Comfort	18	22	4	4	4
+Comfort	18	33	18	18	4
+Comfort	18	55	8	8	2
+Comfort	18	72	26	26	2
+Comfort	18	90	1	16	2
+Comfort	18	118	50	50	3
+Comfort	18	118	76	76	3
+Comfort	18	146	3	3	5
+Comfort	20	2	1	17	2
+Comfort	22	40	10	10	3
+Comfort	22	48	13	13	2
+Comfort	22	50	12	12	2
+Comfort	39	4	1	48	2
+Comfort	39	4	4	4	6
+Comfort	39	10	28	30	4
+Comfort	42	2	16	16	2
+Comfort	42	13	27	27	2
+Comfort	42	15	22	22	3
+Comfort	42	15	33	33	2
+Comfort	44	7	18	18	2
+Comfort	44	7	26	28	2
+Comfort	44	11	2	2	2
+Comfort	46	0	3	4	8
+Comfort	51	3	13	13	2
+Comfort	59	4	7	7	4
+Comfort	65	20	4	4	5
+Temptation	39	3	1	11	3
+Temptation	39	25	41	41	9
+Temptation	40	13	38	38	3
+Temptation	41	21	40	40	2
+Temptation	45	9	13	13	13
+Temptation	48	3	27	27	2
+Temptation	48	5	11	11	4
+Temptation	57	1	18	18	5
+Temptation	58	0	2	4	2
+Temptation	58	0	3	3	2
+Temptation	58	0	12	12	2
+Temptation	58	0	12	16	6
+Temptation	58	3	7	7	7
+Anger	1	13	14	14	3
+Anger	1	22	22	22	2
+Anger	4	30	6	6	4
+Anger	18	34	1	28	2
+Anger	18	36	1	5	2
+Anger	18	36	8	8	5
+Anger	18	56	6	6	3
+Anger	18	70	10	10	2
+Anger	18	108	2	5	6
+Anger	18	137	7	7	3
+Anger	19	13	29	29	6
+Anger	19	14	1	1	4
+Anger	19	14	18	18	2
+Anger	19	15	7	7	3
+Anger	19	15	32	32	2
+Anger	19	18	11	11	3
+Anger	19	23	17	17	4
+Anger	19	28	11	11	3
+Anger	20	6	9	9	3
+Anger	39	4	22	22	2
+Anger	39	4	43	48	3
+Anger	41	5	27	36	7
+Anger	41	22	34	34	2
+Anger	44	11	14	14	5
+Anger	44	11	20	20	3
+Anger	48	3	26	26	4
+Anger	48	3	26	27	3
+Anger	48	3	31	31	3
+Anger	50	2	8	8	2
+Anger	58	0	19	19	4
+Anger	58	0	19	20	3
+Anger	58	0	20	20	4
+The tongue	1	22	1	1	2
+The tongue	2	18	16	16	2
+The tongue	18	33	13	13	2
+The tongue	18	100	5	5	2
+The tongue	18	140	3	3	2
+The tongue	19	9	18	18	2
+The tongue	19	9	19	19	2
+The tongue	19	10	9	9	2
+The tongue	19	10	13	13	3
+The tongue	19	11	18	18	3
+The tongue	19	12	3	3	2
+The tongue	19	14	1	1	2
+The tongue	19	14	4	4	3
+The tongue	19	15	28	28	4
+The tongue	19	17	8	8	2
+The tongue	19	17	21	21	3
+The tongue	19	19	19	19	3
+The tongue	19	20	23	23	3
+The tongue	19	25	20	20	3
+The tongue	44	0	29	29	2
+The tongue	46	11	20	20	2
+The tongue	48	3	29	29	3
+The tongue	53	4	13	13	2
+The tongue	58	0	26	26	3
+The tongue	58	2	1	18	2
+The tongue	58	2	5	5	2
+The tongue	58	2	6	6	2
+The tongue	58	2	8	8	3
+The tongue	58	3	11	11	2
+The tongue	59	2	10	10	3
+Contentment	18	36	3	5	2
+Contentment	19	15	8	8	2
+Contentment	22	25	3	3	3
+Contentment	39	5	25	25	2
+Contentment	39	5	33	33	3
+Contentment	41	11	15	15	4
+Contentment	45	6	17	17	2
+Contentment	46	11	10	10	3
+Contentment	49	3	11	11	2
+Contentment	49	3	11	13	7
+Contentment	49	3	19	19	3
+Contentment	53	5	6	6	4
+Contentment	53	5	6	8	6
+Contentment	53	5	6	11	4
+Contentment	57	12	5	5	7
+Gratitude	12	15	34	34	2
+Gratitude	18	27	7	7	2
+Gratitude	18	49	23	23	2
+Gratitude	18	68	30	30	2
+Gratitude	18	99	1	5	2
+Gratitude	18	99	4	4	3
+Gratitude	18	105	1	1	2
+Gratitude	18	106	1	1	2
+Gratitude	18	117	24	24	5
+Gratitude	18	135	1	1	4
+Gratitude	43	23	3	3	2
+Gratitude	44	7	28	28	2
+Gratitude	48	0	16	16	3
+Gratitude	48	4	20	20	3
+Gratitude	49	3	6	6	2
+Gratitude	50	2	15	15	3
+Gratitude	50	2	15	17	2
+Gratitude	50	2	15	20	2
+Gratitude	50	2	17	17	5
+Gratitude	50	3	2	2	3
+Gratitude	51	4	16	18	2
+Gratitude	51	4	18	18	7
+Gratitude	57	11	28	28	3
+Gratitude	58	0	17	17	4
+The Holy Spirit	19	1	1	5	2
+The Holy Spirit	42	13	15	17	3
+The Holy Spirit	42	13	26	26	4
+The Holy Spirit	42	14	15	15	2
+The Holy Spirit	42	14	26	26	2
+The Holy Spirit	42	15	13	13	3
+The Holy Spirit	43	0	8	8	2
+The Holy Spirit	43	1	33	33	3
+The Holy Spirit	43	1	38	38	4
+The Holy Spirit	43	3	31	31	2
+The Holy Spirit	45	1	10	10	3
+The Holy Spirit	45	5	19	19	2
+The Holy Spirit	47	0	12	12	2
+The Holy Spirit	47	4	22	23	4
+The Holy Spirit	48	3	30	30	2
+The Holy Spirit	54	0	7	7	2
+The Holy Spirit	55	2	5	5	2
+The Holy Spirit	61	1	27	27	2
+The Word	18	24	5	5	2
+The Word	18	118	105	105	2
+The Word	18	118	160	160	2
+The Word	18	144	18	18	2
+The Word	19	11	22	22	2
+The Word	19	29	5	5	2
+The Word	22	39	8	8	2
+The Word	22	54	11	11	2
+The Word	39	3	4	4	2
+The Word	42	0	1	1	2
+The Word	42	0	14	14	2
+The Word	42	3	24	24	3
+The Word	42	7	32	32	7
+The Word	42	13	6	6	7
+The Word	42	15	13	13	4
+The Word	42	16	17	17	4
+The Word	45	12	4	6	2
+The Word	48	5	14	14	2
+The Word	48	5	17	17	2
+The Word	54	1	15	15	3
+The Word	54	2	16	17	2
+The Word	57	3	12	12	3
+The Word	61	2	18	18	2
+Friendship	17	5	14	14	2
+Friendship	19	10	17	17	5
+Friendship	19	12	20	20	2
+Friendship	19	15	28	28	2
+Friendship	19	16	9	9	2
+Friendship	19	16	17	17	5
+Friendship	19	17	24	24	7
+Friendship	19	18	17	17	2
+Friendship	19	21	24	25	2
+Friendship	19	26	6	6	2
+Friendship	19	26	9	9	3
+Friendship	19	26	17	17	5
+Friendship	19	30	26	26	3
+Friendship	20	3	9	10	2
+Friendship	20	3	9	12	5
+Friendship	41	5	35	35	5
+Friendship	42	14	13	13	5
+Friendship	45	12	4	7	3
+Friendship	45	14	33	33	4
+Friendship	47	5	10	10	2
+Friendship	48	3	32	32	8
+Friendship	50	2	12	12	4
+Friendship	51	4	11	11	4
+Friendship	57	9	24	25	2
+Friendship	59	2	9	9	2
+Friendship	59	3	8	10	2
+Friendship	61	2	18	18	2
+Rest	0	1	3	3	2
+Rest	1	19	8	11	4
+Rest	1	30	13	17	2
+Rest	1	32	14	14	2
+Rest	2	22	3	3	2
+Rest	18	3	8	8	3
+Rest	18	22	1	2	2
+Rest	18	36	7	7	2
+Rest	18	61	1	1	2
+Rest	18	90	1	2	2
+Rest	18	126	2	2	2
+Rest	22	57	13	13	2
+Rest	22	57	13	14	2
+Rest	23	5	16	16	2
+Rest	39	10	28	28	2
+Rest	39	10	28	30	2
+Rest	40	1	27	27	2
+Rest	40	5	31	31	2
+Rest	41	3	16	16	2
+Rest	49	3	6	7	2
+Rest	50	1	16	17	2
+Rest	57	3	9	9	2
+Rest	57	3	9	10	2
+The church	19	26	17	17	2
+The church	39	15	18	18	3
+The church	39	17	20	20	2
+The church	43	1	42	42	3
+The church	43	1	42	47	2
+The church	44	11	4	5	2
+The church	44	15	17	17	2
+The church	45	0	9	9	2
+The church	46	5	14	14	2
+The church	46	12	14	14	2
+The church	47	5	2	2	2
+The church	48	0	22	23	2
+The church	50	0	18	18	3
+The church	50	2	16	16	2
+The church	51	4	11	11	2
+The church	57	9	24	25	2
+The church	57	9	25	25	2
+The church	61	0	3	3	2
+The church	61	0	7	7	2
+Baptism	39	2	11	11	2
+Baptism	39	2	16	16	2
+Baptism	39	27	19	19	3
+Baptism	39	27	19	20	2
+Baptism	40	15	16	16	4
+Baptism	42	2	5	5	4
+Baptism	43	1	38	38	5
+Baptism	43	1	41	41	2
+Baptism	43	21	16	16	4
+Baptism	44	5	3	3	2
+Baptism	44	5	3	4	2
+Baptism	44	5	4	4	2
+Baptism	45	11	13	13	3
+Baptism	47	2	27	27	2
+Baptism	48	3	5	5	2
+Baptism	59	2	21	21	4
+His coming	39	23	42	44	2
+His coming	39	23	44	44	2
+His coming	42	13	2	2	2
+His coming	43	0	10	11	2
+His coming	45	1	9	9	2
+His coming	57	8	28	28	2
+His coming	61	1	28	28	2
+His coming	65	0	7	7	3
+His coming	65	2	11	11	2
+His coming	65	20	4	4	2
+His coming	65	21	12	12	2
+His coming	65	21	20	20	2
+Faith	0	17	14	14	0
+Faith	1	22	19	19	0
+Faith	3	10	23	23	0
+Faith	3	13	11	11	0
+Faith	4	25	2	2	0
+Faith	8	29	6	6	0
+Faith	8	29	8	8	0
+Faith	12	4	20	20	0
+Faith	13	12	18	18	0
+Faith	13	15	8	8	0
+Faith	17	12	2	2	0
+Faith	17	12	15	15	0
+Faith	17	21	28	28	0
+Faith	17	22	13	13	0
+Faith	17	27	28	28	0
+Faith	18	17	2	2	0
+Faith	18	21	8	8	0
+Faith	18	24	8	8	0
+Faith	18	26	13	13	0
+Faith	18	31	8	8	0
+Faith	18	32	11	11	0
+Faith	18	33	4	4	0
+Faith	18	36	3	3	0
+Faith	18	36	4	4	0
+Faith	18	36	7	7	0
+Faith	18	39	5	5	0
+Faith	18	41	11	11	0
+Faith	18	54	22	22	0
+Faith	18	61	8	8	0
+Faith	18	72	28	28	0
+Faith	18	84	7	7	0
+Faith	18	90	3	3	0
+Faith	18	90	14	14	0
+Faith	18	104	3	3	0
+Faith	18	114	9	9	0
+Faith	18	117	6	6	0
+Faith	18	118	10	10	0
+Faith	18	124	1	1	0
+Faith	18	145	3	3	0
+Faith	19	3	5	5	0
+Faith	19	7	17	17	0
+Faith	19	13	26	26	0
+Faith	19	15	3	3	0
+Faith	19	15	9	9	0
+Faith	19	21	19	19	0
+Faith	19	22	4	4	0
+Faith	19	22	17	17	0
+Faith	19	25	12	12	0
+Faith	19	27	26	26	0
+Faith	20	8	1	1	0
+Faith	22	8	6	6	0
+Faith	22	11	2	2	0
+Faith	22	29	21	21	0
+Faith	22	30	1	1	0
+Faith	22	39	1	1	0
+Faith	22	44	13	13	0
+Faith	22	47	17	17	0
+Faith	22	54	8	8	0
+Faith	22	56	19	19	0
+Faith	23	2	12	12	0
+Faith	23	9	23	23	0
+Faith	23	16	7	7	0
+Faith	23	28	13	13	0
+Faith	23	29	18	18	0
+Faith	23	30	1	1	0
+Faith	23	31	27	27	0
+Faith	24	2	26	26	0
+Faith	24	2	37	37	0
+Faith	25	33	11	11	0
+Faith	27	1	14	14	0
+Faith	27	2	5	5	0
+Faith	27	13	2	2	0
+Faith	29	8	8	8	0
+Faith	32	3	12	12	0
+Faith	32	4	4	4	0
+Faith	32	4	5	5	0
+Faith	32	6	14	14	0
+Faith	35	2	14	14	0
+Faith	37	7	6	6	0
+Faith	37	8	9	9	0
+Faith	37	11	5	5	0
+Faith	37	13	20	20	0
+Faith	39	5	25	25	0
+Faith	39	5	33	33	0
+Faith	39	6	11	11	0
+Faith	39	16	20	20	0
+Faith	39	17	19	19	0
+Faith	39	18	26	26	0
+Faith	39	20	21	21	0
+Faith	40	8	23	23	0
+Faith	40	9	27	27	0
+Faith	40	15	16	16	0
+Faith	41	1	52	52	0
+Faith	41	7	21	21	0
+Faith	41	10	8	8	0
+Faith	41	10	9	9	0
+Faith	41	10	28	28	0
+Faith	41	11	29	29	0
+Faith	41	11	31	31	0
+Faith	41	16	6	6	0
+Faith	42	2	18	18	0
+Faith	42	2	36	36	0
+Faith	42	3	10	10	0
+Faith	42	4	24	24	0
+Faith	42	5	27	27	0
+Faith	42	5	35	35	0
+Faith	42	5	37	37	0
+Faith	42	5	40	40	0
+Faith	42	5	44	44	0
+Faith	42	7	24	24	0
+Faith	42	13	1	1	0
+Faith	42	13	6	6	0
+Faith	42	13	13	13	0
+Faith	42	13	21	21	0
+Faith	42	13	27	27	0
+Faith	42	14	7	7	0
+Faith	42	15	23	23	0
+Faith	42	15	24	24	0
+Faith	42	15	33	33	0
+Faith	43	12	39	39	0
+Faith	43	15	31	31	0
+Faith	43	19	21	21	0
+Faith	44	0	16	16	0
+Faith	44	3	5	5	0
+Faith	44	3	18	18	0
+Faith	44	7	15	15	0
+Faith	44	7	24	24	0
+Faith	44	9	9	9	0
+Faith	44	9	14	14	0
+Faith	44	10	6	6	0
+Faith	44	11	16	16	0
+Faith	45	2	18	18	0
+Faith	45	7	1	1	0
+Faith	45	9	31	31	0
+Faith	45	12	2	2	0
+Faith	45	12	13	13	0
+Faith	45	15	2	2	0
+Faith	46	3	18	18	0
+Faith	46	4	17	17	0
+Faith	47	1	20	20	0
+Faith	47	2	2	2	0
+Faith	47	2	5	5	0
+Faith	47	2	14	14	0
+Faith	47	2	22	22	0
+Faith	47	4	6	6	0
+Faith	47	5	10	10	0
+Faith	48	0	12	12	0
+Faith	48	1	10	10	0
+Faith	48	5	1	1	0
+Faith	49	2	21	21	0
+Faith	49	3	6	6	0
+Faith	49	3	7	7	0
+Faith	49	3	13	13	0
+Faith	50	2	16	16	0
+Faith	50	2	17	17	0
+Faith	51	1	13	13	0
+Faith	54	0	7	7	0
+Faith	57	2	12	12	0
+Faith	57	2	18	18	0
+Faith	57	5	12	12	0
+Faith	57	6	19	19	0
+Faith	57	6	25	25	0
+Faith	57	9	22	22	0
+Faith	57	9	38	38	0
+Faith	57	9	39	39	0
+Faith	57	10	7	7	0
+Faith	57	10	13	13	0
+Faith	57	10	27	27	0
+Faith	57	12	6	6	0
+Faith	58	0	5	5	0
+Faith	58	3	15	15	0
+Faith	58	4	15	15	0
+Faith	58	4	16	16	0
+Faith	59	4	7	7	0
+Faith	60	2	14	14	0
+Faith	61	2	22	22	0
+Faith	61	3	12	12	0
+Faith	61	4	10	10	0
+Faith	65	13	8	8	0
+Hope	1	18	4	4	0
+Hope	6	15	28	28	0
+Hope	17	16	9	9	0
+Hope	17	22	13	13	0
+Hope	18	15	9	9	0
+Hope	18	24	3	3	0
+Hope	18	24	5	5	0
+Hope	18	24	21	21	0
+Hope	18	26	13	13	0
+Hope	18	32	11	11	0
+Hope	18	36	34	34	0
+Hope	18	39	1	1	0
+Hope	18	39	5	5	0
+Hope	18	41	11	11	0
+Hope	18	61	8	8	0
+Hope	18	83	7	7	0
+Hope	18	91	13	13	0
+Hope	18	102	5	5	0
+Hope	18	122	2	2	0
+Hope	18	137	3	3	0
+Hope	21	7	5	5	0
+Hope	22	7	17	17	0
+Hope	22	24	9	9	0
+Hope	22	29	18	18	0
+Hope	22	39	1	1	0
+Hope	22	54	8	8	0
+Hope	22	54	12	12	0
+Hope	23	2	12	12	0
+Hope	23	29	18	18	0
+Hope	23	30	1	1	0
+Hope	24	2	25	25	0
+Hope	24	2	26	26	0
+Hope	25	33	11	11	0
+Hope	27	1	14	14	0
+Hope	27	2	5	5	0
+Hope	27	13	2	2	0
+Hope	29	8	8	8	0
+Hope	32	3	12	12	0
+Hope	32	4	4	4	0
+Hope	32	6	14	14	0
+Hope	35	2	14	14	0
+Hope	37	8	9	9	0
+Hope	37	9	12	12	0
+Hope	37	11	5	5	0
+Hope	37	13	20	20	0
+Hope	42	13	1	1	0
+Hope	42	13	17	17	0
+Hope	42	13	20	20	0
+Hope	42	13	27	27	0
+Hope	43	19	21	21	0
+Hope	44	4	2	2	0
+Hope	44	7	10	10	0
+Hope	44	7	24	24	0
+Hope	44	7	25	25	0
+Hope	44	13	17	17	0
+Hope	45	2	16	16	0
+Hope	45	9	11	11	0
+Hope	45	12	13	13	0
+Hope	46	0	22	22	0
+Hope	46	3	16	16	0
+Hope	46	3	18	18	0
+Hope	46	4	17	17	0
+Hope	47	1	20	20	0
+Hope	47	3	6	6	0
+Hope	47	4	6	6	0
+Hope	47	5	9	9	0
+Hope	49	0	20	20	0
+Hope	49	3	4	4	0
+Hope	49	3	6	6	0
+Hope	51	0	10	10	0
+Hope	54	0	12	12	0
+Hope	57	5	12	12	0
+Hope	57	5	15	15	0
+Hope	57	9	22	22	0
+Hope	57	9	36	36	0
+Hope	57	9	39	39	0
+Hope	57	10	7	7	0
+Hope	57	10	13	13	0
+Hope	57	10	27	27	0
+Hope	57	11	3	3	0
+Hope	58	0	3	3	0
+Hope	58	4	7	7	0
+Hope	59	0	23	23	0
+Hope	59	3	13	13	0
+Hope	60	0	20	20	0
+Hope	61	3	4	4	0
+Hope	61	4	4	4	0
+Hope	65	1	3	3	0
+Hope	65	2	20	20	0
+Hope	65	3	7	7	0
+Hope	65	13	8	8	0
+Love	2	18	18	18	0
+Love	19	9	12	12	0
+Love	19	16	9	9	0
+Love	24	2	21	21	0
+Love	39	6	12	12	0
+Love	39	8	13	13	0
+Love	40	11	6	6	0
+Love	41	1	14	14	0
+Love	42	0	14	14	0
+Love	42	0	18	18	0
+Love	42	0	29	29	0
+Love	42	2	15	15	0
+Love	42	2	36	36	0
+Love	42	5	40	40	0
+Love	42	9	11	11	0
+Love	42	9	15	15	0
+Love	42	9	28	28	0
+Love	42	14	16	16	0
+Love	42	14	17	17	0
+Love	44	4	6	6	0
+Love	44	4	8	8	0
+Love	44	4	10	10	0
+Love	44	7	32	32	0
+Love	44	11	9	9	0
+Love	44	14	1	1	0
+Love	45	7	9	9	0
+Love	45	8	19	19	0
+Love	45	9	24	24	0
+Love	45	11	26	26	0
+Love	45	12	1	1	0
+Love	46	4	19	19	0
+Love	47	4	6	6	0
+Love	47	4	21	21	0
+Love	47	5	2	2	0
+Love	48	3	32	32	0
+Love	48	4	2	2	0
+Love	51	4	8	8	0
+Love	53	0	15	15	0
+Love	55	2	3	3	0
+Love	58	2	14	14	0
+Love	58	4	20	20	0
+Love	59	1	16	16	0
+Love	59	1	24	24	0
+Love	61	1	7	7	0
+Love	61	1	10	10	0
+Love	61	2	10	10	0
+Love	61	2	23	23	0
+Love	61	3	7	7	0
+Love	61	3	9	9	0
+Love	61	3	10	10	0
+Love	61	3	11	11	0
+Love	61	3	16	16	0
+Love	61	3	20	20	0
+Love	61	3	21	21	0
+Love	62	0	4	4	0
+Prayer	0	19	17	17	0
+Prayer	4	3	7	7	0
+Prayer	4	3	29	29	0
+Prayer	8	0	15	15	0
+Prayer	8	29	6	6	0
+Prayer	10	2	5	5	0
+Prayer	10	2	7	7	0
+Prayer	11	3	33	33	0
+Prayer	13	0	10	10	0
+Prayer	13	29	20	20	0
+Prayer	13	31	20	20	0
+Prayer	13	32	18	18	0
+Prayer	17	0	21	21	0
+Prayer	17	21	26	26	0
+Prayer	17	22	12	12	0
+Prayer	18	5	9	9	0
+Prayer	18	9	4	4	0
+Prayer	18	15	9	9	0
+Prayer	18	24	14	14	0
+Prayer	18	26	8	8	0
+Prayer	18	30	22	22	0
+Prayer	18	33	1	1	0
+Prayer	18	33	5	5	0
+Prayer	18	33	10	10	0
+Prayer	18	33	15	15	0
+Prayer	18	33	17	17	0
+Prayer	18	36	4	4	0
+Prayer	18	39	8	8	0
+Prayer	18	49	15	15	0
+Prayer	18	50	15	15	0
+Prayer	18	54	16	16	0
+Prayer	18	54	17	17	0
+Prayer	18	54	22	22	0
+Prayer	18	59	2	2	0
+Prayer	18	61	8	8	0
+Prayer	18	67	35	35	0
+Prayer	18	68	32	32	0
+Prayer	18	68	33	33	0
+Prayer	18	69	4	4	0
+Prayer	18	85	3	3	0
+Prayer	18	85	5	5	0
+Prayer	18	90	15	15	0
+Prayer	18	101	17	17	0
+Prayer	18	104	3	3	0
+Prayer	18	110	9	9	0
+Prayer	18	118	11	11	0
+Prayer	18	118	12	12	0
+Prayer	18	144	18	18	0
+Prayer	19	2	5	5	0
+Prayer	19	3	4	4	0
+Prayer	19	7	17	17	0
+Prayer	19	9	24	24	0
+Prayer	19	14	8	8	0
+Prayer	19	14	29	29	0
+Prayer	19	15	3	3	0
+Prayer	19	27	9	9	0
+Prayer	19	27	13	13	0
+Prayer	20	4	2	2	0
+Prayer	21	2	2	2	0
+Prayer	22	44	3	3	0
+Prayer	22	44	19	19	0
+Prayer	22	47	6	6	0
+Prayer	22	58	20	20	0
+Prayer	22	62	19	19	0
+Prayer	22	63	8	8	0
+Prayer	22	64	24	24	0
+Prayer	23	7	22	22	0
+Prayer	23	14	16	16	0
+Prayer	23	16	10	10	0
+Prayer	23	32	6	6	0
+Prayer	23	50	9	9	0
+Prayer	24	2	40	40	0
+Prayer	25	17	27	27	0
+Prayer	25	32	11	11	0
+Prayer	26	2	16	16	0
+Prayer	28	1	32	32	0
+Prayer	29	2	7	7	0
+Prayer	32	6	15	15	0
+Prayer	35	1	2	2	0
+Prayer	39	3	4	4	0
+Prayer	39	4	12	12	0
+Prayer	39	5	25	25	0
+Prayer	39	5	33	33	0
+Prayer	39	6	8	8	0
+Prayer	39	6	11	11	0
+Prayer	39	9	19	19	0
+Prayer	39	9	20	20	0
+Prayer	39	11	50	50	0
+Prayer	39	12	22	22	0
+Prayer	39	12	35	35	0
+Prayer	39	13	23	23	0
+Prayer	39	17	19	19	0
+Prayer	39	25	42	42	0
+Prayer	40	10	25	25	0
+Prayer	40	13	38	38	0
+Prayer	41	10	8	8	0
+Prayer	41	10	9	9	0
+Prayer	41	10	11	11	0
+Prayer	41	11	29	29	0
+Prayer	41	11	30	30	0
+Prayer	41	17	7	7	0
+Prayer	41	20	36	36	0
+Prayer	41	21	46	46	0
+Prayer	42	3	10	10	0
+Prayer	42	3	34	34	0
+Prayer	42	5	40	40	0
+Prayer	42	7	37	37	0
+Prayer	42	8	31	31	0
+Prayer	42	10	42	42	0
+Prayer	42	13	13	13	0
+Prayer	42	14	16	16	0
+Prayer	42	15	23	23	0
+Prayer	42	15	24	24	0
+Prayer	42	16	15	15	0
+Prayer	43	1	21	21	0
+Prayer	43	8	40	40	0
+Prayer	43	18	18	18	0
+Prayer	44	4	2	2	0
+Prayer	44	7	15	15	0
+Prayer	44	9	12	12	0
+Prayer	44	11	2	2	0
+Prayer	44	14	13	13	0
+Prayer	45	9	13	13	0
+Prayer	46	0	11	11	0
+Prayer	46	5	10	10	0
+Prayer	47	3	6	6	0
+Prayer	47	4	16	16	0
+Prayer	47	5	9	9	0
+Prayer	48	1	18	18	0
+Prayer	48	2	12	12	0
+Prayer	48	3	32	32	0
+Prayer	49	3	4	4	0
+Prayer	50	2	13	13	0
+Prayer	50	2	15	15	0
+Prayer	50	2	16	16	0
+Prayer	50	2	17	17	0
+Prayer	57	3	15	15	0
+Prayer	57	5	15	15	0
+Prayer	57	9	35	35	0
+Prayer	57	9	36	36	0
+Prayer	57	10	6	6	0
+Prayer	57	12	15	15	0
+Prayer	58	0	3	3	0
+Prayer	58	2	17	17	0
+Prayer	58	3	9	9	0
+Prayer	58	4	7	7	0
+Prayer	58	4	15	15	0
+Prayer	59	1	24	24	0
+Prayer	59	3	2	2	0
+Prayer	59	3	7	7	0
+Prayer	59	3	13	13	0
+Prayer	59	4	7	7	0
+Prayer	61	0	7	7	0
+Prayer	61	1	14	14	0
+Prayer	61	1	17	17	0
+Prayer	61	1	27	27	0
+Prayer	61	1	28	28	0
+Prayer	61	2	21	21	0
+Prayer	65	1	17	17	0
+Prayer	65	3	11	11	0
+Prayer	65	6	14	14	0
+Prayer	65	15	15	15	0
+Forgiveness	0	19	17	17	0
+Forgiveness	13	29	20	20	0
+Forgiveness	18	31	5	5	0
+Forgiveness	18	33	15	15	0
+Forgiveness	18	50	2	2	0
+Forgiveness	18	144	9	9	0
+Forgiveness	18	144	18	18	0
+Forgiveness	19	14	8	8	0
+Forgiveness	19	14	29	29	0
+Forgiveness	19	16	9	9	0
+Forgiveness	19	27	13	13	0
+Forgiveness	22	37	17	17	0
+Forgiveness	22	42	25	25	0
+Forgiveness	23	32	3	3	0
+Forgiveness	23	32	8	8	0
+Forgiveness	32	6	18	18	0
+Forgiveness	39	5	12	12	0
+Forgiveness	39	6	2	2	0
+Forgiveness	39	17	35	35	0
+Forgiveness	39	20	22	22	0
+Forgiveness	39	25	28	28	0
+Forgiveness	41	5	35	35	0
+Forgiveness	41	10	11	11	0
+Forgiveness	41	16	3	3	0
+Forgiveness	41	16	4	4	0
+Forgiveness	42	8	31	31	0
+Forgiveness	43	18	18	18	0
+Forgiveness	44	14	1	1	0
+Forgiveness	47	5	2	2	0
+Forgiveness	51	4	15	15	0
+Forgiveness	53	0	15	15	0
+Forgiveness	57	8	12	12	0
+Forgiveness	57	8	22	22	0
+Forgiveness	57	9	4	4	0
+Forgiveness	58	1	13	13	0
+Forgiveness	58	4	9	9	0
+Forgiveness	59	1	24	24	0
+Forgiveness	59	3	8	8	0
+Forgiveness	61	0	7	7	0
+Forgiveness	61	2	22	22	0
+Peace	3	5	26	26	0
+Peace	8	0	10	10	0
+Peace	8	0	15	15	0
+Peace	8	29	6	6	0
+Peace	12	4	20	20	0
+Peace	13	12	18	18	0
+Peace	13	15	8	8	0
+Peace	13	31	20	20	0
+Peace	17	10	18	18	0
+Peace	17	21	21	21	0
+Peace	18	2	5	5	0
+Peace	18	8	10	10	0
+Peace	18	15	8	8	0
+Peace	18	26	13	13	0
+Peace	18	33	5	5	0
+Peace	18	33	15	15	0
+Peace	18	36	5	5	0
+Peace	18	50	15	15	0
+Peace	18	54	17	17	0
+Peace	18	54	22	22	0
+Peace	18	55	3	3	0
+Peace	18	61	8	8	0
+Peace	18	84	7	7	0
+Peace	18	84	8	8	0
+Peace	18	119	6	6	0
+Peace	18	141	4	4	0
+Peace	19	2	5	5	0
+Peace	19	2	24	24	0
+Peace	19	14	8	8	0
+Peace	19	15	3	3	0
+Peace	19	15	7	7	0
+Peace	22	8	6	6	0
+Peace	22	30	1	1	0
+Peace	22	31	17	17	0
+Peace	22	39	31	31	0
+Peace	22	40	10	10	0
+Peace	22	47	22	22	0
+Peace	22	54	12	12	0
+Peace	22	56	19	19	0
+Peace	23	0	8	8	0
+Peace	23	16	7	7	0
+Peace	23	32	3	3	0
+Peace	26	2	16	16	0
+Peace	32	4	5	5	0
+Peace	39	4	8	8	0
+Peace	39	5	8	8	0
+Peace	39	5	25	25	0
+Peace	39	5	33	33	0
+Peace	39	9	19	19	0
+Peace	39	12	22	22	0
+Peace	40	3	38	38	0
+Peace	40	8	50	50	0
+Peace	41	5	35	35	0
+Peace	41	11	29	29	0
+Peace	41	11	30	30	0
+Peace	41	17	7	7	0
+Peace	42	9	13	13	0
+Peace	42	13	1	1	0
+Peace	42	14	18	18	0
+Peace	43	13	22	22	0
+Peace	44	3	18	18	0
+Peace	44	5	23	23	0
+Peace	44	7	7	7	0
+Peace	44	7	13	13	0
+Peace	44	7	14	14	0
+Peace	44	7	36	36	0
+Peace	44	12	14	14	0
+Peace	44	13	17	17	0
+Peace	44	13	19	19	0
+Peace	45	13	40	40	0
+Peace	46	0	11	11	0
+Peace	46	6	1	1	0
+Peace	46	12	11	11	0
+Peace	47	5	8	8	0
+Peace	48	2	19	19	0
+Peace	50	0	20	20	0
+Peace	50	2	17	17	0
+Peace	51	2	4	4	0
+Peace	51	3	7	7	0
+Peace	54	0	7	7	0
+Peace	54	2	12	12	0
+Peace	57	12	5	5	0
+Peace	58	0	14	14	0
+Peace	58	2	16	16	0
+Peace	58	2	17	17	0
+Peace	59	2	11	11	0
+Peace	59	3	7	7	0
+Peace	59	4	9	9	0
+Peace	61	3	4	4	0
+Peace	61	4	4	4	0
+Peace	65	2	21	21	0
+Peace	65	6	14	14	0
+Peace	65	11	11	11	0
+Fear not	0	14	1	1	0
+Fear not	0	27	15	15	0
+Fear not	1	14	2	2	0
+Fear not	3	5	26	26	0
+Fear not	4	19	1	1	0
+Fear not	4	30	7	7	0
+Fear not	4	32	26	26	0
+Fear not	4	32	27	27	0
+Fear not	4	32	29	29	0
+Fear not	5	0	6	6	0
+Fear not	8	0	10	10	0
+Fear not	8	0	15	15	0
+Fear not	8	29	6	6	0
+Fear not	10	16	13	13	0
+Fear not	13	0	7	7	0
+Fear not	13	19	17	17	0
+Fear not	13	30	20	20	0
+Fear not	13	31	8	8	0
+Fear not	17	12	15	15	0
+Fear not	17	22	13	13	0
+Fear not	18	2	6	6	0
+Fear not	18	15	5	5	0
+Fear not	18	15	8	8	0
+Fear not	18	17	6	6	0
+Fear not	18	18	7	7	0
+Fear not	18	24	8	8	0
+Fear not	18	26	4	4	0
+Fear not	18	26	9	9	0
+Fear not	18	26	13	13	0
+Fear not	18	26	14	14	0
+Fear not	18	28	11	11	0
+Fear not	18	30	3	3	0
+Fear not	18	31	8	8	0
+Fear not	18	32	11	11	0
+Fear not	18	32	20	20	0
+Fear not	18	33	5	5	0
+Fear not	18	33	9	9	0
+Fear not	18	33	15	15	0
+Fear not	18	35	7	7	0
+Fear not	18	36	3	3	0
+Fear not	18	36	5	5	0
+Fear not	18	36	7	7	0
+Fear not	18	36	17	17	0
+Fear not	18	36	18	18	0
+Fear not	18	36	24	24	0
+Fear not	18	36	25	25	0
+Fear not	18	39	5	5	0
+Fear not	18	39	17	17	0
+Fear not	18	40	12	12	0
+Fear not	18	44	7	7	0
+Fear not	18	45	1	1	0
+Fear not	18	45	7	7	0
+Fear not	18	45	11	11	0
+Fear not	18	50	10	10	0
+Fear not	18	50	15	15	0
+Fear not	18	53	4	4	0
+Fear not	18	54	17	17	0
+Fear not	18	55	11	11	0
+Fear not	18	61	2	2	0
+Fear not	18	61	6	6	0
+Fear not	18	61	8	8	0
+Fear not	18	62	7	7	0
+Fear not	18	62	8	8	0
+Fear not	18	77	52	52	0
+Fear not	18	78	13	13	0
+Fear not	18	83	11	11	0
+Fear not	18	88	13	13	0
+Fear not	18	91	10	10	0
+Fear not	18	93	17	17	0
+Fear not	18	98	4	4	0
+Fear not	18	114	9	9	0
+Fear not	18	115	1	1	0
+Fear not	18	115	7	7	0
+Fear not	18	117	6	6	0
+Fear not	18	117	8	8	0
+Fear not	18	118	80	80	0
+Fear not	18	123	8	8	0
+Fear not	18	124	1	1	0
+Fear not	18	137	7	7	0
+Fear not	18	141	4	4	0
+Fear not	18	144	14	14	0
+Fear not	18	145	3	3	0
+Fear not	18	146	12	12	0
+Fear not	19	1	7	7	0
+Fear not	19	2	7	7	0
+Fear not	19	7	14	14	0
+Fear not	19	14	8	8	0
+Fear not	19	15	3	3	0
+Fear not	19	15	9	9	0
+Fear not	19	21	19	19	0
+Fear not	19	22	4	4	0
+Fear not	19	22	17	17	0
+Fear not	19	27	26	26	0
+Fear not	19	28	23	23	0
+Fear not	22	11	2	2	0
+Fear not	22	25	3	3	0
+Fear not	22	27	12	12	0
+Fear not	22	29	21	21	0
+Fear not	22	39	1	1	0
+Fear not	22	39	11	11	0
+Fear not	22	39	29	29	0
+Fear not	22	40	13	13	0
+Fear not	22	40	14	14	0
+Fear not	22	41	16	16	0
+Fear not	22	42	1	1	0
+Fear not	22	43	2	2	0
+Fear not	22	44	22	22	0
+Fear not	22	44	24	24	0
+Fear not	22	47	17	17	0
+Fear not	22	51	7	7	0
+Fear not	22	54	1	1	0
+Fear not	22	54	8	8	0
+Fear not	22	59	19	19	0
+Fear not	23	0	7	7	0
+Fear not	23	2	12	12	0
+Fear not	23	5	16	16	0
+Fear not	23	9	23	23	0
+Fear not	23	16	7	7	0
+Fear not	23	22	3	3	0
+Fear not	23	29	18	18	0
+Fear not	23	30	1	1	0
+Fear not	23	30	10	10	0
+Fear not	23	32	3	3	0
+Fear not	24	2	26	26	0
+Fear not	25	33	11	11	0
+Fear not	25	33	23	23	0
+Fear not	26	2	16	16	0
+Fear not	27	1	14	14	0
+Fear not	27	2	5	5	0
+Fear not	27	13	2	2	0
+Fear not	29	8	8	8	0
+Fear not	31	1	2	2	0
+Fear not	32	2	8	8	0
+Fear not	32	3	12	12	0
+Fear not	32	4	4	4	0
+Fear not	32	6	7	7	0
+Fear not	32	6	14	14	0
+Fear not	35	2	14	14	0
+Fear not	36	0	2	2	0
+Fear not	37	8	9	9	0
+Fear not	37	9	12	12	0
+Fear not	37	11	5	5	0
+Fear not	37	12	9	9	0
+Fear not	37	13	20	20	0
+Fear not	39	2	2	2	0
+Fear not	39	3	17	17	0
+Fear not	39	4	6	6	0
+Fear not	39	5	8	8	0
+Fear not	39	9	19	19	0
+Fear not	39	9	28	28	0
+Fear not	39	12	44	44	0
+Fear not	39	18	29	29	0
+Fear not	39	22	4	4	0
+Fear not	40	3	38	38	0
+Fear not	41	0	13	13	0
+Fear not	41	0	30	30	0
+Fear not	41	0	79	79	0
+Fear not	41	1	10	10	0
+Fear not	41	9	19	19	0
+Fear not	41	11	4	4	0
+Fear not	41	11	29	29	0
+Fear not	41	11	30	30	0
+Fear not	41	11	31	31	0
+Fear not	41	11	32	32	0
+Fear not	41	13	11	11	0
+Fear not	41	17	7	7	0
+Fear not	41	23	49	49	0
+Fear not	42	5	27	27	0
+Fear not	42	5	37	37	0
+Fear not	42	6	37	37	0
+Fear not	42	9	11	11	0
+Fear not	42	9	14	14	0
+Fear not	42	14	4	4	0
+Fear not	42	14	7	7	0
+Fear not	42	15	33	33	0
+Fear not	43	0	8	8	0
+Fear not	43	5	8	8	0
+Fear not	43	9	38	38	0
+Fear not	43	19	24	24	0
+Fear not	43	27	31	31	0
+Fear not	44	0	17	17	0
+Fear not	44	4	5	5	0
+Fear not	44	7	31	31	0
+Fear not	44	7	32	32	0
+Fear not	44	9	3	3	0
+Fear not	44	11	16	16	0
+Fear not	44	13	17	17	0
+Fear not	44	14	13	13	0
+Fear not	45	2	18	18	0
+Fear not	45	7	1	1	0
+Fear not	45	14	55	55	0
+Fear not	46	0	11	11	0
+Fear not	46	4	1	1	0
+Fear not	46	4	13	13	0
+Fear not	46	4	21	21	0
+Fear not	47	3	5	5	0
+Fear not	47	4	1	1	0
+Fear not	48	0	12	12	0
+Fear not	48	2	12	12	0
+Fear not	48	5	10	10	0
+Fear not	49	3	19	19	0
+Fear not	50	0	8	8	0
+Fear not	50	2	15	15	0
+Fear not	50	2	17	17	0
+Fear not	52	2	16	16	0
+Fear not	53	3	8	8	0
+Fear not	54	3	18	18	0
+Fear not	57	1	15	15	0
+Fear not	57	3	16	16	0
+Fear not	57	12	5	5	0
+Fear not	58	0	5	5	0
+Fear not	58	3	10	10	0
+Fear not	59	1	25	25	0
+Fear not	59	4	4	4	0
+Fear not	60	0	11	11	0
+Fear not	61	3	12	12	0
+Fear not	65	6	17	17	0
+Fear not	65	13	8	8	0
+Fear not	65	21	1	1	0
+Fear not	65	21	17	17	0
+Strength	0	14	1	1	0
+Strength	0	27	15	15	0
+Strength	0	48	18	18	0
+Strength	1	18	4	4	0
+Strength	3	5	26	26	0
+Strength	4	19	1	1	0
+Strength	4	27	7	7	0
+Strength	4	30	3	3	0
+Strength	4	30	7	7	0
+Strength	4	30	23	23	0
+Strength	4	32	25	25	0
+Strength	4	32	27	27	0
+Strength	5	0	5	5	0
+Strength	5	0	6	6	0
+Strength	5	0	18	18	0
+Strength	5	9	25	25	0
+Strength	6	5	14	14	0
+Strength	6	15	28	28	0
+Strength	8	3	9	9	0
+Strength	8	22	16	16	0
+Strength	8	29	6	6	0
+Strength	8	29	8	8	0
+Strength	9	9	12	12	0
+Strength	9	12	28	28	0
+Strength	9	21	34	34	0
+Strength	12	18	13	13	0
+Strength	12	27	10	10	0
+Strength	13	14	7	7	0
+Strength	13	19	17	17	0
+Strength	13	31	8	8	0
+Strength	17	12	15	15	0
+Strength	17	16	9	9	0
+Strength	18	2	6	6	0
+Strength	18	17	2	2	0
+Strength	18	17	33	33	0
+Strength	18	24	3	3	0
+Strength	18	24	5	5	0
+Strength	18	24	8	8	0
+Strength	18	24	21	21	0
+Strength	18	26	1	1	0
+Strength	18	26	8	8	0
+Strength	18	26	13	13	0
+Strength	18	28	11	11	0
+Strength	18	31	8	8	0
+Strength	18	32	20	20	0
+Strength	18	33	4	4	0
+Strength	18	36	3	3	0
+Strength	18	36	5	5	0
+Strength	18	36	7	7	0
+Strength	18	36	17	17	0
+Strength	18	36	24	24	0
+Strength	18	36	34	34	0
+Strength	18	39	1	1	0
+Strength	18	40	12	12	0
+Strength	18	45	1	1	0
+Strength	18	45	7	7	0
+Strength	18	45	11	11	0
+Strength	18	52	5	5	0
+Strength	18	61	5	5	0
+Strength	18	61	8	8	0
+Strength	18	62	8	8	0
+Strength	18	67	35	35	0
+Strength	18	83	7	7	0
+Strength	18	84	8	8	0
+Strength	18	88	13	13	0
+Strength	18	91	13	13	0
+Strength	18	98	4	4	0
+Strength	18	102	5	5	0
+Strength	18	114	9	9	0
+Strength	18	117	6	6	0
+Strength	18	118	80	80	0
+Strength	18	122	2	2	0
+Strength	18	124	1	1	0
+Strength	18	129	5	5	0
+Strength	18	137	3	3	0
+Strength	18	137	7	7	0
+Strength	18	143	8	8	0
+Strength	18	144	14	14	0
+Strength	18	145	3	3	0
+Strength	18	146	12	12	0
+Strength	19	1	7	7	0
+Strength	19	2	7	7	0
+Strength	19	7	14	14	0
+Strength	19	15	3	3	0
+Strength	19	15	9	9	0
+Strength	19	19	22	22	0
+Strength	19	21	19	19	0
+Strength	19	22	4	4	0
+Strength	19	22	17	17	0
+Strength	19	27	26	26	0
+Strength	21	7	5	5	0
+Strength	22	7	17	17	0
+Strength	22	8	6	6	0
+Strength	22	11	2	2	0
+Strength	22	24	9	9	0
+Strength	22	25	3	3	0
+Strength	22	29	18	18	0
+Strength	22	29	21	21	0
+Strength	22	34	3	3	0
+Strength	22	34	4	4	0
+Strength	22	39	28	28	0
+Strength	22	40	13	13	0
+Strength	22	42	1	1	0
+Strength	22	43	2	2	0
+Strength	22	44	13	13	0
+Strength	22	44	24	24	0
+Strength	22	47	17	17	0
+Strength	22	49	4	4	0
+Strength	22	51	7	7	0
+Strength	22	59	19	19	0
+Strength	23	0	7	7	0
+Strength	23	0	8	8	0
+Strength	23	9	23	23	0
+Strength	23	16	7	7	0
+Strength	23	30	25	25	0
+Strength	24	2	25	25	0
+Strength	24	2	26	26	0
+Strength	26	5	10	10	0
+Strength	26	9	19	19	0
+Strength	26	10	32	32	0
+Strength	32	2	8	8	0
+Strength	32	6	14	14	0
+Strength	34	1	3	3	0
+Strength	35	1	2	2	0
+Strength	37	7	9	9	0
+Strength	37	9	12	12	0
+Strength	37	12	9	9	0
+Strength	39	0	23	23	0
+Strength	39	23	42	42	0
+Strength	39	25	41	41	0
+Strength	39	27	20	20	0
+Strength	40	12	33	33	0
+Strength	40	13	37	37	0
+Strength	41	0	13	13	0
+Strength	41	0	30	30	0
+Strength	41	0	79	79	0
+Strength	41	1	10	10	0
+Strength	41	9	19	19	0
+Strength	41	11	32	32	0
+Strength	41	14	17	17	0
+Strength	41	20	36	36	0
+Strength	41	23	49	49	0
+Strength	42	13	1	1	0
+Strength	42	14	4	4	0
+Strength	42	14	7	7	0
+Strength	42	14	18	18	0
+Strength	43	0	8	8	0
+Strength	43	3	13	13	0
+Strength	43	3	19	19	0
+Strength	43	5	8	8	0
+Strength	43	8	22	22	0
+Strength	43	9	38	38	0
+Strength	43	13	3	3	0
+Strength	43	13	22	22	0
+Strength	43	19	24	24	0
+Strength	43	25	11	11	0
+Strength	43	25	25	25	0
+Strength	44	4	5	5	0
+Strength	44	7	6	6	0
+Strength	44	7	15	15	0
+Strength	44	7	25	25	0
+Strength	44	7	31	31	0
+Strength	44	7	36	36	0
+Strength	44	11	16	16	0
+Strength	44	14	13	13	0
+Strength	45	2	18	18	0
+Strength	45	7	1	1	0
+Strength	45	8	25	25	0
+Strength	45	9	31	31	0
+Strength	45	13	20	20	0
+Strength	45	14	55	55	0
+Strength	45	14	58	58	0
+Strength	46	0	24	24	0
+Strength	46	3	16	16	0
+Strength	46	4	13	13	0
+Strength	46	12	11	11	0
+Strength	47	4	1	1	0
+Strength	47	5	9	9	0
+Strength	48	0	12	12	0
+Strength	48	5	13	13	0
+Strength	49	3	1	1	0
+Strength	49	3	6	6	0
+Strength	49	3	7	7	0
+Strength	50	0	8	8	0
+Strength	50	0	20	20	0
+Strength	50	2	15	15	0
+Strength	50	2	17	17	0
+Strength	50	3	12	12	0
+Strength	51	0	10	10	0
+Strength	51	1	2	2	0
+Strength	51	2	4	4	0
+Strength	51	2	8	8	0
+Strength	51	4	6	6	0
+Strength	52	1	15	15	0
+Strength	52	2	16	16	0
+Strength	53	5	12	12	0
+Strength	54	1	1	1	0
+Strength	54	1	3	3	0
+Strength	54	2	12	12	0
+Strength	54	3	5	5	0
+Strength	54	3	17	17	0
+Strength	54	3	22	22	0
+Strength	57	1	15	15	0
+Strength	57	11	3	3	0
+Strength	57	12	5	5	0
+Strength	57	12	6	6	0
+Strength	58	0	5	5	0
+Strength	59	3	7	7	0
+Strength	59	4	9	9	0
+Strength	59	4	10	10	0
+Strength	61	3	4	4	0
+Strength	61	3	18	18	0
+Strength	61	4	4	4	0
+Strength	65	1	3	3	0
+Strength	65	2	2	2	0
+Strength	65	2	21	21	0
+Strength	65	3	7	7	0
+Strength	65	6	14	14	0
+Strength	65	11	11	11	0
+Strength	65	15	15	15	0
+Humility	0	2	6	6	0
+Humility	0	17	19	19	0
+Humility	4	3	29	29	0
+Humility	4	7	2	2	0
+Humility	8	14	22	22	0
+Humility	13	11	12	12	0
+Humility	13	31	25	25	0
+Humility	13	31	26	26	0
+Humility	13	32	10	10	0
+Humility	13	32	18	18	0
+Humility	13	32	23	23	0
+Humility	17	21	29	29	0
+Humility	17	39	12	12	0
+Humility	18	33	9	9	0
+Humility	18	59	2	2	0
+Humility	18	111	1	1	0
+Humility	18	118	36	36	0
+Humility	18	137	6	6	0
+Humility	18	146	6	6	0
+Humility	19	2	16	16	0
+Humility	19	2	34	34	0
+Humility	19	20	3	3	0
+Humility	19	20	21	21	0
+Humility	19	27	13	13	0
+Humility	20	11	13	13	0
+Humility	22	1	11	11	0
+Humility	22	32	6	6	0
+Humility	22	44	19	19	0
+Humility	22	56	15	15	0
+Humility	22	57	6	6	0
+Humility	22	58	20	20	0
+Humility	22	62	19	19	0
+Humility	22	65	2	2	0
+Humility	23	7	22	22	0
+Humility	23	21	3	3	0
+Humility	23	32	6	6	0
+Humility	23	50	9	9	0
+Humility	24	2	40	40	0
+Humility	25	17	27	27	0
+Humility	25	32	11	11	0
+Humility	26	3	30	30	0
+Humility	26	3	37	37	0
+Humility	27	5	6	6	0
+Humility	27	11	6	6	0
+Humility	29	4	24	24	0
+Humility	35	1	3	3	0
+Humility	39	4	3	3	0
+Humility	39	4	7	7	0
+Humility	39	5	33	33	0
+Humility	39	10	29	29	0
+Humility	39	17	4	4	0
+Humility	39	22	12	12	0
+Humility	40	11	30	30	0
+Humility	41	0	52	52	0
+Humility	41	5	36	36	0
+Humility	41	10	42	42	0
+Humility	41	13	11	11	0
+Humility	41	17	14	14	0
+Humility	44	12	14	14	0
+Humility	44	14	1	1	0
+Humility	45	12	7	7	0
+Humility	47	4	17	17	0
+Humility	47	4	26	26	0
+Humility	48	3	32	32	0
+Humility	48	4	21	21	0
+Humility	58	2	14	14	0
+Humility	58	2	17	17	0
+Humility	58	3	5	5	0
+Humility	58	3	9	9	0
+Patience	1	18	4	4	0
+Patience	4	7	2	2	0
+Patience	4	10	14	14	0
+Patience	6	15	28	28	0
+Patience	8	0	15	15	0
+Patience	8	29	6	6	0
+Patience	13	31	20	20	0
+Patience	17	16	9	9	0
+Patience	17	22	13	13	0
+Patience	18	15	9	9	0
+Patience	18	24	3	3	0
+Patience	18	24	5	5	0
+Patience	18	24	21	21	0
+Patience	18	26	8	8	0
+Patience	18	26	13	13	0
+Patience	18	26	14	14	0
+Patience	18	32	11	11	0
+Patience	18	33	5	5	0
+Patience	18	36	34	34	0
+Patience	18	39	1	1	0
+Patience	18	39	5	5	0
+Patience	18	50	15	15	0
+Patience	18	54	17	17	0
+Patience	18	54	22	22	0
+Patience	18	61	5	5	0
+Patience	18	61	8	8	0
+Patience	18	67	35	35	0
+Patience	18	83	7	7	0
+Patience	18	91	13	13	0
+Patience	18	102	5	5	0
+Patience	18	103	27	27	0
+Patience	18	122	2	2	0
+Patience	18	125	5	5	0
+Patience	18	137	3	3	0
+Patience	18	144	15	15	0
+Patience	19	2	5	5	0
+Patience	19	9	12	12	0
+Patience	19	13	29	29	0
+Patience	19	14	8	8	0
+Patience	19	15	3	3	0
+Patience	19	16	3	3	0
+Patience	19	16	9	9	0
+Patience	19	19	22	22	0
+Patience	21	7	5	5	0
+Patience	22	7	17	17	0
+Patience	22	24	9	9	0
+Patience	22	29	18	18	0
+Patience	22	39	1	1	0
+Patience	22	54	8	8	0
+Patience	23	2	12	12	0
+Patience	23	29	18	18	0
+Patience	23	30	1	1	0
+Patience	23	32	3	3	0
+Patience	24	2	25	25	0
+Patience	24	2	26	26	0
+Patience	25	33	11	11	0
+Patience	26	2	16	16	0
+Patience	27	1	14	14	0
+Patience	27	2	5	5	0
+Patience	27	13	2	2	0
+Patience	29	8	8	8	0
+Patience	32	3	12	12	0
+Patience	32	4	4	4	0
+Patience	32	6	14	14	0
+Patience	34	1	3	3	0
+Patience	35	1	2	2	0
+Patience	35	2	14	14	0
+Patience	35	2	16	16	0
+Patience	37	8	9	9	0
+Patience	37	9	12	12	0
+Patience	37	11	5	5	0
+Patience	37	12	9	9	0
+Patience	37	13	20	20	0
+Patience	38	0	13	13	0
+Patience	39	4	10	10	0
+Patience	39	5	8	8	0
+Patience	39	5	25	25	0
+Patience	39	9	19	19	0
+Patience	39	9	22	22	0
+Patience	39	10	29	29	0
+Patience	39	12	22	22	0
+Patience	39	23	13	13	0
+Patience	39	25	41	41	0
+Patience	40	13	38	38	0
+Patience	41	5	22	22	0
+Patience	41	11	29	29	0
+Patience	41	17	7	7	0
+Patience	41	20	34	34	0
+Patience	41	20	36	36	0
+Patience	43	4	41	41	0
+Patience	44	4	2	2	0
+Patience	44	7	17	17	0
+Patience	44	7	26	26	0
+Patience	44	7	28	28	0
+Patience	44	7	35	35	0
+Patience	44	12	11	11	0
+Patience	44	14	1	1	0
+Patience	44	14	13	13	0
+Patience	45	1	9	9	0
+Patience	45	8	24	24	0
+Patience	45	8	25	25	0
+Patience	45	12	7	7	0
+Patience	45	14	58	58	0
+Patience	46	0	11	11	0
+Patience	46	0	22	22	0
+Patience	46	3	16	16	0
+Patience	46	6	1	1	0
+Patience	47	3	6	6	0
+Patience	47	4	7	7	0
+Patience	47	4	21	21	0
+Patience	48	2	13	13	0
+Patience	48	3	32	32	0
+Patience	49	0	20	20	0
+Patience	49	1	16	16	0
+Patience	49	3	4	4	0
+Patience	50	2	15	15	0
+Patience	50	2	17	17	0
+Patience	51	0	10	10	0
+Patience	54	0	12	12	0
+Patience	54	1	4	4	0
+Patience	54	3	8	8	0
+Patience	57	2	6	6	0
+Patience	57	5	15	15	0
+Patience	57	9	35	35	0
+Patience	57	11	3	3	0
+Patience	58	1	5	5	0
+Patience	58	2	14	14	0
+Patience	58	2	17	17	0
+Patience	58	4	7	7	0
+Patience	58	4	11	11	0
+Patience	59	2	17	17	0
+Patience	59	3	7	7	0
+Patience	59	3	8	8	0
+Patience	59	3	13	13	0
+Patience	59	3	19	19	0
+Patience	59	4	4	4	0
+Patience	59	4	7	7	0
+Patience	59	4	10	10	0
+Patience	61	1	15	15	0
+Patience	61	3	11	11	0
+Patience	65	1	3	3	0
+Patience	65	1	7	7	0
+Patience	65	1	10	10	0
+Patience	65	1	17	17	0
+Patience	65	2	5	5	0
+Patience	65	2	21	21	0
+Patience	65	3	7	7	0
+Patience	65	13	8	8	0
+Joy	18	0	3	3	0
+Joy	18	15	9	9	0
+Joy	18	16	15	15	0
+Joy	18	20	4	4	0
+Joy	18	35	7	7	0
+Joy	18	61	8	8	0
+Joy	18	62	3	3	0
+Joy	18	83	10	10	0
+Joy	18	102	9	9	0
+Joy	18	125	5	5	0
+Joy	18	145	2	2	0
+Joy	19	3	18	18	0
+Joy	19	11	25	25	0
+Joy	19	14	13	13	0
+Joy	19	17	14	14	0
+Joy	22	25	20	20	0
+Joy	22	53	7	7	0
+Joy	22	54	12	12	0
+Joy	39	4	4	4	0
+Joy	39	4	10	10	0
+Joy	39	4	12	12	0
+Joy	39	5	33	33	0
+Joy	39	6	16	16	0
+Joy	39	11	33	33	0
+Joy	41	5	22	22	0
+Joy	41	7	14	14	0
+Joy	42	13	1	1	0
+Joy	42	13	27	27	0
+Joy	42	14	2	2	0
+Joy	42	14	5	5	0
+Joy	42	14	16	16	0
+Joy	42	15	20	20	0
+Joy	43	1	28	28	0
+Joy	43	4	41	41	0
+Joy	44	4	2	2	0
+Joy	44	6	4	4	0
+Joy	44	7	6	6	0
+Joy	44	7	17	17	0
+Joy	44	7	35	35	0
+Joy	44	11	9	9	0
+Joy	45	3	20	20	0
+Joy	45	7	8	8	0
+Joy	45	12	13	13	0
+Joy	46	6	10	10	0
+Joy	47	4	13	13	0
+Joy	47	4	16	16	0
+Joy	48	2	19	19	0
+Joy	49	0	11	11	0
+Joy	49	2	1	1	0
+Joy	49	3	6	6	0
+Joy	57	5	15	15	0
+Joy	57	9	36	36	0
+Joy	58	0	3	3	0
+Joy	58	0	12	12	0
+Joy	58	2	17	17	0
+Joy	58	4	7	7	0
+Joy	59	3	13	13	0
+Joy	61	3	7	7	0
+Joy	65	1	10	10	0
+Joy	65	6	15	15	0
+Wisdom	4	4	32	32	0
+Wisdom	5	0	7	7	0
+Wisdom	8	1	9	9	0
+Wisdom	8	29	8	8	0
+Wisdom	10	2	5	5	0
+Wisdom	10	2	7	7	0
+Wisdom	11	21	2	2	0
+Wisdom	13	0	10	10	0
+Wisdom	17	12	15	15	0
+Wisdom	17	27	28	28	0
+Wisdom	18	9	4	4	0
+Wisdom	18	17	28	28	0
+Wisdom	18	18	8	8	0
+Wisdom	18	24	8	8	0
+Wisdom	18	26	8	8	0
+Wisdom	18	26	11	11	0
+Wisdom	18	33	11	11	0
+Wisdom	18	36	3	3	0
+Wisdom	18	36	5	5	0
+Wisdom	18	36	7	7	0
+Wisdom	18	39	2	2	0
+Wisdom	18	42	3	3	0
+Wisdom	18	49	15	15	0
+Wisdom	18	61	8	8	0
+Wisdom	18	68	32	32	0
+Wisdom	18	69	4	4	0
+Wisdom	18	83	11	11	0
+Wisdom	18	84	13	13	0
+Wisdom	18	85	5	5	0
+Wisdom	18	85	11	11	0
+Wisdom	18	104	3	3	0
+Wisdom	18	110	10	10	0
+Wisdom	18	114	9	9	0
+Wisdom	18	118	12	12	0
+Wisdom	18	118	133	133	0
+Wisdom	18	120	3	3	0
+Wisdom	18	120	8	8	0
+Wisdom	18	124	1	1	0
+Wisdom	18	142	8	8	0
+Wisdom	18	144	14	14	0
+Wisdom	18	144	18	18	0
+Wisdom	18	145	3	3	0
+Wisdom	19	2	7	7	0
+Wisdom	19	3	1	1	0
+Wisdom	19	3	26	26	0
+Wisdom	19	3	27	27	0
+Wisdom	19	7	10	10	0
+Wisdom	19	7	17	17	0
+Wisdom	19	7	34	34	0
+Wisdom	19	8	10	10	0
+Wisdom	19	14	33	33	0
+Wisdom	19	15	1	1	0
+Wisdom	19	15	3	3	0
+Wisdom	19	17	2	2	0
+Wisdom	19	18	21	21	0
+Wisdom	19	19	24	24	0
+Wisdom	19	20	30	30	0
+Wisdom	19	21	19	19	0
+Wisdom	19	22	4	4	0
+Wisdom	19	22	17	17	0
+Wisdom	19	23	6	6	0
+Wisdom	19	23	16	16	0
+Wisdom	19	27	26	26	0
+Wisdom	20	11	13	13	0
+Wisdom	21	2	2	2	0
+Wisdom	22	11	2	2	0
+Wisdom	22	25	3	3	0
+Wisdom	22	28	24	24	0
+Wisdom	22	34	8	8	0
+Wisdom	22	41	16	16	0
+Wisdom	22	44	13	13	0
+Wisdom	22	47	17	17	0
+Wisdom	22	48	10	10	0
+Wisdom	23	5	16	16	0
+Wisdom	23	9	23	23	0
+Wisdom	23	16	7	7	0
+Wisdom	23	32	3	3	0
+Wisdom	29	4	13	13	0
+Wisdom	39	5	33	33	0
+Wisdom	39	10	29	29	0
+Wisdom	39	17	19	19	0
+Wisdom	39	20	21	21	0
+Wisdom	39	20	22	22	0
+Wisdom	40	10	22	22	0
+Wisdom	40	10	24	24	0
+Wisdom	41	10	9	9	0
+Wisdom	41	10	11	11	0
+Wisdom	42	3	10	10	0
+Wisdom	42	3	14	14	0
+Wisdom	42	11	49	49	0
+Wisdom	42	13	13	13	0
+Wisdom	42	13	17	17	0
+Wisdom	42	14	7	7	0
+Wisdom	42	14	16	16	0
+Wisdom	42	15	7	7	0
+Wisdom	42	15	23	23	0
+Wisdom	44	7	32	32	0
+Wisdom	44	11	2	2	0
+Wisdom	44	11	9	9	0
+Wisdom	44	11	16	16	0
+Wisdom	44	14	13	13	0
+Wisdom	45	1	10	10	0
+Wisdom	45	2	18	18	0
+Wisdom	45	7	1	1	0
+Wisdom	45	9	31	31	0
+Wisdom	45	13	20	20	0
+Wisdom	48	0	12	12	0
+Wisdom	48	4	13	13	0
+Wisdom	49	3	6	6	0
+Wisdom	50	2	17	17	0
+Wisdom	50	3	5	5	0
+Wisdom	51	4	18	18	0
+Wisdom	57	10	6	6	0
+Wisdom	58	0	17	17	0
+Wisdom	58	2	13	13	0
+Wisdom	58	2	15	15	0
+Wisdom	58	4	15	15	0
+Wisdom	61	1	20	20	0
+Wisdom	61	1	27	27	0
+Wisdom	61	2	22	22	0
+Grace	0	17	19	19	0
+Grace	1	3	10	10	0
+Grace	4	32	25	25	0
+Grace	5	0	9	9	0
+Grace	8	14	22	22	0
+Grace	9	21	26	26	0
+Grace	15	8	31	31	0
+Grace	18	15	11	11	0
+Grace	18	16	15	15	0
+Grace	18	26	4	4	0
+Grace	18	29	2	2	0
+Grace	18	29	5	5	0
+Grace	18	31	5	5	0
+Grace	18	35	5	5	0
+Grace	18	35	7	7	0
+Grace	18	40	3	3	0
+Grace	18	50	2	2	0
+Grace	18	72	24	24	0
+Grace	18	76	8	8	0
+Grace	18	77	38	38	0
+Grace	18	85	15	15	0
+Grace	18	88	33	33	0
+Grace	18	105	45	45	0
+Grace	18	106	9	9	0
+Grace	18	115	12	12	0
+Grace	18	137	6	6	0
+Grace	18	145	1	1	0
+Grace	18	146	3	3	0
+Grace	19	2	34	34	0
+Grace	19	17	12	12	0
+Grace	19	20	3	3	0
+Grace	19	27	13	13	0
+Grace	20	11	13	13	0
+Grace	22	32	2	2	0
+Grace	22	34	3	3	0
+Grace	22	37	17	17	0
+Grace	22	39	29	29	0
+Grace	22	39	31	31	0
+Grace	22	42	2	2	0
+Grace	22	42	25	25	0
+Grace	22	44	22	22	0
+Grace	22	52	5	5	0
+Grace	22	52	6	6	0
+Grace	22	56	15	15	0
+Grace	22	57	6	6	0
+Grace	22	65	2	2	0
+Grace	23	16	14	14	0
+Grace	23	21	3	3	0
+Grace	23	32	8	8	0
+Grace	25	35	27	27	0
+Grace	26	3	37	37	0
+Grace	27	5	6	6	0
+Grace	27	11	6	6	0
+Grace	28	1	13	13	0
+Grace	29	4	24	24	0
+Grace	32	5	6	6	0
+Grace	32	6	18	18	0
+Grace	35	1	3	3	0
+Grace	35	2	5	5	0
+Grace	35	2	17	17	0
+Grace	38	2	6	6	0
+Grace	39	2	2	2	0
+Grace	39	3	17	17	0
+Grace	39	4	3	3	0
+Grace	39	9	19	19	0
+Grace	39	11	7	7	0
+Grace	39	17	10	10	0
+Grace	39	17	33	33	0
+Grace	39	20	28	28	0
+Grace	39	22	12	12	0
+Grace	40	1	17	17	0
+Grace	40	11	30	30	0
+Grace	40	15	16	16	0
+Grace	41	0	50	50	0
+Grace	41	4	32	32	0
+Grace	41	10	11	11	0
+Grace	41	10	42	42	0
+Grace	41	18	10	10	0
+Grace	41	20	15	15	0
+Grace	41	23	47	47	0
+Grace	42	2	16	16	0
+Grace	42	2	36	36	0
+Grace	42	3	10	10	0
+Grace	42	4	24	24	0
+Grace	42	5	27	27	0
+Grace	42	5	35	35	0
+Grace	42	5	37	37	0
+Grace	42	5	40	40	0
+Grace	42	5	44	44	0
+Grace	42	14	13	13	0
+Grace	43	4	31	31	0
+Grace	43	10	18	18	0
+Grace	43	12	39	39	0
+Grace	43	15	31	31	0
+Grace	44	1	4	4	0
+Grace	44	3	5	5	0
+Grace	44	3	25	25	0
+Grace	44	4	6	6	0
+Grace	44	7	2	2	0
+Grace	44	7	15	15	0
+Grace	44	9	9	9	0
+Grace	44	9	17	17	0
+Grace	44	14	13	13	0
+Grace	45	1	5	5	0
+Grace	45	9	13	13	0
+Grace	46	4	1	1	0
+Grace	46	10	30	30	0
+Grace	46	11	5	5	0
+Grace	46	11	8	8	0
+Grace	46	11	10	10	0
+Grace	47	2	14	14	0
+Grace	47	2	22	22	0
+Grace	47	4	18	18	0
+Grace	48	0	6	6	0
+Grace	48	1	7	7	0
+Grace	48	1	10	10	0
+Grace	48	1	18	18	0
+Grace	48	2	12	12	0
+Grace	48	3	32	32	0
+Grace	49	3	6	6	0
+Grace	49	3	13	13	0
+Grace	53	0	13	13	0
+Grace	53	0	14	14	0
+Grace	53	0	15	15	0
+Grace	53	0	16	16	0
+Grace	53	1	4	4	0
+Grace	54	3	18	18	0
+Grace	57	1	9	9	0
+Grace	57	6	25	25	0
+Grace	57	8	14	14	0
+Grace	57	10	34	34	0
+Grace	57	12	6	6	0
+Grace	58	2	17	17	0
+Grace	58	4	9	9	0
+Grace	58	4	15	15	0
+Grace	59	0	23	23	0
+Grace	59	1	10	10	0
+Grace	59	3	13	13	0
+Grace	59	4	5	5	0
+Grace	60	2	9	9	0
+Grace	61	0	7	7	0
+Grace	61	2	16	16	0
+Grace	61	3	9	9	0
+Grace	61	4	4	4	0
+Grace	61	4	10	10	0
+Salvation	4	31	47	47	0
+Salvation	18	31	5	5	0
+Salvation	18	44	17	17	0
+Salvation	18	50	2	2	0
+Salvation	18	50	10	10	0
+Salvation	18	72	25	25	0
+Salvation	18	95	3	3	0
+Salvation	18	118	50	50	0
+Salvation	18	118	93	93	0
+Salvation	18	118	130	130	0
+Salvation	19	27	13	13	0
+Salvation	22	34	8	8	0
+Salvation	22	42	18	18	0
+Salvation	22	44	17	17	0
+Salvation	22	44	24	24	0
+Salvation	22	59	1	1	0
+Salvation	22	64	17	17	0
+Salvation	23	32	8	8	0
+Salvation	25	17	4	4	0
+Salvation	25	17	20	20	0
+Salvation	25	17	31	31	0
+Salvation	25	35	26	26	0
+Salvation	28	1	32	32	0
+Salvation	39	0	21	21	0
+Salvation	39	2	2	2	0
+Salvation	39	3	17	17	0
+Salvation	39	8	13	13	0
+Salvation	39	8	16	16	0
+Salvation	39	9	32	32	0
+Salvation	39	10	25	25	0
+Salvation	39	10	27	27	0
+Salvation	39	11	33	33	0
+Salvation	39	11	50	50	0
+Salvation	39	17	3	3	0
+Salvation	39	23	35	35	0
+Salvation	39	24	11	11	0
+Salvation	40	0	15	15	0
+Salvation	40	11	6	6	0
+Salvation	40	12	10	10	0
+Salvation	41	1	14	14	0
+Salvation	41	5	46	46	0
+Salvation	41	7	12	12	0
+Salvation	41	10	28	28	0
+Salvation	41	23	47	47	0
+Salvation	42	0	4	4	0
+Salvation	42	0	13	13	0
+Salvation	42	0	14	14	0
+Salvation	42	0	17	17	0
+Salvation	42	0	18	18	0
+Salvation	42	0	29	29	0
+Salvation	42	2	15	15	0
+Salvation	42	2	17	17	0
+Salvation	42	2	18	18	0
+Salvation	42	3	10	10	0
+Salvation	42	4	21	21	0
+Salvation	42	4	25	25	0
+Salvation	42	5	27	27	0
+Salvation	42	5	29	29	0
+Salvation	42	5	33	33	0
+Salvation	42	5	35	35	0
+Salvation	42	5	37	37	0
+Salvation	42	5	39	39	0
+Salvation	42	5	40	40	0
+Salvation	42	5	47	47	0
+Salvation	42	6	37	37	0
+Salvation	42	7	24	24	0
+Salvation	42	7	32	32	0
+Salvation	42	7	51	51	0
+Salvation	42	9	9	9	0
+Salvation	42	9	28	28	0
+Salvation	42	10	26	26	0
+Salvation	42	11	46	46	0
+Salvation	42	13	9	9	0
+Salvation	42	13	19	19	0
+Salvation	42	13	20	20	0
+Salvation	42	14	1	1	0
+Salvation	42	14	2	2	0
+Salvation	42	14	5	5	0
+Salvation	42	14	16	16	0
+Salvation	42	16	2	2	0
+Salvation	42	16	23	23	0
+Salvation	42	16	25	25	0
+Salvation	42	17	37	37	0
+Salvation	42	19	31	31	0
+Salvation	43	0	8	8	0
+Salvation	43	1	21	21	0
+Salvation	43	2	15	15	0
+Salvation	43	7	12	12	0
+Salvation	43	7	36	36	0
+Salvation	43	9	42	42	0
+Salvation	43	9	43	43	0
+Salvation	43	9	44	44	0
+Salvation	43	9	48	48	0
+Salvation	43	12	39	39	0
+Salvation	43	15	30	30	0
+Salvation	43	15	31	31	0
+Salvation	43	19	21	21	0
+Salvation	43	21	16	16	0
+Salvation	44	3	5	5	0
+Salvation	44	4	2	2	0
+Salvation	44	4	8	8	0
+Salvation	44	4	10	10	0
+Salvation	44	4	21	21	0
+Salvation	44	5	3	3	0
+Salvation	44	5	4	4	0
+Salvation	44	6	6	6	0
+Salvation	44	7	1	1	0
+Salvation	44	7	9	9	0
+Salvation	44	7	32	32	0
+Salvation	44	7	34	34	0
+Salvation	44	9	17	17	0
+Salvation	44	10	6	6	0
+Salvation	44	12	12	12	0
+Salvation	44	13	11	11	0
+Salvation	44	14	13	13	0
+Salvation	44	14	16	16	0
+Salvation	45	2	11	11	0
+Salvation	45	5	11	11	0
+Salvation	45	12	11	11	0
+Salvation	45	14	14	14	0
+Salvation	45	14	45	45	0
+Salvation	46	0	19	19	0
+Salvation	46	2	6	6	0
+Salvation	46	4	16	16	0
+Salvation	46	4	19	19	0
+Salvation	46	4	21	21	0
+Salvation	47	2	14	14	0
+Salvation	47	2	22	22	0
+Salvation	47	2	28	28	0
+Salvation	47	4	6	6	0
+Salvation	47	4	25	25	0
+Salvation	47	5	15	15	0
+Salvation	48	1	10	10	0
+Salvation	48	1	18	18	0
+Salvation	49	1	11	11	0
+Salvation	49	2	7	7	0
+Salvation	50	1	9	9	0
+Salvation	50	1	17	17	0
+Salvation	50	2	1	1	0
+Salvation	50	2	4	4	0
+Salvation	52	1	12	12	0
+Salvation	53	0	15	15	0
+Salvation	55	0	16	16	0
+Salvation	57	3	12	12	0
+Salvation	57	6	25	25	0
+Salvation	57	7	9	9	0
+Salvation	57	7	11	11	0
+Salvation	57	8	14	14	0
+Salvation	57	8	26	26	0
+Salvation	57	8	28	28	0
+Salvation	57	9	38	38	0
+Salvation	57	12	21	21	0
+Salvation	58	0	22	22	0
+Salvation	59	0	21	21	0
+Salvation	59	3	2	2	0
+Salvation	59	3	6	6	0
+Salvation	60	2	10	10	0
+Salvation	61	0	5	5	0
+Salvation	61	0	8	8	0
+Salvation	61	1	9	9	0
+Salvation	61	1	23	23	0
+Salvation	61	1	29	29	0
+Salvation	61	2	9	9	0
+Salvation	61	3	6	6	0
+Salvation	61	3	9	9	0
+Salvation	61	3	14	14	0
+Salvation	61	4	4	4	0
+Salvation	61	4	6	6	0
+Salvation	61	4	10	10	0
+Salvation	61	4	11	11	0
+Salvation	61	4	18	18	0
+Salvation	61	4	20	20	0
+Salvation	62	0	9	9	0
+Salvation	65	2	5	5	0
+Salvation	65	4	8	8	0
+Salvation	65	6	14	14	0
+Salvation	65	12	7	7	0
+Salvation	65	18	11	11	0
+Salvation	65	19	15	15	0
+Salvation	65	20	1	1	0
+Salvation	65	21	1	1	0
+Salvation	65	21	17	17	0
+Repentance	4	3	29	29	0
+Repentance	13	32	18	18	0
+Repentance	18	31	3	3	0
+Repentance	18	31	5	5	0
+Repentance	18	50	2	2	0
+Repentance	18	59	2	2	0
+Repentance	18	85	15	15	0
+Repentance	22	29	18	18	0
+Repentance	22	42	25	25	0
+Repentance	22	43	22	22	0
+Repentance	22	44	19	19	0
+Repentance	22	58	20	20	0
+Repentance	22	62	19	19	0
+Repentance	23	7	22	22	0
+Repentance	23	32	6	6	0
+Repentance	23	32	8	8	0
+Repentance	23	50	9	9	0
+Repentance	24	2	40	40	0
+Repentance	25	17	27	27	0
+Repentance	25	32	11	11	0
+Repentance	34	1	3	3	0
+Repentance	40	15	16	16	0
+Repentance	41	14	10	10	0
+Repentance	41	14	32	32	0
+Repentance	41	17	7	7	0
+Repentance	41	23	47	47	0
+Repentance	43	7	12	12	0
+Repentance	43	7	36	36	0
+Repentance	43	9	44	44	0
+Repentance	43	9	48	48	0
+Repentance	43	13	16	16	0
+Repentance	43	19	21	21	0
+Repentance	43	21	16	16	0
+Repentance	44	5	3	3	0
+Repentance	53	0	15	15	0
+Repentance	53	0	16	16	0
+Repentance	53	1	4	4	0
+Repentance	57	9	37	37	0
+Repentance	58	3	9	9	0
+Repentance	61	0	7	7	0
+Repentance	61	0	8	8	0
+Repentance	65	1	21	21	0
+Obedience	8	14	24	24	0
+Obedience	18	0	1	1	0
+Obedience	18	111	1	1	0
+Obedience	18	118	1	1	0
+Obedience	18	127	1	1	0
+Obedience	22	2	10	10	0
+Obedience	22	47	17	17	0
+Obedience	28	1	26	26	0
+Obedience	39	6	21	21	0
+Obedience	39	9	37	37	0
+Obedience	39	11	48	48	0
+Obedience	41	7	21	21	0
+Obedience	42	7	42	42	0
+Obedience	42	12	17	17	0
+Obedience	42	13	21	21	0
+Obedience	42	14	10	10	0
+Obedience	42	20	15	15	0
+Obedience	43	3	19	19	0
+Obedience	44	11	2	2	0
+Obedience	45	15	22	22	0
+Obedience	46	7	8	8	0
+Obedience	47	4	6	6	0
+Obedience	47	5	7	7	0
+Obedience	48	5	24	24	0
+Obedience	49	0	20	20	0
+Obedience	49	2	7	7	0
+Obedience	58	0	21	21	0
+Obedience	61	1	3	3	0
+Obedience	61	2	21	21	0
+Obedience	61	4	2	2	0
+Obedience	62	0	6	6	0
+Holiness	0	1	24	24	0
+Holiness	2	10	44	44	0
+Holiness	2	18	2	2	0
+Holiness	2	19	7	7	0
+Holiness	4	6	6	6	0
+Holiness	4	9	15	15	0
+Holiness	4	13	2	2	0
+Holiness	4	17	13	13	0
+Holiness	5	0	7	7	0
+Holiness	5	13	14	14	0
+Holiness	9	21	32	32	0
+Holiness	10	14	3	3	0
+Holiness	18	0	1	1	0
+Holiness	18	14	2	2	0
+Holiness	18	18	14	14	0
+Holiness	18	23	4	4	0
+Holiness	18	24	7	7	0
+Holiness	18	31	5	5	0
+Holiness	18	32	12	12	0
+Holiness	18	50	2	2	0
+Holiness	18	68	30	30	0
+Holiness	18	72	1	1	0
+Holiness	18	77	8	8	0
+Holiness	18	77	37	37	0
+Holiness	18	115	12	12	0
+Holiness	18	118	11	11	0
+Holiness	19	4	15	15	0
+Holiness	19	7	13	13	0
+Holiness	19	15	7	7	0
+Holiness	19	19	7	7	0
+Holiness	19	19	9	9	0
+Holiness	19	21	11	11	0
+Holiness	19	27	13	13	0
+Holiness	22	25	2	2	0
+Holiness	22	43	6	6	0
+Holiness	22	55	7	7	0
+Holiness	22	59	1	1	0
+Holiness	22	60	6	6	0
+Holiness	23	32	8	8	0
+Holiness	25	17	31	31	0
+Holiness	25	35	37	37	0
+Holiness	39	4	16	16	0
+Holiness	39	14	18	18	0
+Holiness	39	17	10	10	0
+Holiness	39	22	25	25	0
+Holiness	41	5	36	36	0
+Holiness	43	10	23	23	0
+Holiness	43	14	9	9	0
+Holiness	43	25	18	18	0
+Holiness	44	1	4	4	0
+Holiness	44	5	13	13	0
+Holiness	44	5	16	16	0
+Holiness	44	5	19	19	0
+Holiness	44	7	12	12	0
+Holiness	44	7	13	13	0
+Holiness	44	11	2	2	0
+Holiness	44	11	9	9	0
+Holiness	44	11	18	18	0
+Holiness	44	12	13	13	0
+Holiness	45	0	10	10	0
+Holiness	45	5	13	13	0
+Holiness	45	6	2	2	0
+Holiness	45	10	1	1	0
+Holiness	45	14	58	58	0
+Holiness	46	3	16	16	0
+Holiness	46	4	17	17	0
+Holiness	46	4	20	20	0
+Holiness	46	7	21	21	0
+Holiness	47	2	27	27	0
+Holiness	47	4	16	16	0
+Holiness	47	4	24	24	0
+Holiness	48	1	10	10	0
+Holiness	48	3	24	24	0
+Holiness	48	4	10	10	0
+Holiness	49	1	17	17	0
+Holiness	51	3	1	1	0
+Holiness	51	3	7	7	0
+Holiness	51	4	21	21	0
+Holiness	51	4	23	23	0
+Holiness	53	0	15	15	0
+Holiness	54	1	7	7	0
+Holiness	54	1	15	15	0
+Holiness	54	1	22	22	0
+Holiness	54	2	15	15	0
+Holiness	55	0	15	15	0
+Holiness	55	1	2	2	0
+Holiness	55	1	14	14	0
+Holiness	55	1	15	15	0
+Holiness	55	2	14	14	0
+Holiness	57	9	22	22	0
+Holiness	57	12	15	15	0
+Holiness	57	12	18	18	0
+Holiness	58	0	4	4	0
+Holiness	58	0	8	8	0
+Holiness	58	0	21	21	0
+Holiness	58	0	27	27	0
+Holiness	58	2	13	13	0
+Holiness	58	2	17	17	0
+Holiness	58	3	8	8	0
+Holiness	59	1	5	5	0
+Holiness	59	1	10	10	0
+Holiness	59	1	12	12	0
+Holiness	59	2	11	11	0
+Holiness	59	3	2	2	0
+Holiness	59	3	8	8	0
+Holiness	59	4	3	3	0
+Holiness	61	0	7	7	0
+Holiness	61	2	2	2	0
+Holiness	61	2	3	3	0
+Holiness	61	2	18	18	0
+Holiness	65	0	6	6	0
+Holiness	65	4	10	10	0
+Holiness	65	19	6	6	0
+Service	2	18	18	18	0
+Service	4	14	10	10	0
+Service	13	30	21	21	0
+Service	18	118	10	10	0
+Service	19	3	18	18	0
+Service	19	9	22	22	0
+Service	19	13	31	31	0
+Service	19	21	9	9	0
+Service	20	8	10	10	0
+Service	22	44	23	23	0
+Service	22	59	1	1	0
+Service	39	4	7	7	0
+Service	39	6	2	2	0
+Service	39	6	12	12	0
+Service	39	9	8	8	0
+Service	39	9	42	42	0
+Service	39	10	29	29	0
+Service	39	27	18	18	0
+Service	40	8	41	41	0
+Service	41	17	14	14	0
+Service	41	21	27	27	0
+Service	42	0	14	14	0
+Service	42	4	18	18	0
+Service	42	9	18	18	0
+Service	42	14	8	8	0
+Service	42	16	5	5	0
+Service	44	11	16	16	0
+Service	44	13	6	6	0
+Service	44	13	8	8	0
+Service	44	13	11	11	0
+Service	44	14	1	1	0
+Service	45	0	10	10	0
+Service	45	3	1	1	0
+Service	45	7	9	9	0
+Service	45	8	19	19	0
+Service	45	9	24	24	0
+Service	45	9	33	33	0
+Service	45	11	4	4	0
+Service	46	3	4	4	0
+Service	46	7	9	9	0
+Service	46	8	6	6	0
+Service	47	4	26	26	0
+Service	47	5	2	2	0
+Service	48	1	10	10	0
+Service	48	4	2	2	0
+Service	48	4	21	21	0
+Service	50	2	17	17	0
+Service	51	4	14	14	0
+Service	55	2	14	14	0
+Service	57	0	6	6	0
+Service	57	5	10	10	0
+Service	57	11	2	2	0
+Service	57	12	16	16	0
+Service	58	2	14	14	0
+Service	58	3	5	5	0
+Service	59	1	12	12	0
+Service	59	1	16	16	0
+Service	59	2	16	16	0
+Service	59	2	22	22	0
+Service	59	3	14	14	0
+Service	59	4	5	5	0
+Service	61	0	5	5	0
+Service	61	1	6	6	0
+Service	61	3	15	15	0
+Service	65	18	16	16	0
+Giving	0	27	15	15	0
+Giving	2	26	30	30	0
+Giving	4	14	10	10	0
+Giving	4	27	12	12	0
+Giving	4	30	6	6	0
+Giving	4	30	8	8	0
+Giving	5	0	5	5	0
+Giving	8	11	22	22	0
+Giving	13	30	4	4	0
+Giving	15	12	10	10	0
+Giving	18	36	3	3	0
+Giving	18	36	25	25	0
+Giving	18	36	28	28	0
+Giving	18	118	36	36	0
+Giving	19	0	19	19	0
+Giving	19	9	22	22	0
+Giving	19	14	16	16	0
+Giving	19	15	16	16	0
+Giving	19	21	9	9	0
+Giving	22	40	10	10	0
+Giving	22	40	17	17	0
+Giving	39	4	7	7	0
+Giving	39	5	25	25	0
+Giving	39	5	33	33	0
+Giving	39	5	34	34	0
+Giving	39	6	2	2	0
+Giving	39	9	8	8	0
+Giving	41	15	13	13	0
+Giving	42	11	43	43	0
+Giving	44	5	16	16	0
+Giving	44	11	13	13	0
+Giving	46	7	9	9	0
+Giving	46	7	12	12	0
+Giving	47	0	10	10	0
+Giving	47	5	7	7	0
+Giving	47	5	10	10	0
+Giving	49	3	11	11	0
+Giving	51	4	14	14	0
+Giving	52	2	13	13	0
+Giving	53	5	6	6	0
+Giving	53	5	9	9	0
+Giving	57	5	10	10	0
+Giving	58	3	4	4	0
+Giving	61	1	15	15	0
+Work	0	2	19	19	0
+Work	13	30	21	21	0
+Work	17	21	28	28	0
+Work	18	36	4	4	0
+Work	18	54	22	22	0
+Work	18	118	10	10	0
+Work	19	2	6	6	0
+Work	20	8	10	10	0
+Work	39	5	25	25	0
+Work	44	13	6	6	0
+Work	44	13	8	8	0
+Work	49	3	6	6	0
+Work	51	4	18	18	0
+Work	57	12	15	15	0
+Work	59	1	5	5	0
+Work	59	3	11	11	0
+Work	59	4	7	7	0
+Work	61	2	18	18	0
+Marriage	0	0	27	27	0
+Marriage	0	1	23	23	0
+Marriage	2	18	19	19	0
+Marriage	4	21	9	9	0
+Marriage	18	25	4	4	0
+Marriage	18	138	21	21	0
+Marriage	19	4	15	15	0
+Marriage	19	9	12	12	0
+Marriage	19	11	4	4	0
+Marriage	19	16	9	9	0
+Marriage	19	30	10	10	0
+Marriage	20	3	9	9	0
+Marriage	20	8	9	9	0
+Marriage	40	9	6	6	0
+Marriage	42	2	5	5	0
+Marriage	42	14	3	3	0
+Marriage	42	16	17	17	0
+Marriage	44	6	2	2	0
+Marriage	44	11	9	9	0
+Marriage	45	5	11	11	0
+Marriage	45	9	21	21	0
+Marriage	45	9	24	24	0
+Marriage	45	10	7	7	0
+Marriage	45	14	33	33	0
+Marriage	47	4	21	21	0
+Marriage	48	3	32	32	0
+Marriage	48	4	6	6	0
+Marriage	50	2	18	18	0
+Marriage	50	2	19	19	0
+Marriage	51	4	4	4	0
+Marriage	57	9	22	22	0
+Marriage	58	2	14	14	0
+Marriage	58	3	4	4	0
+Marriage	59	1	24	24	0
+Marriage	59	3	8	8	0
+Marriage	61	3	11	11	0
+Family	0	8	1	1	0
+Family	0	8	7	7	0
+Family	0	17	19	19	0
+Family	1	22	24	24	0
+Family	1	22	32	32	0
+Family	2	25	9	9	0
+Family	4	4	16	16	0
+Family	4	10	19	19	0
+Family	4	27	4	4	0
+Family	6	5	10	10	0
+Family	7	0	15	15	0
+Family	8	0	28	28	0
+Family	8	1	26	26	0
+Family	10	17	21	21	0
+Family	18	24	14	14	0
+Family	18	77	3	3	0
+Family	18	100	2	2	0
+Family	18	118	106	106	0
+Family	18	118	111	111	0
+Family	19	3	1	1	0
+Family	19	18	18	18	0
+Family	23	0	5	5	0
+Family	25	19	39	39	0
+Family	39	12	11	11	0
+Family	39	18	3	3	0
+Family	40	9	6	6	0
+Family	42	5	45	45	0
+Family	42	9	11	11	0
+Family	42	9	15	15	0
+Family	42	12	34	34	0
+Family	42	14	19	19	0
+Family	43	10	23	23	0
+Family	44	4	6	6	0
+Family	44	6	2	2	0
+Family	45	1	9	9	0
+Family	47	5	10	10	0
+Family	48	1	10	10	0
+Family	48	4	2	2	0
+Family	48	4	28	28	0
+Family	50	2	16	16	0
+Family	54	2	15	15	0
+Family	59	3	8	8	0
+Family	61	3	7	7	0
+Family	61	3	21	21	0
+Suffering	0	49	20	20	0
+Suffering	1	19	6	6	0
+Suffering	4	5	5	5	0
+Suffering	4	7	2	2	0
+Suffering	17	4	19	19	0
+Suffering	18	15	9	9	0
+Suffering	18	33	4	4	0
+Suffering	18	33	6	6	0
+Suffering	18	33	17	17	0
+Suffering	18	45	1	1	0
+Suffering	18	61	8	8	0
+Suffering	18	68	36	36	0
+Suffering	18	70	20	20	0
+Suffering	18	84	8	8	0
+Suffering	18	85	5	5	0
+Suffering	18	137	7	7	0
+Suffering	19	16	3	3	0
+Suffering	19	23	16	16	0
+Suffering	22	24	8	8	0
+Suffering	22	29	19	19	0
+Suffering	22	34	10	10	0
+Suffering	22	50	11	11	0
+Suffering	22	59	20	20	0
+Suffering	22	64	18	18	0
+Suffering	23	23	5	5	0
+Suffering	23	28	11	11	0
+Suffering	24	2	23	23	0
+Suffering	26	2	17	17	0
+Suffering	32	6	18	18	0
+Suffering	37	9	6	6	0
+Suffering	37	9	12	12	0
+Suffering	37	12	9	9	0
+Suffering	39	4	10	10	0
+Suffering	39	4	11	11	0
+Suffering	39	9	22	22	0
+Suffering	39	23	35	35	0
+Suffering	40	11	30	30	0
+Suffering	41	5	22	22	0
+Suffering	41	21	32	32	0
+Suffering	41	21	46	46	0
+Suffering	42	9	28	28	0
+Suffering	42	13	1	1	0
+Suffering	42	13	27	27	0
+Suffering	42	14	18	18	0
+Suffering	43	4	41	41	0
+Suffering	43	12	48	48	0
+Suffering	43	13	22	22	0
+Suffering	43	19	24	24	0
+Suffering	44	4	2	2	0
+Suffering	44	5	3	3	0
+Suffering	44	7	17	17	0
+Suffering	44	7	30	30	0
+Suffering	44	7	35	35	0
+Suffering	44	7	36	36	0
+Suffering	44	14	13	13	0
+Suffering	45	0	9	9	0
+Suffering	45	1	9	9	0
+Suffering	45	8	25	25	0
+Suffering	45	14	26	26	0
+Suffering	45	14	54	54	0
+Suffering	46	0	22	22	0
+Suffering	46	3	7	7	0
+Suffering	46	3	15	15	0
+Suffering	46	4	1	1	0
+Suffering	46	11	8	8	0
+Suffering	46	12	11	11	0
+Suffering	47	1	20	20	0
+Suffering	47	3	6	6	0
+Suffering	47	4	8	8	0
+Suffering	48	5	12	12	0
+Suffering	49	0	20	20	0
+Suffering	49	3	4	4	0
+Suffering	49	3	6	6	0
+Suffering	49	3	7	7	0
+Suffering	49	3	13	13	0
+Suffering	50	0	20	20	0
+Suffering	50	2	4	4	0
+Suffering	51	1	12	12	0
+Suffering	51	2	4	4	0
+Suffering	51	4	24	24	0
+Suffering	52	1	14	14	0
+Suffering	52	1	17	17	0
+Suffering	52	2	3	3	0
+Suffering	52	2	16	16	0
+Suffering	53	5	12	12	0
+Suffering	54	0	12	12	0
+Suffering	54	1	10	10	0
+Suffering	54	1	19	19	0
+Suffering	54	2	11	11	0
+Suffering	54	3	8	8	0
+Suffering	54	3	18	18	0
+Suffering	57	5	15	15	0
+Suffering	57	9	36	36	0
+Suffering	57	10	11	11	0
+Suffering	57	11	4	4	0
+Suffering	57	11	6	6	0
+Suffering	58	1	5	5	0
+Suffering	58	4	7	7	0
+Suffering	58	4	10	10	0
+Suffering	58	4	11	11	0
+Suffering	59	0	5	5	0
+Suffering	59	3	19	19	0
+Suffering	59	4	4	4	0
+Suffering	59	4	9	9	0
+Suffering	61	0	9	9	0
+Suffering	61	1	3	3	0
+Suffering	61	1	17	17	0
+Suffering	61	2	2	2	0
+Suffering	61	3	4	4	0
+Suffering	61	3	10	10	0
+Suffering	61	4	2	2	0
+Suffering	61	4	4	4	0
+Suffering	65	1	10	10	0
+Suffering	65	2	10	10	0
+Suffering	65	2	19	19	0
+Suffering	65	2	21	21	0
+Suffering	65	6	14	14	0
+Suffering	65	6	17	17	0
+Suffering	65	11	11	11	0
+Comfort	0	14	1	1	0
+Comfort	0	27	15	15	0
+Comfort	0	49	20	20	0
+Comfort	1	19	6	6	0
+Comfort	2	1	13	13	0
+Comfort	2	17	29	29	0
+Comfort	3	5	26	26	0
+Comfort	4	5	5	5	0
+Comfort	4	7	2	2	0
+Comfort	4	17	9	9	0
+Comfort	4	19	1	1	0
+Comfort	4	30	6	6	0
+Comfort	4	30	7	7	0
+Comfort	4	32	27	27	0
+Comfort	5	0	6	6	0
+Comfort	8	0	10	10	0
+Comfort	8	29	6	6	0
+Comfort	13	6	14	14	0
+Comfort	13	19	17	17	0
+Comfort	13	31	8	8	0
+Comfort	17	4	18	18	0
+Comfort	18	2	6	6	0
+Comfort	18	8	10	10	0
+Comfort	18	17	2	2	0
+Comfort	18	18	7	7	0
+Comfort	18	23	4	4	0
+Comfort	18	24	13	13	0
+Comfort	18	26	1	1	0
+Comfort	18	26	5	5	0
+Comfort	18	26	13	13	0
+Comfort	18	28	11	11	0
+Comfort	18	30	20	20	0
+Comfort	18	31	7	7	0
+Comfort	18	33	7	7	0
+Comfort	18	33	8	8	0
+Comfort	18	33	15	15	0
+Comfort	18	35	7	7	0
+Comfort	18	36	5	5	0
+Comfort	18	36	11	11	0
+Comfort	18	36	17	17	0
+Comfort	18	36	24	24	0
+Comfort	18	40	12	12	0
+Comfort	18	45	1	1	0
+Comfort	18	45	7	7	0
+Comfort	18	45	11	11	0
+Comfort	18	50	10	10	0
+Comfort	18	50	17	17	0
+Comfort	18	51	8	8	0
+Comfort	18	54	22	22	0
+Comfort	18	55	3	3	0
+Comfort	18	56	1	1	0
+Comfort	18	60	3	3	0
+Comfort	18	62	8	8	0
+Comfort	18	88	13	13	0
+Comfort	18	89	1	1	0
+Comfort	18	98	4	4	0
+Comfort	18	106	9	9	0
+Comfort	18	115	7	7	0
+Comfort	18	117	6	6	0
+Comfort	18	118	47	47	0
+Comfort	18	118	72	72	0
+Comfort	18	118	97	97	0
+Comfort	18	118	103	103	0
+Comfort	18	118	128	128	0
+Comfort	18	118	174	174	0
+Comfort	18	120	5	5	0
+Comfort	18	137	7	7	0
+Comfort	18	141	4	4	0
+Comfort	18	144	9	9	0
+Comfort	18	144	14	14	0
+Comfort	18	144	18	18	0
+Comfort	18	144	19	19	0
+Comfort	18	146	12	12	0
+Comfort	19	2	13	13	0
+Comfort	19	3	18	18	0
+Comfort	19	15	19	19	0
+Comfort	19	21	11	11	0
+Comfort	19	28	23	23	0
+Comfort	21	1	3	3	0
+Comfort	22	3	5	5	0
+Comfort	22	11	2	2	0
+Comfort	22	24	4	4	0
+Comfort	22	24	8	8	0
+Comfort	22	25	3	3	0
+Comfort	22	27	12	12	0
+Comfort	22	28	19	19	0
+Comfort	22	31	2	2	0
+Comfort	22	39	29	29	0
+Comfort	22	40	13	13	0
+Comfort	22	42	1	1	0
+Comfort	22	43	2	2	0
+Comfort	22	44	22	22	0
+Comfort	22	47	17	17	0
+Comfort	22	51	7	7	0
+Comfort	22	54	1	1	0
+Comfort	22	56	15	15	0
+Comfort	22	59	1	1	0
+Comfort	22	59	19	19	0
+Comfort	22	65	2	2	0
+Comfort	23	0	7	7	0
+Comfort	23	5	16	16	0
+Comfort	24	3	20	20	0
+Comfort	25	10	16	16	0
+Comfort	25	17	31	31	0
+Comfort	25	35	26	26	0
+Comfort	27	13	5	5	0
+Comfort	37	9	12	12	0
+Comfort	37	12	9	9	0
+Comfort	39	5	25	25	0
+Comfort	39	5	33	33	0
+Comfort	39	8	13	13	0
+Comfort	39	9	20	20	0
+Comfort	40	3	38	38	0
+Comfort	40	8	49	49	0
+Comfort	40	11	6	6	0
+Comfort	40	11	30	30	0
+Comfort	41	0	13	13	0
+Comfort	41	0	30	30	0
+Comfort	41	0	79	79	0
+Comfort	41	1	10	10	0
+Comfort	41	1	14	14	0
+Comfort	41	11	30	30	0
+Comfort	41	13	34	34	0
+Comfort	41	17	14	14	0
+Comfort	41	20	17	17	0
+Comfort	42	0	14	14	0
+Comfort	42	0	18	18	0
+Comfort	42	0	29	29	0
+Comfort	42	2	15	15	0
+Comfort	42	2	36	36	0
+Comfort	42	3	14	14	0
+Comfort	42	5	27	27	0
+Comfort	42	5	37	37	0
+Comfort	42	5	40	40	0
+Comfort	42	6	7	7	0
+Comfort	42	6	37	37	0
+Comfort	42	9	28	28	0
+Comfort	42	13	1	1	0
+Comfort	42	13	23	23	0
+Comfort	42	14	8	8	0
+Comfort	42	14	18	18	0
+Comfort	42	14	19	19	0
+Comfort	42	16	14	14	0
+Comfort	43	13	22	22	0
+Comfort	44	4	8	8	0
+Comfort	44	4	10	10	0
+Comfort	44	6	3	3	0
+Comfort	44	6	12	12	0
+Comfort	44	7	30	30	0
+Comfort	44	7	31	31	0
+Comfort	44	7	32	32	0
+Comfort	44	7	35	35	0
+Comfort	44	9	4	4	0
+Comfort	44	11	1	1	0
+Comfort	44	11	18	18	0
+Comfort	44	11	20	20	0
+Comfort	44	12	14	14	0
+Comfort	44	14	13	13	0
+Comfort	45	0	9	9	0
+Comfort	45	1	9	9	0
+Comfort	45	2	19	19	0
+Comfort	45	14	26	26	0
+Comfort	45	14	55	55	0
+Comfort	46	3	4	4	0
+Comfort	46	3	15	15	0
+Comfort	46	4	17	17	0
+Comfort	46	4	19	19	0
+Comfort	46	5	14	14	0
+Comfort	46	6	9	9	0
+Comfort	47	3	6	6	0
+Comfort	47	4	1	1	0
+Comfort	48	3	32	32	0
+Comfort	48	4	17	17	0
+Comfort	49	3	6	6	0
+Comfort	49	3	7	7	0
+Comfort	49	3	13	13	0
+Comfort	50	2	15	15	0
+Comfort	50	3	6	6	0
+Comfort	50	3	12	12	0
+Comfort	51	4	5	5	0
+Comfort	52	2	16	16	0
+Comfort	53	0	15	15	0
+Comfort	54	0	7	7	0
+Comfort	54	2	12	12	0
+Comfort	57	9	22	22	0
+Comfort	57	11	6	6	0
+Comfort	57	12	5	5	0
+Comfort	58	0	3	3	0
+Comfort	58	0	12	12	0
+Comfort	58	0	27	27	0
+Comfort	58	1	5	5	0
+Comfort	58	2	13	13	0
+Comfort	58	2	16	16	0
+Comfort	58	3	4	4	0
+Comfort	58	3	8	8	0
+Comfort	59	0	5	5	0
+Comfort	59	1	3	3	0
+Comfort	59	1	12	12	0
+Comfort	59	2	9	9	0
+Comfort	59	2	13	13	0
+Comfort	59	2	16	16	0
+Comfort	59	3	2	2	0
+Comfort	59	3	13	13	0
+Comfort	59	3	14	14	0
+Comfort	59	4	9	9	0
+Comfort	59	4	10	10	0
+Comfort	60	0	4	4	0
+Comfort	60	1	20	20	0
+Comfort	61	0	5	5	0
+Comfort	61	1	15	15	0
+Comfort	61	2	13	13	0
+Comfort	61	3	4	4	0
+Comfort	61	3	9	9	0
+Comfort	61	3	15	15	0
+Comfort	61	4	2	2	0
+Comfort	61	4	4	4	0
+Comfort	61	4	19	19	0
+Comfort	65	2	19	19	0
+Comfort	65	6	17	17	0
+Comfort	65	21	17	17	0
+Temptation	1	15	15	15	0
+Temptation	1	15	35	35	0
+Temptation	4	5	13	13	0
+Temptation	4	5	16	16	0
+Temptation	4	7	2	2	0
+Temptation	4	9	20	20	0
+Temptation	5	23	14	14	0
+Temptation	18	90	11	11	0
+Temptation	19	16	3	3	0
+Temptation	23	28	11	11	0
+Temptation	24	2	23	23	0
+Temptation	26	2	17	17	0
+Temptation	37	12	9	9	0
+Temptation	39	4	10	10	0
+Temptation	39	5	13	13	0
+Temptation	39	9	22	22	0
+Temptation	41	3	2	2	0
+Temptation	41	3	4	4	0
+Temptation	41	3	8	8	0
+Temptation	41	5	22	22	0
+Temptation	41	20	36	36	0
+Temptation	41	21	46	46	0
+Temptation	42	5	31	31	0
+Temptation	42	5	63	63	0
+Temptation	42	9	28	28	0
+Temptation	43	4	41	41	0
+Temptation	44	7	17	17	0
+Temptation	44	7	28	28	0
+Temptation	44	7	35	35	0
+Temptation	44	12	12	12	0
+Temptation	44	12	14	14	0
+Temptation	44	14	4	4	0
+Temptation	45	1	9	9	0
+Temptation	45	8	25	25	0
+Temptation	45	9	9	9	0
+Temptation	46	1	11	11	0
+Temptation	46	10	3	3	0
+Temptation	46	10	13	13	0
+Temptation	46	11	8	8	0
+Temptation	47	4	16	16	0
+Temptation	48	5	12	12	0
+Temptation	48	5	13	13	0
+Temptation	48	5	16	16	0
+Temptation	51	4	8	8	0
+Temptation	51	4	24	24	0
+Temptation	52	2	3	3	0
+Temptation	54	3	8	8	0
+Temptation	54	3	18	18	0
+Temptation	57	9	36	36	0
+Temptation	57	10	11	11	0
+Temptation	57	11	4	4	0
+Temptation	58	1	5	5	0
+Temptation	58	4	10	10	0
+Temptation	58	4	11	11	0
+Temptation	59	3	13	13	0
+Temptation	59	3	19	19	0
+Temptation	59	4	4	4	0
+Temptation	59	4	10	10	0
+Temptation	61	0	9	9	0
+Temptation	65	1	10	10	0
+Temptation	65	2	10	10	0
+Temptation	65	15	15	15	0
+Anger	0	49	17	17	0
+Anger	1	13	25	25	0
+Anger	1	14	3	3	0
+Anger	2	18	2	2	0
+Anger	2	18	18	18	0
+Anger	4	2	22	22	0
+Anger	4	17	13	13	0
+Anger	4	19	1	1	0
+Anger	4	19	4	4	0
+Anger	4	30	23	23	0
+Anger	5	0	5	5	0
+Anger	5	0	9	9	0
+Anger	5	9	14	14	0
+Anger	5	9	25	25	0
+Anger	5	9	42	42	0
+Anger	5	22	3	3	0
+Anger	5	22	10	10	0
+Anger	13	19	17	17	0
+Anger	13	19	29	29	0
+Anger	15	3	20	20	0
+Anger	17	21	26	26	0
+Anger	17	21	28	28	0
+Anger	17	26	10	10	0
+Anger	17	33	9	9	0
+Anger	18	3	4	4	0
+Anger	18	20	1	1	0
+Anger	18	21	8	8	0
+Anger	18	21	18	18	0
+Anger	18	22	3	3	0
+Anger	18	26	1	1	0
+Anger	18	26	14	14	0
+Anger	18	36	7	7	0
+Anger	18	42	1	1	0
+Anger	18	49	3	3	0
+Anger	18	54	22	22	0
+Anger	18	61	8	8	0
+Anger	18	70	20	20	0
+Anger	18	82	1	1	0
+Anger	18	103	34	34	0
+Anger	18	144	9	9	0
+Anger	18	144	19	19	0
+Anger	19	9	12	12	0
+Anger	19	9	19	19	0
+Anger	19	12	3	3	0
+Anger	19	13	17	17	0
+Anger	19	14	2	2	0
+Anger	19	15	3	3	0
+Anger	19	16	27	27	0
+Anger	19	17	13	13	0
+Anger	19	17	21	21	0
+Anger	19	18	17	17	0
+Anger	19	20	23	23	0
+Anger	19	22	17	17	0
+Anger	19	24	15	15	0
+Anger	19	24	28	28	0
+Anger	19	28	22	22	0
+Anger	20	4	1	1	0
+Anger	20	6	8	8	0
+Anger	20	8	1	1	0
+Anger	21	1	3	3	0
+Anger	22	29	15	15	0
+Anger	22	40	10	10	0
+Anger	22	42	1	1	0
+Anger	23	16	7	7	0
+Anger	24	2	37	37	0
+Anger	39	5	25	25	0
+Anger	39	5	31	31	0
+Anger	39	6	12	12	0
+Anger	41	11	29	29	0
+Anger	41	11	32	32	0
+Anger	42	12	35	35	0
+Anger	42	14	7	7	0
+Anger	42	14	16	16	0
+Anger	43	6	60	60	0
+Anger	43	13	17	17	0
+Anger	44	4	8	8	0
+Anger	44	7	31	31	0
+Anger	44	11	19	19	0
+Anger	45	1	8	8	0
+Anger	45	14	57	57	0
+Anger	48	5	10	10	0
+Anger	48	5	16	16	0
+Anger	49	3	6	6	0
+Anger	50	2	15	15	0
+Anger	51	4	15	15	0
+Anger	54	1	1	1	0
+Anger	57	12	5	5	0
+Anger	58	0	4	4	0
+Anger	58	3	7	7	0
+Anger	58	3	15	15	0
+Anger	59	1	20	20	0
+Anger	59	2	9	9	0
+Anger	59	4	7	7	0
+Anger	61	2	14	14	0
+Anger	61	2	22	22	0
+Anger	61	3	20	20	0
+The tongue	18	33	12	12	0
+The tongue	18	36	30	30	0
+The tongue	18	38	1	1	0
+The tongue	18	119	2	2	0
+The tongue	19	1	6	6	0
+The tongue	19	9	12	12	0
+The tongue	19	9	31	31	0
+The tongue	19	10	30	30	0
+The tongue	19	11	13	13	0
+The tongue	19	12	2	2	0
+The tongue	19	14	2	2	0
+The tongue	19	14	7	7	0
+The tongue	19	14	18	18	0
+The tongue	19	15	27	27	0
+The tongue	19	17	4	4	0
+The tongue	19	17	7	7	0
+The tongue	19	24	11	11	0
+The tongue	19	24	15	15	0
+The tongue	19	28	22	22	0
+The tongue	20	9	12	12	0
+The tongue	22	56	19	19	0
+The tongue	39	4	5	5	0
+The tongue	39	4	9	9	0
+The tongue	39	11	34	34	0
+The tongue	39	11	35	35	0
+The tongue	39	11	36	36	0
+The tongue	39	11	37	37	0
+The tongue	44	9	14	14	0
+The tongue	44	11	9	9	0
+The tongue	47	4	23	23	0
+The tongue	48	4	4	4	0
+The tongue	50	2	8	8	0
+The tongue	50	2	16	16	0
+The tongue	50	3	6	6	0
+The tongue	51	4	11	11	0
+The tongue	53	0	7	7	0
+The tongue	60	1	18	18	0
+Contentment	0	27	15	15	0
+Contentment	4	30	6	6	0
+Contentment	4	30	8	8	0
+Contentment	5	0	5	5	0
+Contentment	8	11	22	22	0
+Contentment	9	21	7	7	0
+Contentment	10	16	13	13	0
+Contentment	12	4	20	20	0
+Contentment	13	0	7	7	0
+Contentment	13	12	18	18	0
+Contentment	13	15	8	8	0
+Contentment	13	30	20	20	0
+Contentment	15	8	15	15	0
+Contentment	17	21	26	26	0
+Contentment	17	21	28	28	0
+Contentment	17	26	10	10	0
+Contentment	17	33	9	9	0
+Contentment	18	8	10	10	0
+Contentment	18	20	1	1	0
+Contentment	18	21	8	8	0
+Contentment	18	22	1	1	0
+Contentment	18	33	9	9	0
+Contentment	18	35	8	8	0
+Contentment	18	36	18	18	0
+Contentment	18	36	25	25	0
+Contentment	18	36	28	28	0
+Contentment	18	40	1	1	0
+Contentment	18	54	22	22	0
+Contentment	18	61	8	8	0
+Contentment	18	83	11	11	0
+Contentment	18	84	7	7	0
+Contentment	18	103	34	34	0
+Contentment	18	111	5	5	0
+Contentment	18	118	36	36	0
+Contentment	18	144	19	19	0
+Contentment	19	0	19	19	0
+Contentment	19	10	24	24	0
+Contentment	19	14	16	16	0
+Contentment	19	15	3	3	0
+Contentment	19	15	16	16	0
+Contentment	20	8	1	1	0
+Contentment	21	1	3	3	0
+Contentment	22	8	6	6	0
+Contentment	22	30	1	1	0
+Contentment	22	39	29	29	0
+Contentment	22	40	10	10	0
+Contentment	22	40	17	17	0
+Contentment	22	44	24	24	0
+Contentment	22	56	19	19	0
+Contentment	23	16	7	7	0
+Contentment	23	22	6	6	0
+Contentment	24	2	37	37	0
+Contentment	32	4	5	5	0
+Contentment	32	6	7	7	0
+Contentment	36	0	2	2	0
+Contentment	36	1	16	16	0
+Contentment	38	2	10	10	0
+Contentment	39	2	2	2	0
+Contentment	39	3	17	17	0
+Contentment	39	4	6	6	0
+Contentment	39	5	27	27	0
+Contentment	39	5	31	31	0
+Contentment	39	5	34	34	0
+Contentment	39	12	44	44	0
+Contentment	39	18	29	29	0
+Contentment	40	3	19	19	0
+Contentment	41	0	6	6	0
+Contentment	41	11	29	29	0
+Contentment	41	11	30	30	0
+Contentment	41	11	31	31	0
+Contentment	42	5	27	27	0
+Contentment	42	13	27	27	0
+Contentment	42	14	4	4	0
+Contentment	42	14	7	7	0
+Contentment	42	14	16	16	0
+Contentment	42	15	33	33	0
+Contentment	43	19	25	25	0
+Contentment	43	27	31	31	0
+Contentment	44	0	17	17	0
+Contentment	44	3	18	18	0
+Contentment	44	7	18	18	0
+Contentment	44	7	31	31	0
+Contentment	44	7	32	32	0
+Contentment	44	9	3	3	0
+Contentment	44	13	17	17	0
+Contentment	45	14	57	57	0
+Contentment	46	4	21	21	0
+Contentment	48	5	10	10	0
+Contentment	49	3	6	6	0
+Contentment	49	3	7	7	0
+Contentment	50	2	16	16	0
+Contentment	53	3	8	8	0
+Contentment	54	1	22	22	0
+Contentment	58	3	15	15	0
+Contentment	59	4	7	7	0
+Contentment	59	4	10	10	0
+Contentment	60	0	11	11	0
+Gratitude	0	0	2	2	0
+Gratitude	0	1	23	23	0
+Gratitude	0	49	20	20	0
+Gratitude	1	19	6	6	0
+Gratitude	1	19	12	12	0
+Gratitude	3	22	19	19	0
+Gratitude	4	5	5	5	0
+Gratitude	4	7	2	2	0
+Gratitude	8	0	15	15	0
+Gratitude	8	29	6	6	0
+Gratitude	12	28	13	13	0
+Gratitude	13	31	20	20	0
+Gratitude	17	0	21	21	0
+Gratitude	17	22	12	12	0
+Gratitude	18	12	5	5	0
+Gratitude	18	28	11	11	0
+Gratitude	18	33	1	1	0
+Gratitude	18	33	5	5	0
+Gratitude	18	39	3	3	0
+Gratitude	18	45	1	1	0
+Gratitude	18	45	10	10	0
+Gratitude	18	50	15	15	0
+Gratitude	18	54	17	17	0
+Gratitude	18	54	22	22	0
+Gratitude	18	55	3	3	0
+Gratitude	18	61	8	8	0
+Gratitude	18	68	36	36	0
+Gratitude	18	83	10	10	0
+Gratitude	18	83	11	11	0
+Gratitude	18	85	5	5	0
+Gratitude	18	94	6	6	0
+Gratitude	18	97	4	4	0
+Gratitude	18	102	1	1	0
+Gratitude	18	115	17	17	0
+Gratitude	18	118	11	11	0
+Gratitude	18	118	73	73	0
+Gratitude	19	1	6	6	0
+Gratitude	19	2	5	5	0
+Gratitude	19	2	6	6	0
+Gratitude	19	14	8	8	0
+Gratitude	19	15	3	3	0
+Gratitude	22	11	2	2	0
+Gratitude	22	25	3	3	0
+Gratitude	23	14	16	16	0
+Gratitude	23	23	5	5	0
+Gratitude	23	32	3	3	0
+Gratitude	26	2	16	16	0
+Gratitude	37	12	9	9	0
+Gratitude	38	2	6	6	0
+Gratitude	39	4	12	12	0
+Gratitude	39	5	8	8	0
+Gratitude	39	5	25	25	0
+Gratitude	39	6	11	11	0
+Gratitude	39	9	19	19	0
+Gratitude	39	12	22	22	0
+Gratitude	39	25	41	41	0
+Gratitude	40	11	30	30	0
+Gratitude	41	10	13	13	0
+Gratitude	41	11	29	29	0
+Gratitude	41	17	7	7	0
+Gratitude	41	20	36	36	0
+Gratitude	42	2	27	27	0
+Gratitude	42	13	27	27	0
+Gratitude	42	14	7	7	0
+Gratitude	42	16	3	3	0
+Gratitude	43	12	48	48	0
+Gratitude	44	7	30	30	0
+Gratitude	44	7	35	35	0
+Gratitude	44	9	17	17	0
+Gratitude	44	13	6	6	0
+Gratitude	44	14	13	13	0
+Gratitude	45	0	9	9	0
+Gratitude	45	1	9	9	0
+Gratitude	45	9	31	31	0
+Gratitude	46	0	11	11	0
+Gratitude	46	3	15	15	0
+Gratitude	46	4	1	1	0
+Gratitude	46	5	10	10	0
+Gratitude	47	4	8	8	0
+Gratitude	48	1	10	10	0
+Gratitude	48	5	1	1	0
+Gratitude	48	5	10	10	0
+Gratitude	49	3	4	4	0
+Gratitude	50	2	21	21	0
+Gratitude	54	1	19	19	0
+Gratitude	54	2	15	15	0
+Gratitude	57	3	12	12	0
+Gratitude	57	11	6	6	0
+Gratitude	57	12	8	8	0
+Gratitude	57	12	15	15	0
+Gratitude	58	0	3	3	0
+Gratitude	58	0	12	12	0
+Gratitude	58	1	5	5	0
+Gratitude	58	2	17	17	0
+Gratitude	59	1	5	5	0
+Gratitude	59	2	7	7	0
+Gratitude	59	3	2	2	0
+Gratitude	59	3	7	7	0
+Gratitude	59	3	11	11	0
+Gratitude	59	4	7	7	0
+Gratitude	59	4	10	10	0
+Gratitude	61	0	5	5	0
+Gratitude	61	1	17	17	0
+Gratitude	61	1	24	24	0
+Gratitude	61	2	18	18	0
+Gratitude	61	3	10	10	0
+Gratitude	61	4	2	2	0
+Gratitude	62	0	2	2	0
+Gratitude	65	2	19	19	0
+The Holy Spirit	18	0	3	3	0
+The Holy Spirit	18	24	14	14	0
+The Holy Spirit	18	99	3	3	0
+The Holy Spirit	18	118	80	80	0
+The Holy Spirit	19	1	7	7	0
+The Holy Spirit	19	7	14	14	0
+The Holy Spirit	22	62	10	10	0
+The Holy Spirit	23	30	33	33	0
+The Holy Spirit	25	35	27	27	0
+The Holy Spirit	32	2	8	8	0
+The Holy Spirit	39	2	2	2	0
+The Holy Spirit	39	3	17	17	0
+The Holy Spirit	39	6	16	16	0
+The Holy Spirit	39	9	37	37	0
+The Holy Spirit	39	11	33	33	0
+The Holy Spirit	39	12	11	11	0
+The Holy Spirit	39	23	14	14	0
+The Holy Spirit	40	15	16	16	0
+The Holy Spirit	41	0	35	35	0
+The Holy Spirit	41	7	14	14	0
+The Holy Spirit	41	9	19	19	0
+The Holy Spirit	41	14	17	17	0
+The Holy Spirit	41	23	47	47	0
+The Holy Spirit	41	23	49	49	0
+The Holy Spirit	42	7	42	42	0
+The Holy Spirit	42	11	49	49	0
+The Holy Spirit	42	13	21	21	0
+The Holy Spirit	42	13	27	27	0
+The Holy Spirit	42	14	2	2	0
+The Holy Spirit	42	14	5	5	0
+The Holy Spirit	42	14	10	10	0
+The Holy Spirit	42	14	16	16	0
+The Holy Spirit	42	14	27	27	0
+The Holy Spirit	42	15	7	7	0
+The Holy Spirit	42	20	15	15	0
+The Holy Spirit	43	0	5	5	0
+The Holy Spirit	43	1	1	1	0
+The Holy Spirit	43	1	32	32	0
+The Holy Spirit	43	3	33	33	0
+The Holy Spirit	43	4	32	32	0
+The Holy Spirit	43	5	8	8	0
+The Holy Spirit	43	7	12	12	0
+The Holy Spirit	43	7	36	36	0
+The Holy Spirit	43	8	22	22	0
+The Holy Spirit	43	9	38	38	0
+The Holy Spirit	43	9	44	44	0
+The Holy Spirit	43	9	48	48	0
+The Holy Spirit	43	19	21	21	0
+The Holy Spirit	43	19	24	24	0
+The Holy Spirit	43	21	15	15	0
+The Holy Spirit	43	21	16	16	0
+The Holy Spirit	43	25	11	11	0
+The Holy Spirit	43	25	25	25	0
+The Holy Spirit	44	4	5	5	0
+The Holy Spirit	44	5	3	3	0
+The Holy Spirit	44	6	4	4	0
+The Holy Spirit	44	7	15	15	0
+The Holy Spirit	44	9	18	18	0
+The Holy Spirit	44	11	9	9	0
+The Holy Spirit	44	13	7	7	0
+The Holy Spirit	44	14	13	13	0
+The Holy Spirit	44	14	19	19	0
+The Holy Spirit	45	1	9	9	0
+The Holy Spirit	45	1	13	13	0
+The Holy Spirit	45	2	16	16	0
+The Holy Spirit	45	5	11	11	0
+The Holy Spirit	45	12	13	13	0
+The Holy Spirit	45	15	22	22	0
+The Holy Spirit	46	4	13	13	0
+The Holy Spirit	46	4	15	15	0
+The Holy Spirit	46	5	16	16	0
+The Holy Spirit	46	7	8	8	0
+The Holy Spirit	47	4	6	6	0
+The Holy Spirit	47	4	13	13	0
+The Holy Spirit	47	4	16	16	0
+The Holy Spirit	48	5	24	24	0
+The Holy Spirit	49	0	11	11	0
+The Holy Spirit	49	0	20	20	0
+The Holy Spirit	49	2	7	7	0
+The Holy Spirit	49	3	4	4	0
+The Holy Spirit	50	0	8	8	0
+The Holy Spirit	55	1	14	14	0
+The Holy Spirit	57	1	15	15	0
+The Holy Spirit	58	2	17	17	0
+The Holy Spirit	59	1	5	5	0
+The Holy Spirit	61	1	3	3	0
+The Holy Spirit	61	1	20	20	0
+The Holy Spirit	61	3	7	7	0
+The Holy Spirit	61	3	18	18	0
+The Holy Spirit	61	4	2	2	0
+The Holy Spirit	62	0	6	6	0
+The Word	0	0	1	1	0
+The Word	1	15	15	15	0
+The Word	1	15	35	35	0
+The Word	4	3	7	7	0
+The Word	4	3	36	36	0
+The Word	8	15	7	7	0
+The Word	9	22	2	2	0
+The Word	18	1	7	7	0
+The Word	18	11	6	6	0
+The Word	18	17	28	28	0
+The Word	18	17	30	30	0
+The Word	18	18	7	7	0
+The Word	18	18	8	8	0
+The Word	18	33	18	18	0
+The Word	18	42	3	3	0
+The Word	18	44	3	3	0
+The Word	18	44	6	6	0
+The Word	18	50	17	17	0
+The Word	18	118	9	9	0
+The Word	18	118	11	11	0
+The Word	18	118	89	89	0
+The Word	18	118	97	97	0
+The Word	18	118	130	130	0
+The Word	18	138	2	2	0
+The Word	19	7	22	22	0
+The Word	19	7	34	34	0
+The Word	19	9	12	12	0
+The Word	19	14	31	31	0
+The Word	19	16	9	9	0
+The Word	22	6	14	14	0
+The Word	22	8	6	6	0
+The Word	22	10	4	4	0
+The Word	22	10	5	5	0
+The Word	22	34	8	8	0
+The Word	22	39	5	5	0
+The Word	22	39	9	9	0
+The Word	22	44	23	23	0
+The Word	22	56	15	15	0
+The Word	22	58	17	17	0
+The Word	23	16	10	10	0
+The Word	23	22	29	29	0
+The Word	39	0	23	23	0
+The Word	39	4	18	18	0
+The Word	39	10	27	27	0
+The Word	39	14	8	8	0
+The Word	39	23	35	35	0
+The Word	40	11	24	24	0
+The Word	40	12	31	31	0
+The Word	41	3	4	4	0
+The Word	41	3	8	8	0
+The Word	41	7	11	11	0
+The Word	42	0	4	4	0
+The Word	42	0	17	17	0
+The Word	42	0	18	18	0
+The Word	42	4	21	21	0
+The Word	42	4	25	25	0
+The Word	42	5	31	31	0
+The Word	42	5	33	33	0
+The Word	42	5	51	51	0
+The Word	42	5	57	57	0
+The Word	42	5	63	63	0
+The Word	42	7	36	36	0
+The Word	42	7	51	51	0
+The Word	42	9	9	9	0
+The Word	42	9	28	28	0
+The Word	42	11	49	49	0
+The Word	42	13	17	17	0
+The Word	42	13	19	19	0
+The Word	42	13	23	23	0
+The Word	42	13	26	26	0
+The Word	42	14	1	1	0
+The Word	42	14	3	3	0
+The Word	42	15	28	28	0
+The Word	42	16	2	2	0
+The Word	42	16	5	5	0
+The Word	42	16	19	19	0
+The Word	42	17	37	37	0
+The Word	42	19	28	28	0
+The Word	43	1	37	37	0
+The Word	43	2	15	15	0
+The Word	43	3	12	12	0
+The Word	43	3	31	31	0
+The Word	44	0	16	16	0
+The Word	44	4	2	2	0
+The Word	44	4	21	21	0
+The Word	44	5	14	14	0
+The Word	44	5	22	22	0
+The Word	44	7	2	2	0
+The Word	44	8	5	5	0
+The Word	44	9	17	17	0
+The Word	44	11	9	9	0
+The Word	44	13	18	18	0
+The Word	44	14	4	4	0
+The Word	44	14	16	16	0
+The Word	45	0	18	18	0
+The Word	45	1	10	10	0
+The Word	45	2	6	6	0
+The Word	45	9	24	24	0
+The Word	45	14	45	45	0
+The Word	45	14	47	47	0
+The Word	46	0	19	19	0
+The Word	46	2	6	6	0
+The Word	46	2	17	17	0
+The Word	46	3	2	2	0
+The Word	46	4	9	9	0
+The Word	46	9	18	18	0
+The Word	47	0	10	10	0
+The Word	47	4	1	1	0
+The Word	47	4	21	21	0
+The Word	48	1	18	18	0
+The Word	48	3	32	32	0
+The Word	48	4	13	13	0
+The Word	49	2	3	3	0
+The Word	50	0	17	17	0
+The Word	50	1	9	9	0
+The Word	50	1	17	17	0
+The Word	50	2	4	4	0
+The Word	51	1	4	4	0
+The Word	51	1	13	13	0
+The Word	51	4	8	8	0
+The Word	53	0	17	17	0
+The Word	53	2	16	16	0
+The Word	53	3	6	6	0
+The Word	53	3	12	12	0
+The Word	54	3	2	2	0
+The Word	57	0	8	8	0
+The Word	57	3	11	11	0
+The Word	57	4	11	11	0
+The Word	57	6	3	3	0
+The Word	57	6	25	25	0
+The Word	57	12	7	7	0
+The Word	57	12	8	8	0
+The Word	58	0	25	25	0
+The Word	58	2	14	14	0
+The Word	58	2	17	17	0
+The Word	58	3	8	8	0
+The Word	59	0	21	21	0
+The Word	59	0	23	23	0
+The Word	59	0	25	25	0
+The Word	59	1	16	16	0
+The Word	59	3	8	8	0
+The Word	60	0	15	15	0
+The Word	60	2	14	14	0
+The Word	61	0	8	8	0
+The Word	61	1	20	20	0
+The Word	61	1	23	23	0
+The Word	61	1	27	27	0
+The Word	61	2	20	20	0
+The Word	61	3	9	9	0
+The Word	61	3	11	11	0
+The Word	61	3	14	14	0
+The Word	61	4	6	6	0
+The Word	61	4	7	7	0
+The Word	61	4	11	11	0
+The Word	61	4	20	20	0
+The Word	62	0	9	9	0
+The Word	65	0	2	2	0
+The Word	65	0	8	8	0
+The Word	65	0	16	16	0
+The Word	65	1	16	16	0
+The Word	65	1	23	23	0
+The Word	65	4	8	8	0
+The Word	65	12	7	7	0
+The Word	65	18	11	11	0
+The Word	65	18	13	13	0
+The Word	65	18	15	15	0
+The Word	65	18	21	21	0
+The Word	65	19	15	15	0
+The Word	65	21	1	1	0
+The Word	65	21	13	13	0
+The Word	65	21	17	17	0
+Friendship	0	1	18	18	0
+Friendship	3	10	14	14	0
+Friendship	8	22	16	16	0
+Friendship	17	3	3	3	0
+Friendship	18	118	63	63	0
+Friendship	18	144	9	9	0
+Friendship	19	2	27	27	0
+Friendship	19	8	6	6	0
+Friendship	19	9	12	12	0
+Friendship	19	14	31	31	0
+Friendship	19	19	22	22	0
+Friendship	22	34	3	3	0
+Friendship	39	5	12	12	0
+Friendship	39	17	20	20	0
+Friendship	39	23	4	4	0
+Friendship	40	9	45	45	0
+Friendship	40	10	25	25	0
+Friendship	41	5	38	38	0
+Friendship	41	16	4	4	0
+Friendship	42	9	11	11	0
+Friendship	42	9	15	15	0
+Friendship	42	12	35	35	0
+Friendship	43	1	1	1	0
+Friendship	43	1	42	42	0
+Friendship	43	19	7	7	0
+Friendship	44	4	6	6	0
+Friendship	44	4	8	8	0
+Friendship	44	11	9	9	0
+Friendship	44	11	17	17	0
+Friendship	44	11	19	19	0
+Friendship	44	14	2	2	0
+Friendship	45	3	1	1	0
+Friendship	45	4	6	6	0
+Friendship	45	9	24	24	0
+Friendship	45	11	4	4	0
+Friendship	45	11	18	18	0
+Friendship	45	12	1	1	0
+Friendship	46	5	14	14	0
+Friendship	46	8	6	6	0
+Friendship	47	4	13	13	0
+Friendship	47	4	21	21	0
+Friendship	47	5	7	7	0
+Friendship	48	3	29	29	0
+Friendship	48	4	2	2	0
+Friendship	48	4	6	6	0
+Friendship	50	2	14	14	0
+Friendship	50	2	16	16	0
+Friendship	51	3	18	18	0
+Friendship	51	4	15	15	0
+Friendship	54	1	3	3	0
+Friendship	54	1	16	16	0
+Friendship	55	2	8	8	0
+Friendship	57	2	13	13	0
+Friendship	57	5	10	10	0
+Friendship	57	12	16	16	0
+Friendship	58	2	14	14	0
+Friendship	58	2	17	17	0
+Friendship	58	4	20	20	0
+Friendship	59	1	24	24	0
+Friendship	61	3	7	7	0
+Friendship	61	3	11	11	0
+Friendship	65	17	4	4	0
+Rest	0	0	1	1	0
+Rest	4	31	7	7	0
+Rest	5	0	5	5	0
+Rest	5	20	44	44	0
+Rest	6	8	15	15	0
+Rest	8	0	15	15	0
+Rest	8	29	6	6	0
+Rest	13	31	20	20	0
+Rest	17	10	18	18	0
+Rest	17	21	21	21	0
+Rest	18	2	5	5	0
+Rest	18	15	8	8	0
+Rest	18	17	2	2	0
+Rest	18	24	13	13	0
+Rest	18	26	5	5	0
+Rest	18	26	14	14	0
+Rest	18	28	11	11	0
+Rest	18	30	20	20	0
+Rest	18	31	7	7	0
+Rest	18	33	5	5	0
+Rest	18	33	9	9	0
+Rest	18	35	7	7	0
+Rest	18	37	4	4	0
+Rest	18	45	1	1	0
+Rest	18	45	4	4	0
+Rest	18	50	15	15	0
+Rest	18	51	8	8	0
+Rest	18	54	17	17	0
+Rest	18	54	22	22	0
+Rest	18	56	1	1	0
+Rest	18	60	3	3	0
+Rest	18	61	5	5	0
+Rest	18	61	8	8	0
+Rest	18	77	52	52	0
+Rest	18	78	13	13	0
+Rest	18	83	11	11	0
+Rest	18	89	1	1	0
+Rest	18	93	13	13	0
+Rest	18	115	7	7	0
+Rest	18	120	5	5	0
+Rest	18	141	5	5	0
+Rest	19	2	5	5	0
+Rest	19	2	24	24	0
+Rest	19	14	8	8	0
+Rest	19	15	3	3	0
+Rest	19	17	10	10	0
+Rest	19	19	22	22	0
+Rest	20	1	22	22	0
+Rest	21	1	3	3	0
+Rest	22	1	5	5	0
+Rest	22	3	5	5	0
+Rest	22	7	14	14	0
+Rest	22	10	10	10	0
+Rest	22	11	2	2	0
+Rest	22	24	4	4	0
+Rest	22	25	3	3	0
+Rest	22	27	12	12	0
+Rest	22	29	21	21	0
+Rest	22	31	2	2	0
+Rest	22	39	11	11	0
+Rest	22	44	22	22	0
+Rest	22	47	17	17	0
+Rest	22	47	22	22	0
+Rest	22	52	2	2	0
+Rest	22	54	1	1	0
+Rest	22	60	3	3	0
+Rest	22	65	2	2	0
+Rest	23	6	23	23	0
+Rest	23	22	3	3	0
+Rest	23	30	10	10	0
+Rest	23	32	3	3	0
+Rest	24	2	25	25	0
+Rest	24	3	20	20	0
+Rest	25	10	16	16	0
+Rest	25	33	11	11	0
+Rest	25	33	13	13	0
+Rest	25	33	23	23	0
+Rest	26	2	16	16	0
+Rest	27	13	5	5	0
+Rest	32	4	2	2	0
+Rest	32	4	4	4	0
+Rest	32	5	6	6	0
+Rest	34	1	3	3	0
+Rest	39	5	8	8	0
+Rest	39	5	25	25	0
+Rest	39	5	33	33	0
+Rest	39	9	19	19	0
+Rest	39	12	22	22	0
+Rest	39	22	4	4	0
+Rest	41	11	29	29	0
+Rest	41	11	30	30	0
+Rest	41	17	7	7	0
+Rest	42	5	37	37	0
+Rest	42	6	37	37	0
+Rest	42	9	11	11	0
+Rest	42	9	14	14	0
+Rest	42	13	27	27	0
+Rest	42	15	33	33	0
+Rest	43	14	10	10	0
+Rest	44	7	6	6	0
+Rest	44	7	32	32	0
+Rest	44	13	5	5	0
+Rest	44	13	17	17	0
+Rest	44	14	13	13	0
+Rest	46	0	11	11	0
+Rest	47	4	1	1	0
+Rest	48	2	19	19	0
+Rest	49	3	13	13	0
+Rest	49	3	19	19	0
+Rest	50	2	15	15	0
+Rest	50	2	17	17	0
+Rest	52	2	16	16	0
+Rest	57	3	1	1	0
+Rest	57	9	1	1	0
+Rest	57	9	36	36	0
+Rest	57	12	5	5	0
+Rest	58	4	7	7	0
+Rest	59	1	25	25	0
+Rest	59	3	7	7	0
+Rest	59	4	4	4	0
+Rest	59	4	7	7	0
+Rest	61	1	6	6	0
+Rest	61	3	15	15	0
+Rest	61	4	3	3	0
+Rest	65	6	17	17	0
+Rest	65	21	1	1	0
+Rest	65	21	17	17	0
+The church	1	22	5	5	0
+The church	2	18	19	19	0
+The church	4	21	9	9	0
+The church	8	22	16	16	0
+The church	17	3	3	3	0
+The church	17	22	12	12	0
+The church	18	25	4	4	0
+The church	18	118	11	11	0
+The church	18	124	1	1	0
+The church	18	138	21	21	0
+The church	19	26	9	9	0
+The church	22	27	16	16	0
+The church	22	34	3	3	0
+The church	23	14	16	16	0
+The church	37	1	5	5	0
+The church	39	27	20	20	0
+The church	42	0	42	42	0
+The church	42	12	14	14	0
+The church	42	12	34	34	0
+The church	42	14	7	7	0
+The church	42	14	12	12	0
+The church	43	0	14	14	0
+The church	43	1	1	1	0
+The church	43	19	7	7	0
+The church	44	9	17	17	0
+The church	44	12	12	12	0
+The church	44	14	1	1	0
+The church	44	14	2	2	0
+The church	45	2	9	9	0
+The church	45	5	11	11	0
+The church	45	9	21	21	0
+The church	45	14	33	33	0
+The church	47	4	13	13	0
+The church	48	3	29	29	0
+The church	48	4	6	6	0
+The church	51	3	18	18	0
+The church	51	4	4	4	0
+The church	51	4	14	14	0
+The church	52	2	3	3	0
+The church	54	1	3	3	0
+The church	54	2	15	15	0
+The church	55	2	8	8	0
+The church	57	2	13	13	0
+The church	57	3	12	12	0
+The church	57	8	14	14	0
+The church	58	2	17	17	0
+The church	58	3	4	4	0
+The church	61	0	5	5	0
+The church	61	1	9	9	0
+The church	61	1	24	24	0
+The church	61	2	18	18	0
+The church	61	3	21	21	0
+The church	62	0	2	2	0
+The church	65	6	14	14	0
+The church	65	20	3	3	0
+Baptism	5	0	5	5	0
+Baptism	18	45	7	7	0
+Baptism	22	40	10	10	0
+Baptism	39	2	2	2	0
+Baptism	39	3	17	17	0
+Baptism	40	0	15	15	0
+Baptism	41	7	12	12	0
+Baptism	41	23	47	47	0
+Baptism	42	2	15	15	0
+Baptism	42	2	18	18	0
+Baptism	42	2	36	36	0
+Baptism	42	4	24	24	0
+Baptism	42	5	29	29	0
+Baptism	42	5	35	35	0
+Baptism	42	5	40	40	0
+Baptism	42	6	37	37	0
+Baptism	42	7	24	24	0
+Baptism	42	11	46	46	0
+Baptism	42	13	18	18	0
+Baptism	42	19	31	31	0
+Baptism	43	0	8	8	0
+Baptism	43	7	12	12	0
+Baptism	43	7	36	36	0
+Baptism	43	9	43	43	0
+Baptism	43	9	44	44	0
+Baptism	43	9	47	47	0
+Baptism	43	9	48	48	0
+Baptism	43	12	39	39	0
+Baptism	43	15	30	30	0
+Baptism	43	19	21	21	0
+Baptism	43	27	28	28	0
+Baptism	44	9	9	9	0
+Baptism	44	9	18	18	0
+Baptism	44	12	14	14	0
+Baptism	45	5	11	11	0
+Baptism	46	4	17	17	0
+Baptism	48	1	18	18	0
+Baptism	52	1	12	12	0
+Baptism	57	9	38	38	0
+Baptism	59	0	21	21	0
+Baptism	61	4	6	6	0
+Baptism	61	4	10	10	0
+Baptism	65	19	15	15	0
+His coming	18	30	19	19	0
+His coming	22	24	8	8	0
+His coming	22	29	19	19	0
+His coming	22	34	10	10	0
+His coming	22	39	10	10	0
+His coming	22	50	11	11	0
+His coming	22	59	20	20	0
+His coming	22	61	11	11	0
+His coming	22	63	4	4	0
+His coming	22	64	17	17	0
+His coming	22	64	18	18	0
+His coming	26	6	13	13	0
+His coming	39	15	27	27	0
+His coming	39	19	23	23	0
+His coming	39	23	30	30	0
+His coming	39	23	35	35	0
+His coming	40	13	62	62	0
+His coming	42	2	16	16	0
+His coming	42	12	36	36	0
+His coming	42	18	37	37	0
+His coming	44	7	28	28	0
+His coming	45	2	14	14	0
+His coming	45	14	26	26	0
+His coming	45	14	54	54	0
+His coming	46	4	1	1	0
+His coming	57	10	16	16	0
+His coming	57	12	14	14	0
+His coming	58	0	12	12	0
+His coming	58	1	5	5	0
+His coming	61	1	17	17	0
+His coming	61	3	17	17	0
+His coming	65	1	10	10	0
+His coming	65	6	17	17	0
+His coming	65	21	7	7	0
