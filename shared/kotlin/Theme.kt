@@ -81,7 +81,7 @@ fun BookButton(text: String, modifier: Modifier = Modifier, primary: Boolean = f
             .clickable(onClick = onClick).padding(horizontal = 6.dp, vertical = 8.dp),
         contentAlignment = Alignment.Center,
     ) {
-        Text(text, color = if (primary) paper else ink, fontSize = 17.sp, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center, maxLines = 1)
+        Text(text, color = if (primary) paper else ink, fontSize = if (text.length > 10) 15.sp else 17.sp, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center, maxLines = 1)
     }
 }
 
