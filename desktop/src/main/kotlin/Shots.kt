@@ -22,6 +22,7 @@ fun main(args: Array<String>) {
     shot("phone-thoughts", 390, 800) {}
     shot("phone-thought", 390, 800) { open = thoughts.first { it.title == "The new birth" } }
     shot("phone-read", 390, 800) { read(42, 2, 16) }
+    shot("phone-marks", 390, 800) { toggle(FAVORITE, Place(42, 2, 16)); toggle(BOOKMARK, Place(42, 2, 17)); read(42, 2, 16) }
     shot("phone-class", 390, 800) { side = "Bible"; bibleTab = "Class" }
     shot("desktop", 1100, 760) { open = thoughts.first { it.title == "The new birth" }; read(42, 2) }
 }

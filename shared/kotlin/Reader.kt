@@ -1,5 +1,7 @@
 package com.flyboybyte.bible
 
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.grid.GridCells
@@ -12,6 +14,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
@@ -22,7 +25,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
-enum class Page { READ, BOOKS, CHAPTERS, SEARCH, OPTIONS }
+enum class Page { READ, BOOKS, CHAPTERS, SEARCH, OPTIONS, MARKS }
 
 @Composable
 fun BibleSide(model: Model) {
@@ -56,6 +59,7 @@ private fun Reader(model: Model, bible: Bible) {
             Row(Modifier.fillMaxWidth().padding(vertical = 8.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 BookButton("${book.name} ${chapter + 1}", Modifier.weight(1f)) { model.page = Page.BOOKS }
                 BookButton("Find") { model.page = Page.SEARCH }
+                BookButton("★") { model.page = Page.MARKS }
                 BookButton(prefs.translation.take(5).uppercase()) { model.page = Page.OPTIONS }
             }
             DoubleRule()
@@ -64,19 +68,41 @@ private fun Reader(model: Model, bible: Bible) {
             LaunchedEffect(bookIndex, chapter, model.targetVerse) {
                 list.scrollToItem(verses.indexOfFirst { it.n == model.targetVerse }.coerceAtLeast(0))
             }
+            var picked by remember(bookIndex, chapter) { mutableStateOf<Int?>(null) }
             SelectionContainer(Modifier.weight(1f)) {
                 LazyColumn(Modifier.fillMaxSize(), state = list, horizontalAlignment = Alignment.CenterHorizontally) {
                     items(verses) { v ->
                         val accent = Accent
+                        val place = Place(bookIndex, chapter, v.n)
+                        val favorite = model.marked(FAVORITE, place)
+                        val bookmarked = model.marked(BOOKMARK, place)
                         Text(
                             buildAnnotatedString {
                                 withStyle(SpanStyle(color = accent, fontSize = (prefs.textSize - 5).sp, fontWeight = FontWeight.Bold)) { append("${v.n}  ") }
                                 append(v.t)
+                                if (favorite) withStyle(SpanStyle(color = accent)) { append("  ★") }
+                                if (bookmarked) withStyle(SpanStyle(color = accent)) { append("  ❧") }
                             },
                             // A narrow measure, like a printed column.
-                            Modifier.widthIn(max = 640.dp).fillMaxWidth().padding(vertical = 4.dp),
+                            Modifier.widthIn(max = 640.dp).fillMaxWidth()
+                                .background(if (picked == v.n) Line.copy(alpha = 0.3f) else Color.Transparent)
+                                .clickable { picked = if (picked == v.n) null else v.n }.padding(vertical = 4.dp),
                             fontSize = prefs.textSize.sp, lineHeight = (prefs.textSize * 1.5f).sp,
                         )
+                    }
+                }
+            }
+            val verse = picked
+            if (verse != null) {
+                val place = Place(bookIndex, chapter, verse)
+                Row(Modifier.fillMaxWidth().padding(top = 6.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                    BookButton("★ Favorite", Modifier.weight(1f), primary = model.marked(FAVORITE, place)) { model.toggle(FAVORITE, place) }
+                    BookButton("❧ Bookmark", Modifier.weight(1f), primary = model.marked(BOOKMARK, place)) { model.toggle(BOOKMARK, place) }
+                    BookButton("Write") {
+                        model.open = Thought(body = "${book.name} ${chapter + 1}:$verse\n")
+                        model.writing = true
+                        model.side = "Thoughts"
+                        picked = null
                     }
                 }
             }
@@ -110,6 +136,8 @@ private fun Reader(model: Model, bible: Bible) {
         }
 
         Page.SEARCH -> Search(bible) { hit -> go(hit.book, hit.chapter, hit.verse.n) }
+
+        Page.MARKS -> Marks(model, bible) { model.page = Page.READ }
 
         Page.OPTIONS -> Options(model) { model.page = Page.READ }
     }

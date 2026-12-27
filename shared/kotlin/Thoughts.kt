@@ -37,7 +37,7 @@ fun Thoughts(model: Model) {
         else -> Column(Modifier.fillMaxSize()) {
             Title("Thoughts")
             Box(Modifier.padding(top = 10.dp)) { Tabs(listOf("All") + KINDS.take(2), model.shelf) { model.shelf = it } }
-            val live = model.thoughts.filter { !it.deleted && (model.shelf == "All" || it.kind == model.shelf) }
+            val live = model.thoughts.filter { !it.deleted && it.kind in KINDS && (model.shelf == "All" || it.kind == model.shelf) }
             LazyColumn(Modifier.weight(1f).padding(top = 10.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 if (live.isEmpty()) item { Text("Nothing written yet.", color = Soft, fontSize = 18.sp) }
                 items(live, key = { it.id }) { t ->
@@ -119,7 +119,8 @@ private fun Editor(model: Model, thought: Thought) {
     var kind by remember(thought.id) { mutableStateOf(thought.kind) }
     var sure by remember(thought.id) { mutableStateOf(false) }
     fun done() {
-        val changed = title != thought.title || body != thought.body || kind != thought.kind
+        val changed = title != thought.title || body != thought.body || kind != thought.kind ||
+            (model.thoughts.none { it.id == thought.id } && body.isNotBlank())
         val saved = if (changed) thought.copy(title = title, body = body, kind = kind, updated = System.currentTimeMillis()) else thought
         if (changed) model.put(saved)
         model.writing = false
