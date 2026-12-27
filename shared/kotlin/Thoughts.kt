@@ -39,11 +39,16 @@ fun Thoughts(model: Model) {
         else -> Column(Modifier.fillMaxSize()) {
             Title("Thoughts")
             Box(Modifier.padding(top = 10.dp)) { Tabs(listOf("All") + KINDS.take(2), model.shelf) { model.shelf = it } }
-            val shelved = model.thoughts.filter { !it.deleted && it.kind in KINDS && (model.shelf == "All" || it.kind == model.shelf) }
+            var query by remember { mutableStateOf("") }
+            val shelved = model.thoughts.filter {
+                !it.deleted && it.kind in KINDS && (model.shelf == "All" || it.kind == model.shelf) &&
+                    (it.title.contains(query.trim(), ignoreCase = true) || it.body.contains(query.trim(), ignoreCase = true))
+            }
             // A confession or constitution reads in its own order ("2. …" before "10. …"); everything else, newest first.
             val live = if (model.shelf == "All") shelved else shelved.sortedWith(compareBy({ number(it.title) }, { it.title.lowercase() }))
+            Field("Search thoughts", query) { query = it }
             LazyColumn(Modifier.weight(1f).padding(top = 10.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                if (live.isEmpty()) item { Text("Nothing written yet.", color = Soft, fontSize = 18.sp) }
+                if (live.isEmpty()) item { Text(if (query.isBlank()) "Nothing written yet." else "No thought has those words.", color = Soft, fontSize = 18.sp) }
                 items(live, key = { it.id }) { t ->
                     Column(Modifier.fillMaxWidth().border(1.dp, Line, Square).clickable { model.open = t }.padding(12.dp)) {
                         if (t.kind != "Other") Text(t.kind.uppercase(), color = Accent, fontSize = 13.sp, fontWeight = FontWeight.Bold)

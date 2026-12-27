@@ -1,5 +1,9 @@
 package com.flyboybyte.bible
 
+import androidx.compose.ui.input.key.Key
+import androidx.compose.ui.input.key.KeyEventType
+import androidx.compose.ui.input.key.key
+import androidx.compose.ui.input.key.type
 import androidx.compose.ui.unit.DpSize
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Window
@@ -12,6 +16,15 @@ fun dataDir() = File(System.getenv("XDG_DATA_HOME") ?: "${System.getProperty("us
 fun main() {
     val model = Model(dataDir())
     application {
-        Window(::exitApplication, rememberWindowState(size = DpSize(1100.dp, 800.dp)), title = "Bible") { App(model) }
+        Window(
+            ::exitApplication, rememberWindowState(size = DpSize(1100.dp, 800.dp)), title = "Bible",
+            // Only keys nothing else used, so arrows still move the cursor while typing.
+            onKeyEvent = { key ->
+                val step = when (key.key) { Key.DirectionLeft -> -1; Key.DirectionRight -> 1; else -> 0 }
+                val turning = step != 0 && key.type == KeyEventType.KeyDown && model.page == Page.READ && model.bibleTab == "Read"
+                if (turning) model.turn(model.library.load(model.prefs.translation), step)
+                turning
+            },
+        ) { App(model) }
     }
 }

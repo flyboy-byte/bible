@@ -15,6 +15,8 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalClipboardManager
+import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
@@ -26,6 +28,19 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
 enum class Page { READ, BOOKS, CHAPTERS, SEARCH, OPTIONS, MARKS }
+
+/** One chapter on or back, running into the next book. */
+fun Model.turn(bible: Bible, step: Int) {
+    val b = prefs.book.coerceIn(bible.books.indices)
+    val c = prefs.chapter.coerceIn(bible.books[b].chapters.indices) + step
+    when {
+        c in bible.books[b].chapters.indices -> read(b, c)
+        c < 0 && b > 0 -> read(b - 1, bible.books[b - 1].chapters.lastIndex)
+        c > 0 && b < bible.books.lastIndex -> read(b + 1, 0)
+    }
+}
+
+fun Model.resize(step: Int) = update(prefs.copy(textSize = (prefs.textSize + 2 * step).coerceIn(15, 31)))
 
 @Composable
 fun BibleSide(model: Model) {
@@ -43,6 +58,8 @@ fun BibleSide(model: Model) {
 
 @Composable
 private fun Reader(model: Model, bible: Bible) {
+    var tapped by remember { mutableStateOf(0L) }
+    val clipboard = LocalClipboardManager.current
     var pickedBook by remember { mutableStateOf(0) }
     val prefs = model.prefs
     val bookIndex = prefs.book.coerceIn(bible.books.indices)
@@ -69,7 +86,9 @@ private fun Reader(model: Model, bible: Bible) {
                 list.scrollToItem(verses.indexOfFirst { it.n == model.targetVerse }.coerceAtLeast(0))
             }
             var picked by remember(bookIndex, chapter) { mutableStateOf<Int?>(null) }
-            SelectionContainer(Modifier.weight(1f)) {
+            SelectionContainer(
+                Modifier.weight(1f).swipePages { model.turn(bible, it) }.pinchSteps { model.resize(it) },
+            ) {
                 LazyColumn(Modifier.fillMaxSize(), state = list, horizontalAlignment = Alignment.CenterHorizontally) {
                     items(verses) { v ->
                         val accent = Accent
@@ -86,7 +105,16 @@ private fun Reader(model: Model, bible: Bible) {
                             // A narrow measure, like a printed column.
                             Modifier.widthIn(max = 640.dp).fillMaxWidth()
                                 .background(if (picked == v.n) Line.copy(alpha = 0.3f) else Color.Transparent)
-                                .clickable { picked = if (picked == v.n) null else v.n }.padding(vertical = 4.dp),
+                                .clickable {
+                                    // Told apart by hand: waiting to see if a second tap comes would make every tap feel slow.
+                                    val now = System.currentTimeMillis()
+                                    if (picked == v.n && now - tapped < 350) {
+                                        model.toggle(FAVORITE, place)
+                                    } else {
+                                        picked = if (picked == v.n) null else v.n
+                                    }
+                                    tapped = now
+                                }.padding(vertical = 4.dp),
                             fontSize = prefs.textSize.sp, lineHeight = (prefs.textSize * 1.5f).sp,
                         )
                     }
@@ -98,7 +126,14 @@ private fun Reader(model: Model, bible: Bible) {
                 Row(Modifier.fillMaxWidth().padding(top = 6.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                     BookButton("★ Favorite", Modifier.weight(1f), primary = model.marked(FAVORITE, place)) { model.toggle(FAVORITE, place) }
                     BookButton("❧ Bookmark", Modifier.weight(1f), primary = model.marked(BOOKMARK, place)) { model.toggle(BOOKMARK, place) }
-                    BookButton("Write") {
+                }
+                Row(Modifier.fillMaxWidth().padding(top = 6.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                    BookButton("Copy", Modifier.weight(1f)) {
+                        val words = verses.firstOrNull { it.n == verse }?.t.orEmpty()
+                        clipboard.setText(AnnotatedString("$words\n${book.name} ${chapter + 1}:$verse (${prefs.translation.uppercase()})"))
+                        picked = null
+                    }
+                    BookButton("Write a thought", Modifier.weight(1f)) {
                         model.open = Thought(body = "${book.name} ${chapter + 1}:$verse\n")
                         model.writing = true
                         model.side = "Thoughts"
@@ -107,14 +142,8 @@ private fun Reader(model: Model, bible: Bible) {
                 }
             }
             Row(Modifier.fillMaxWidth().padding(top = 6.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                BookButton("‹ Before", Modifier.weight(1f)) {
-                    if (chapter > 0) go(bookIndex, chapter - 1)
-                    else if (bookIndex > 0) go(bookIndex - 1, bible.books[bookIndex - 1].chapters.lastIndex)
-                }
-                BookButton("Next ›", Modifier.weight(1f)) {
-                    if (chapter < book.chapters.lastIndex) go(bookIndex, chapter + 1)
-                    else if (bookIndex < bible.books.lastIndex) go(bookIndex + 1, 0)
-                }
+                BookButton("‹ Before", Modifier.weight(1f)) { model.turn(bible, -1) }
+                BookButton("Next ›", Modifier.weight(1f)) { model.turn(bible, 1) }
             }
         }
 
@@ -193,8 +222,8 @@ private fun Options(model: Model, close: () -> Unit) {
             if (said.isNotBlank()) Text(said, color = Accent)
             Heading("Letter size")
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                BookButton("Smaller") { model.update(prefs.copy(textSize = (prefs.textSize - 2).coerceAtLeast(15))) }
-                BookButton("Bigger") { model.update(prefs.copy(textSize = (prefs.textSize + 2).coerceAtMost(31))) }
+                BookButton("Smaller") { model.resize(-1) }
+                BookButton("Bigger") { model.resize(1) }
             }
             Heading("Paper")
             Tabs(PALETTES.keys.toList(), prefs.palette) { model.update(model.prefs.copy(palette = it)) }

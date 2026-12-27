@@ -18,7 +18,10 @@ fun ClassWork(model: Model, bible: Bible) {
     val verse = item
     val open = lesson?.let { COURSE.lessons[it] }
     when {
-        verse != null -> Practise(model, bible, verse) { item = null }
+        verse != null -> {
+            val all = open?.items.orEmpty().filter { it.book != null }
+            Practise(model, bible, verse, turn = { step -> all.getOrNull(all.indexOf(verse) + step)?.let { item = it } }) { item = null }
+        }
         open != null -> {
             LocalBack.current { lesson = null }
             Column(Modifier.fillMaxSize()) {
@@ -51,13 +54,13 @@ fun ClassWork(model: Model, bible: Bible) {
 
 /** Read it, then with only first letters, then from nothing. */
 @Composable
-private fun Practise(model: Model, bible: Bible, item: Item, close: () -> Unit) {
+private fun Practise(model: Model, bible: Bible, item: Item, turn: (Int) -> Unit, close: () -> Unit) {
     var step by remember(item) { mutableStateOf("Read") }
     var peek by remember(item, step) { mutableStateOf(false) }
     val text = bible.words(item)
     val learned = item.reference in model.prefs.learned
     LocalBack.current(close)
-    Column(Modifier.fillMaxSize()) {
+    Column(Modifier.fillMaxSize().swipePages(turn)) {
         Title(item.reference)
         Box(Modifier.padding(vertical = 10.dp)) { Tabs(listOf("Read", "Letters", "Hidden"), step) { step = it } }
         val shown = when {
