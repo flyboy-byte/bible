@@ -24,7 +24,7 @@ No ads. No account. The King James Version is inside the app, so it opens and re
 Each day has a theme: peace, strength, patience, forgiveness. It holds for a few days, then drifts to one close by,
 and **a verse you have been shown does not come round again**.
 
-| | |
+| Every day | What you get |
 |---|---|
 | **Daily verse** | As a notification, up to six times a day, at the times you pick |
 | **Daily reading** | A longer passage on the same theme |
@@ -40,7 +40,7 @@ and **a verse you have been shown does not come round again**.
   <img src="docs/images/more.png" alt="Three phone screens: memory verse lessons, the list of thoughts, and a chapter with a favorite and a bookmark" width="100%">
 </p>
 
-| | |
+| Reading | What you get |
 |---|---|
 | **Translations** | King James built in. World English, American Standard, Young's Literal, Basic English, Webster, Douay-Rheims and Tyndale to download |
 | **Find** | Search for any words |
