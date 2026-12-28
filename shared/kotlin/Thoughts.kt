@@ -1,5 +1,6 @@
 package com.flyboybyte.bible
 
+import androidx.compose.foundation.ScrollState
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
@@ -7,12 +8,15 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.text.LinkAnnotation
 import androidx.compose.ui.text.SpanStyle
+import androidx.compose.ui.text.TextRange
+import androidx.compose.ui.text.input.TextFieldValue
 import androidx.compose.ui.text.TextLinkStyles
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.style.TextDecoration
@@ -32,8 +36,9 @@ private fun number(title: String) = title.trimStart().takeWhile { it.isDigit() }
 fun Thoughts(model: Model) {
     var syncing by remember { mutableStateOf(false) }
     val open = model.open
+    val draft = model.draft
     when {
-        open != null && model.writing -> Editor(model, open)
+        draft != null -> Editor(model, draft)
         open != null -> ReadThought(model, open)
         syncing -> SyncScreen(model) { syncing = false }
         else -> Column(Modifier.fillMaxSize()) {
@@ -60,8 +65,7 @@ fun Thoughts(model: Model) {
             }
             Row(Modifier.fillMaxWidth().padding(top = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 BookButton("Write", Modifier.weight(1f), primary = true) {
-                    model.open = Thought(kind = if (model.shelf in KINDS) model.shelf else "Other")
-                    model.writing = true
+                    model.write(Thought(kind = if (model.shelf in KINDS) model.shelf else "Other"))
                 }
                 BookButton("Sync") { syncing = true }
             }
@@ -107,50 +111,69 @@ private fun ReadThought(model: Model, thought: Thought) {
             if (missing.isNotEmpty()) {
                 Spacer(Modifier.height(10.dp))
                 BookButton("Write “$missing”") {
-                    model.open = Thought(title = missing, kind = thought.kind)
-                    model.writing = true
+                    model.write(Thought(title = missing, kind = thought.kind))
                 }
             }
             if (back.isNotEmpty()) Heading("Linked from")
             back.forEach { o -> LedgerRow(o.title.ifBlank { "Untitled" }) { model.open = o } }
         }
         Row(Modifier.fillMaxWidth().padding(top = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            BookButton("Edit", Modifier.weight(1f), primary = true) { model.writing = true }
+            BookButton("Edit", Modifier.weight(1f), primary = true) { model.write(thought) }
             BookButton("All thoughts") { model.open = null }
         }
     }
 }
 
 @Composable
-private fun Editor(model: Model, thought: Thought) {
-    var title by remember(thought.id) { mutableStateOf(thought.title) }
-    var body by remember(thought.id) { mutableStateOf(thought.body) }
-    var kind by remember(thought.id) { mutableStateOf(thought.kind) }
-    var sure by remember(thought.id) { mutableStateOf(false) }
-    fun done() {
-        val changed = title != thought.title || body != thought.body || kind != thought.kind ||
-            (model.thoughts.none { it.id == thought.id } && body.isNotBlank())
-        val saved = if (changed) thought.copy(title = title, body = body, kind = kind, updated = System.currentTimeMillis()) else thought
-        if (changed) model.put(saved)
-        model.writing = false
-        model.open = saved.takeUnless { it.title.isBlank() && it.body.isBlank() }
+private fun Editor(model: Model, draft: Draft) {
+    var sure by remember(draft.base.id) { mutableStateOf("") }
+    // Kept here for the keyboard's sake (composing text), and copied to the draft on every change.
+    var body by remember(draft.base.id) {
+        mutableStateOf(TextFieldValue(draft.body, TextRange(draft.start.coerceIn(0, draft.body.length), draft.end.coerceIn(0, draft.body.length))))
     }
-    LocalBack.current { done() }
+    val scroll = remember(draft.base.id) { ScrollState(draft.scroll) }
+    fun keep(change: (Draft) -> Draft) {
+        model.draft?.let { model.keep(change(it).copy(scroll = scroll.value)) }
+        sure = ""
+    }
+    DisposableEffect(draft.base.id) {
+        onDispose { model.draft?.takeIf { it.base.id == draft.base.id }?.let { model.keep(it.copy(scroll = scroll.value)) } }
+    }
+    val stored = model.thoughts.firstOrNull { it.id == draft.base.id }
+    LocalBack.current { model.finish() }
     Column(Modifier.fillMaxSize().imePadding()) {
-        Column(Modifier.weight(1f).verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(8.dp)) {
-            Tabs(KINDS, kind) { kind = it }
-            Field("Title", title) { title = it }
-            Field("Thought", body, lines = 10) { body = it }
+        Column(Modifier.weight(1f).padding(top = 8.dp).verticalScroll(scroll), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            Tabs(KINDS, draft.kind) { kind -> keep { it.copy(kind = kind) } }
+            Field("Title", draft.title) { title -> keep { it.copy(title = title) } }
+            OutlinedTextField(
+                body,
+                { v ->
+                    body = v
+                    if (v.text != draft.body || v.selection.start != draft.start || v.selection.end != draft.end) {
+                        keep { it.copy(body = v.text, start = v.selection.start, end = v.selection.end) }
+                    }
+                },
+                Modifier.fillMaxWidth(), label = { Text("Thought") }, shape = Square, minLines = 10,
+            )
             Text("Links: John 3:16 · [[another title]] · https://…", color = Soft, fontSize = 15.sp)
+            if (draft.changed) Text("Draft kept on this device. Not saved yet.", color = Soft, fontSize = 15.sp)
         }
         Row(Modifier.fillMaxWidth().padding(top = 8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            BookButton("Save", Modifier.weight(1f), primary = true) { done() }
-            BookButton(if (sure) "Really delete?" else "Delete") {
-                if (!sure) {
-                    sure = true
+            BookButton("Save", Modifier.weight(1f), primary = true) { model.finish() }
+            BookButton(if (sure == "discard") "Really discard?" else "Discard") {
+                if (draft.changed && sure != "discard") {
+                    sure = "discard"
                 } else {
-                    model.put(thought.copy(title = "", body = "", deleted = true, updated = System.currentTimeMillis()))
-                    model.writing = false
+                    model.keep(null)
+                    model.open = stored?.takeUnless { it.deleted }
+                }
+            }
+            if (stored != null && !stored.deleted) BookButton(if (sure == "delete") "Really delete?" else "Delete") {
+                if (sure != "delete") {
+                    sure = "delete"
+                } else {
+                    model.put(stored.copy(title = "", body = "", deleted = true, updated = System.currentTimeMillis()))
+                    model.keep(null)
                     model.open = null
                 }
             }

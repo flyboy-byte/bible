@@ -144,10 +144,16 @@ private fun Reader(model: Model, bible: Bible) {
                         clipboard.setText(AnnotatedString("$words\n${book.name} ${chapter + 1}:$verse (${prefs.translation.uppercase()})"))
                         picked = null
                     }
-                    BookButton("Write a thought", Modifier.weight(1f)) {
-                        model.open = Thought(body = "${book.name} ${chapter + 1}:$verse\n")
-                        model.writing = true
-                        model.side = "Thoughts"
+                    val drafting = model.draft != null
+                    BookButton(if (drafting) "Add to draft" else "Write a thought", Modifier.weight(1f)) {
+                        val reference = "${book.name} ${chapter + 1}:$verse"
+                        val d = model.draft
+                        // A draft already open takes the reference where the cursor was; it is never replaced.
+                        if (d == null) model.write(Thought(body = "$reference\n"))
+                        else {
+                            model.keep(d.insert(reference))
+                            model.side = "Thoughts"
+                        }
                         picked = null
                     }
                 }

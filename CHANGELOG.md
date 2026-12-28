@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.2 (2026-12-28)
+- What you are writing is kept when you look up a verse, resize the window or close the app
+- Discard button; a change made elsewhere while you were writing is kept beside yours
+- "Add to draft" puts a verse reference where your cursor was
+
 ## 0.4.1 (2026-12-27)
 - Source code link in the options
 - Class subtitle names the church only

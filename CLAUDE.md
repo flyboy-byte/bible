@@ -10,6 +10,7 @@ Reader, memory work and "thoughts" (confession of faith, constitution) linked to
   CI builds unsigned; the script signs here with the Drag Tree key (`.release-props`, not in git). The key never goes to CI.
 - `shared/` is all UI and data code, compiled into both `app/` and `desktop/`. No Android or desktop imports there.
 - Look: the Cattle Records record book (`shared/kotlin/Theme.kt`): paper, ink, rules, square corners, serif.
+- `./gradlew :desktop:test`: that a draft is never lost.
 - Daily choices: `Picker.kt`; its data is rebuilt with `tools/themes.py <topic-scores.txt> <cross_references.txt>` (openbible.info).
 - Release notes: "- " lines, the updater shows them.
 - License GPL-3.0; code and data from GPL projects may be used, with credit.

@@ -61,6 +61,16 @@ class Store(private val dir: File) {
     private val prefsFile = File(dir, "prefs.json")
 
     // A damaged file must stop the app loudly, never read as "no notes" and get saved over.
+    private val draftFile = File(dir, "draft.json")
+
+    // Like the thoughts, a damaged draft stops the app and is not thrown away.
+    fun draft(): Draft? = if (draftFile.exists()) json.decodeFromString<Draft>(draftFile.readText()) else null
+
+    fun save(draft: Draft?) {
+        if (draft == null) draftFile.delete()
+        else writeSafely(draftFile) { it.write(json.encodeToString(draft).toByteArray()) }
+    }
+
     fun thoughts(): List<Thought> = if (thoughtsFile.exists()) json.decodeFromString(thoughtsFile.readText()) else emptyList()
 
     fun add(vararg changed: Thought): List<Thought> = synchronized(LOCK) {

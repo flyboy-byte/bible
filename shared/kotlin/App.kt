@@ -22,13 +22,35 @@ class Model(dir: File) {
         private set
     var prefs by mutableStateOf(store.prefs())
         private set
-    /** The thought on screen, and whether it is being written or read. */
+    /** The thought being read, and the one being written, which takes the screen while there is one. */
     var open by mutableStateOf<Thought?>(null)
-    var writing by mutableStateOf(false)
+    var draft by mutableStateOf(store.draft())
+        private set
     var shelf by mutableStateOf("All")
 
     // Which screen is showing lives here so a link can change it from anywhere.
     var side by mutableStateOf("Thoughts")
+
+    fun write(thought: Thought) {
+        keep(Draft(thought))
+        side = "Thoughts"
+    }
+
+    /** Every keystroke, straight to disk. */
+    fun keep(d: Draft?) {
+        draft = d
+        store.save(d)
+    }
+
+    /** Saves what is being written and shows it. */
+    fun finish() {
+        val d = draft ?: return
+        val stored = store.thoughts().firstOrNull { it.id == d.base.id }
+        val saved = commit(d, stored)
+        if (saved != null) put(saved)
+        keep(null)
+        open = (saved ?: stored)?.takeUnless { it.deleted || (it.title.isBlank() && it.body.isBlank()) }
+    }
     var bibleTab by mutableStateOf("Read")
     var page by mutableStateOf(Page.READ)
     var targetVerse by mutableStateOf(0)
@@ -73,6 +95,8 @@ fun App(model: Model) {
             } else {
                 Column(Modifier.fillMaxSize().padding(horizontal = 16.dp, vertical = 8.dp)) {
                     LocalBanner.current()
+                    // Back from looking something up returns to the writing.
+                    if (model.side == "Bible" && model.draft != null) LocalBack.current { model.side = "Thoughts" }
                     Tabs(listOf("Thoughts", "Bible"), model.side) { model.side = it }
                     Box(Modifier.weight(1f)) { if (model.side == "Thoughts") Thoughts(model) else BibleSide(model) }
                 }
