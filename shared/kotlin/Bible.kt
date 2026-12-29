@@ -28,20 +28,12 @@ sealed class Source {
 
 data class Translation(val id: String, val name: String, val license: String, val source: Source = Source.GetBible)
 
-/** Open translations only. Adding one is one line here. */
+/** Kept short on purpose: the ones that get read. Anything else comes in as an added file. */
 val TRANSLATIONS = listOf(
     Translation("kjv", "King James Version", "Public domain text (SWORD module: GPL)", Source.Bundled),
     Translation("web", "World English Bible", "Public domain"),
     Translation("asv", "American Standard Version", "Public domain"),
     Translation("ylt", "Young's Literal Translation", "Public domain"),
-    Translation("basicenglish", "Basic English Bible", "Public domain"),
-    Translation("wb", "Webster's Bible", "Public domain"),
-    Translation("douayrheims", "Douay Rheims", "Public domain"),
-    Translation("tyndale", "Tyndale Bible (1525/1530)", "Public domain · books he did not finish shown from the KJV"),
-    Translation("akjv", "American King James Version", "Copyrighted; free non-commercial distribution"),
-    Translation("kjva", "King James with Apocrypha", "Public domain text (SWORD module: GPL)"),
-    Translation("weymouth", "Weymouth New Testament", "Public domain · Old Testament shown from the KJV"),
-    Translation("wycliffe", "Wycliffe Bible (c.1395), with Apocrypha", "CC BY-SA 4.0"),
 )
 
 class Library(private val dir: File) {

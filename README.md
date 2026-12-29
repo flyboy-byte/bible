@@ -42,7 +42,7 @@ and **a verse you have been shown does not come round again**.
 
 | Reading | What you get |
 |---|---|
-| **Translations** | King James built in. World English, American Standard, Young's Literal, Basic English, Webster, Douay-Rheims, Tyndale, American King James, King James with Apocrypha, Weymouth and Wycliffe to download. Add a Bible file you already have |
+| **Translations** | King James built in. World English, American Standard and Young's Literal to download. Add a Bible file you already have |
 | **Find** | Search for any words |
 | **Keep** | Favorite or bookmark a verse, or copy it |
 | **Turn pages** | Swipe for the next chapter, pinch for bigger letters, double-tap a verse to favorite it |

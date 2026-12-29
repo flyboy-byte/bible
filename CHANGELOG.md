@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.5.1 (2026-12-28)
+- A short list of translations: KJV, World English, American Standard, Young's Literal, and files you add
+
 ## 0.5.0 (2026-12-28)
 - Four more translations: American King James, King James with Apocrypha, Weymouth, Wycliffe
 - Add a Bible file of your own; it stays on your device
