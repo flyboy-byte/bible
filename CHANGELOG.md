@@ -1,7 +1,7 @@
 # Changelog
 
 ## 0.5.2 (2026-12-28)
-- Tyndale and Wycliffe are back; Young's Literal is gone
+- Tyndale and Wycliffe are back; Young's Literal and World English are gone
 
 ## 0.5.1 (2026-12-28)
 - A short list of translations: KJV, World English, American Standard, Young's Literal, and files you add
