@@ -33,7 +33,8 @@ val TRANSLATIONS = listOf(
     Translation("kjv", "King James Version", "Public domain text (SWORD module: GPL)", Source.Bundled),
     Translation("web", "World English Bible", "Public domain"),
     Translation("asv", "American Standard Version", "Public domain"),
-    Translation("ylt", "Young's Literal Translation", "Public domain"),
+    Translation("tyndale", "Tyndale Bible (1525/1530)", "Public domain · books he did not finish shown from the KJV"),
+    Translation("wycliffe", "Wycliffe Bible (c.1395), with Apocrypha", "CC BY-SA 4.0"),
 )
 
 class Library(private val dir: File) {
