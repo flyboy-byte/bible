@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.0 (2026-12-28)
+- Four more translations: American King James, King James with Apocrypha, Weymouth, Wycliffe
+- Add a Bible file of your own; it stays on your device
+
 ## 0.4.2 (2026-12-28)
 - What you are writing is kept when you look up a verse, resize the window or close the app
 - Discard button; a change made elsewhere while you were writing is kept beside yours

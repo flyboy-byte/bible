@@ -29,6 +29,7 @@ fun main(args: Array<String>) {
     shot("phone-daily", 390, 800) { toggleRead(0, 0); toggleRead(0, 1); side = "Bible"; bibleTab = "Daily" }
     shot("phone-reading", 390, 800) { side = "Bible"; bibleTab = "Daily"; update(prefs.copy(pinned = "Peace")) }
     shot("phone-writing", 390, 800) { write(thoughts.first { it.id == "a" }); keep(draft!!.insert(" Romans 6:4")) }
+    shot("phone-options", 390, 800) { side = "Bible"; page = Page.OPTIONS }
     shot("phone-class", 390, 800) { side = "Bible"; bibleTab = "Class" }
     shot("desktop", 1100, 760) { open = thoughts.first { it.title == "1. The new birth" }; read(42, 2) }
 }

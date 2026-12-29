@@ -116,7 +116,7 @@ fun pickReading(date: LocalDate, theme: String, seen: List<Shown>, taste: Taste,
     val best = passages(BY_THEME[theme].orEmpty()).ifEmpty { passages(ENTRIES) }.sortedByDescending { it.second }.take(10)
         .ifEmpty {
             // Every themed chapter has been read: any chapter not yet given, so it still never repeats.
-            bible.books.indices.filter { taste.allows(it) }.flatMap { b -> bible.books[b].chapters.indices.map { b to it } }
+            bible.books.take(CANON).indices.filter { taste.allows(it) }.flatMap { b -> bible.books[b].chapters.indices.map { b to it } }
                 .mapNotNull { (b, c) ->
                     val v = bible.books[b].chapters[c]
                     if (read(b, c, v.first().n, v.last().n)) null else Shown(theme, b, c, v.first().n, v.last().n) to 1

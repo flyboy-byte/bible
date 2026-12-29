@@ -14,6 +14,9 @@ val LocalBack = staticCompositionLocalOf<@Composable (() -> Unit) -> Unit> { { }
 val LocalBanner = staticCompositionLocalOf<@Composable () -> Unit> { { } }
 val LocalAbout = staticCompositionLocalOf<@Composable () -> Unit> { { } }
 
+/** The platform's file picker: hands back the chosen file's name and text. */
+val LocalPickFile = staticCompositionLocalOf<(((String, () -> String) -> Unit) -> Unit)?> { null }
+
 /** Everything both screens share. Kept above the layout so a window resize loses nothing. */
 class Model(dir: File) {
     val library = Library(dir)

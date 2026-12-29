@@ -39,7 +39,7 @@ fun Model.toggleRead(book: Int, chapter: Int) {
 /** The next chapters in order as they stood this morning, so ticking one does not pull in another. */
 fun todaysReading(bible: Bible, read: Map<Pair<Int, Int>, Long>, perDay: Int): List<Pair<Int, Int>> {
     val morning = LocalDate.now().atStartOfDay(ZoneId.systemDefault()).toInstant().toEpochMilli()
-    return bible.books.indices.asSequence()
+    return bible.books.take(CANON).indices.asSequence()
         .flatMap { b -> bible.books[b].chapters.indices.asSequence().map { b to it } }
         .filter { (read[it] ?: morning) >= morning }
         .take(perDay).toList()
@@ -78,7 +78,7 @@ fun Daily(model: Model, bible: Bible) {
 private fun Today(model: Model, bible: Bible, verse: Shown, reading: Shown, go: (View) -> Unit) {
     val read = model.chaptersRead()
     val perDay = model.prefs.perDay
-    val total = bible.books.sumOf { it.chapters.size }
+    val total = bible.books.take(CANON).sumOf { it.chapters.size }
     val today = todaysReading(bible, read, perDay)
     var books by remember { mutableStateOf(false) }
     val size = model.prefs.textSize
@@ -114,10 +114,10 @@ private fun Today(model: Model, bible: Bible, verse: Shown, reading: Shown, go: 
             }
         }
         item {
-            val left = total - read.size
+            val left = total - read.keys.count { it.first < CANON }
             Spacer(Modifier.height(12.dp))
-            Progress(read.size, total)
-            Text("${read.size} of $total chapters · ${read.size * 100 / total}%", Modifier.padding(top = 6.dp), fontSize = 18.sp)
+            Progress(total - left, total)
+            Text("${total - left} of $total chapters · ${(total - left) * 100 / total}%", Modifier.padding(top = 6.dp), fontSize = 18.sp)
             listOf("Old Testament" to (0..38), "New Testament" to (39..65)).forEach { (name, range) ->
                 val inRange = range.filter { it in bible.books.indices }
                 val all = inRange.sumOf { bible.books[it].chapters.size }
@@ -136,7 +136,7 @@ private fun Today(model: Model, bible: Bible, verse: Shown, reading: Shown, go: 
             Spacer(Modifier.height(10.dp))
             BookButton(if (books) "Hide the books" else "Book by book", Modifier.fillMaxWidth()) { books = !books }
         }
-        if (books) items(bible.books.indices.toList()) { b ->
+        if (books) items(bible.books.take(CANON).indices.toList()) { b ->
             val chapters = bible.books[b].chapters.size
             val done = read.keys.count { it.first == b }
             Column(Modifier.clickable { model.read(b, (0 until chapters).firstOrNull { (b to it) !in read } ?: 0) }.padding(vertical = 8.dp)) {

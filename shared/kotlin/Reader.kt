@@ -82,7 +82,7 @@ private fun Reader(model: Model, bible: Bible) {
                 BookButton("${book.name} ${chapter + 1}", Modifier.weight(1f)) { model.page = Page.BOOKS }
                 BookButton("Find") { model.page = Page.SEARCH }
                 BookButton("★") { model.page = Page.MARKS }
-                BookButton(prefs.translation.take(5).uppercase()) { model.page = Page.OPTIONS }
+                BookButton(prefs.translation.removePrefix("own-").take(5).uppercase()) { model.page = Page.OPTIONS }
             }
             DoubleRule()
             val verses = book.chapters[chapter]
@@ -141,7 +141,7 @@ private fun Reader(model: Model, bible: Bible) {
                 Row(Modifier.fillMaxWidth().padding(top = 6.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                     BookButton("Copy", Modifier.weight(1f)) {
                         val words = verses.firstOrNull { it.n == verse }?.t.orEmpty()
-                        clipboard.setText(AnnotatedString("$words\n${book.name} ${chapter + 1}:$verse (${prefs.translation.uppercase()})"))
+                        clipboard.setText(AnnotatedString("$words\n${book.name} ${chapter + 1}:$verse (${prefs.translation.removePrefix("own-").uppercase()})"))
                         picked = null
                     }
                     val drafting = model.draft != null
@@ -204,15 +204,19 @@ private fun Search(bible: Bible, open: (Hit) -> Unit) {
     }
 }
 
+private const val ADDING = "adding"
+
 @Composable
 private fun Options(model: Model, close: () -> Unit) {
     var said by remember { mutableStateOf("") }
     var busy by remember { mutableStateOf<String?>(null) }
     val scope = rememberCoroutineScope()
     val prefs = model.prefs
+    val pick = LocalPickFile.current
     LazyColumn(Modifier.fillMaxSize()) {
         item { Heading("Translation") }
-        items(TRANSLATIONS) { t ->
+        // Read again while adding, so the new one shows.
+        items(if (busy == ADDING) TRANSLATIONS else model.library.all()) { t ->
             val have = model.library.installed(t)
             val state = when {
                 busy == t.id -> "Downloading…"
@@ -236,6 +240,22 @@ private fun Options(model: Model, close: () -> Unit) {
             }
         }
         item {
+            if (pick != null) {
+                Spacer(Modifier.height(10.dp))
+                BookButton(if (busy == ADDING) "Adding…" else "Add your own file", Modifier.fillMaxWidth()) {
+                    if (busy == null) pick { name, read ->
+                        busy = ADDING
+                        said = ""
+                        scope.launch {
+                            val result = withContext(Dispatchers.IO) { runCatching { model.library.add(name, read()) } }
+                            result.onSuccess { model.update(model.prefs.copy(translation = it.id)) }
+                                .onFailure { said = "That file did not work: ${it.message}" }
+                            busy = null
+                        }
+                    }
+                }
+                Text("A Bible you already have, as a .json file. It stays on this device.", color = Soft, fontSize = 15.sp)
+            }
             if (said.isNotBlank()) Text(said, color = Accent)
             Heading("Letter size")
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {

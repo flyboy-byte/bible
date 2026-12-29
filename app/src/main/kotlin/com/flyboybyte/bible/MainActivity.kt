@@ -4,6 +4,7 @@ import android.Manifest
 import android.content.Intent
 import android.os.Build
 import android.os.Bundle
+import android.provider.OpenableColumns
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.BackHandler
@@ -45,6 +46,18 @@ class MainActivity : ComponentActivity() {
             Reminders.schedule(this, times)
         }
         Reminders.schedule(this, model.prefs.times)
+        var chosen: ((String, () -> String) -> Unit)? = null
+        val opener = registerForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
+            if (uri != null) {
+                val name = contentResolver.query(uri, arrayOf(OpenableColumns.DISPLAY_NAME), null, null, null)
+                    ?.use { if (it.moveToFirst()) it.getString(0) else null } ?: "mine.json"
+                chosen?.invoke(name) { contentResolver.openInputStream(uri)!!.bufferedReader().use { it.readText() } }
+            }
+        }
+        val pick: ((String, () -> String) -> Unit) -> Unit = { then ->
+            chosen = then
+            opener.launch(arrayOf("*/*"))
+        }
         Updater.load(this)
         Updater.schedule(this)
         setContent {
@@ -59,6 +72,7 @@ class MainActivity : ComponentActivity() {
             CompositionLocalProvider(
                 LocalBack provides { back -> BackHandler(onBack = back) },
                 LocalReminder provides remind,
+                LocalPickFile provides pick,
                 LocalBanner provides { UpdateBanner() },
                 LocalAbout provides { UpdateSettings() },
             ) { App(model) }
